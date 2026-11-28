@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-28",
+  "title": "The Four-Fanged Fury",
+  "monster": "Quadrax the Four-Armed Gargoyle",
+  "story": "Quadrax the Four-Armed Gargoyle clatters down from the castle spires, swinging four stone clubs at once and bragging that no single knight can match four limbs. Mr 6 grins, lifts his shining sword, and discovers the gargoyle's secret: every blow he throws back must carry exactly FOUR times the force of the one he just took, or the stone skin simply shrugs it off. Quadrax swings fast, knight — can you swing four times faster?",
+  "rule": "Strike back FOUR times as hard!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "6",
+      "answer": 24,
+      "distractors": [
+        10,
+        12,
+        18
+      ]
+    },
+    {
+      "q": "8",
+      "answer": 32,
+      "distractors": [
+        24,
+        36,
+        320
+      ]
+    },
+    {
+      "q": "12",
+      "answer": 48,
+      "distractors": [
+        44,
+        36,
+        84
+      ]
+    },
+    {
+      "q": "15",
+      "answer": 60,
+      "distractors": [
+        45,
+        50,
+        65
+      ]
+    },
+    {
+      "q": "11",
+      "answer": 44,
+      "distractors": [
+        40,
+        48,
+        14
+      ]
+    },
+    {
+      "q": "20",
+      "answer": 80,
+      "distractors": [
+        60,
+        8,
+        90
+      ]
+    },
+    {
+      "q": "25",
+      "answer": 100,
+      "distractors": [
+        75,
+        90,
+        125
+      ]
+    },
+    {
+      "q": "18",
+      "answer": 72,
+      "distractors": [
+        62,
+        54,
+        82
+      ]
+    },
+    {
+      "q": "35",
+      "answer": 140,
+      "distractors": [
+        120,
+        145,
+        105
+      ]
+    },
+    {
+      "q": "45",
+      "answer": 180,
+      "distractors": [
+        160,
+        170,
+        135
+      ]
+    }
+  ]
+}

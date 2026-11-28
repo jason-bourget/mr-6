@@ -1,0 +1,25 @@
+{
+  "id": "corvellane-glacier-tithe-percent",
+  "tier": "champion",
+  "title": "The Frost Fair Tithe",
+  "monster": "Corvellane the Frost Tithe Clerk",
+  "story": "At the glacier market, Corvellane the Frost Tithe Clerk taxes every rescue sled that leaves with supplies for the snowed-in shepherds. She demands 20% of the cargo's value, then a flat 15 moonstone shards for 'ice wear', and she has stopped a sled carrying 340 shards' worth of blankets. Mr 6 steps up with the village purse and a very sharp pencil.",
+  "question": "How many moonstone shards must Mr 6 pay in total?",
+  "answer": 83,
+  "unit": "shards",
+  "distractors": [
+    68,
+    355,
+    272
+  ],
+  "solution": [
+    "Find 20% of the cargo: 340 x 0.20 = 68 shards.",
+    "Add the flat ice-wear fee: 68 + 15 = 83 shards.",
+    "Mr 6 pays 83 shards and the sled rolls."
+  ],
+  "praise": "Finding 20% first was exactly right — the flat fee just needed to be added on at the end.",
+  "hint": "Work out 20% of 340 first, then remember there is one more fixed charge to add.",
+  "victory": "Mr 6 paid 83 shards exactly, then politely showed Corvellane that her own posted sign charged 10% — she turned pink as a sunset glacier and refunded the difference to the shepherds.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A frozen market on a blue glacier where a tall frost-robed clerk with icicle quills blocks a loaded supply sled, while a small numeral-six knight holds up a tally slate in pale winter light."
+}

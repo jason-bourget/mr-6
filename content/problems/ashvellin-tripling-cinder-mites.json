@@ -1,0 +1,25 @@
+{
+  "id": "ashvellin-tripling-cinder-mites",
+  "tier": "champion",
+  "title": "The Mites That Triple",
+  "monster": "Ashvellin the Tripling Cinder Mite",
+  "story": "In the smoke-warm cellars of a volcano forge, Ashvellin the Cinder Mite has one simple trick: every time it is struck, each mite bursts into three. Mr 6 counts 4 mites glowing on the anvil, lifts his sword — then stops to think, because last week a knight swung five times and needed a very large broom.",
+  "question": "If Mr 6 struck the swarm 4 times in a row, how many mites would there be after the fourth strike?",
+  "answer": 324,
+  "unit": "mites",
+  "distractors": [
+    108,
+    48,
+    972
+  ],
+  "solution": [
+    "Each strike triples the swarm: after one strike 4 x 3 = 12, after two 12 x 3 = 36.",
+    "After three strikes 36 x 3 = 108, and after four 108 x 3 = 324.",
+    "Striking four times would leave 324 mites — so Mr 6 sheathes his sword instead."
+  ],
+  "praise": "Tripling over and over was absolutely the right idea — one more round of x3 was still waiting.",
+  "hint": "Start with 4 and multiply by 3 once for each strike. Write the swarm size after each strike in a row.",
+  "victory": "Mr 6 put his sword away, opened the forge's cold-water sluice, and the cinder mites popped into harmless puffs of grey fluff. 'Four strikes would have been three hundred twenty-four problems,' he noted, 'and zero strikes was one solution.'",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A glowing volcanic forge cellar where tiny ember-orange mites swarm over a black anvil, a small numeral-six knight thoughtfully lowering his sword, firelight flickering on soot-dark walls."
+}
