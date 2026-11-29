@@ -375,6 +375,9 @@
     "problems/grimefret-star-mirror-percent.json",
     "problems/blotchmire-doubling-bogle.json",
     "problems/ashvellin-tripling-cinder-mites.json",
-    "problems/corvellane-glacier-tithe-percent.json"
+    "problems/corvellane-glacier-tithe-percent.json",
+    "problems/fraskalder-icedam-ledge-rescue.json",
+    "problems/dreggamoth-barge-market-surcharge.json",
+    "problems/quendrel-mineshaft-halving.json"
   ]
 }

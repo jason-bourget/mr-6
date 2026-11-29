@@ -1,0 +1,25 @@
+{
+  "id": "fraskalder-icedam-ledge-rescue",
+  "tier": "champion",
+  "title": "The Ledge Above the Melt",
+  "monster": "Fraskalder the Melt Piper",
+  "story": "High on the Thinning Glacier, Fraskalder the Melt Piper plays a warbling flute that makes the ice weep, and the meltwater pool behind the ice dam climbs 2.25 feet every hour. A family of snow-hares is huddled on a ledge exactly 9 feet above the water line, and Mr 6 has just cranked open an old drain sluice that pulls 1.5 feet of water back out every hour. Before he climbs for the hares, Mr 6 sits down with his chalk to work out exactly how much time he really has.",
+  "question": "With the pool rising 2.25 feet per hour and the sluice draining 1.5 feet per hour, how many hours until the water reaches the snow-hares' ledge 9 feet above?",
+  "answer": 12,
+  "unit": "hours",
+  "distractors": [
+    4,
+    6,
+    2.4
+  ],
+  "solution": [
+    "The real rise each hour is 2.25 - 1.5 = 0.75 feet.",
+    "Time to climb 9 feet: 9 / 0.75 = 12.",
+    "The water needs 12 hours to reach the ledge."
+  ],
+  "praise": "Dividing the 9 feet by a rate was exactly the right plan — the missing step was subtracting the sluice's drain from the rise first.",
+  "hint": "The water is going up AND going down at the same time. Find the one 'net' number of feet it truly gains in a single hour before you divide.",
+  "victory": "Mr 6 strolled up the ice with twelve whole hours to spare, ferrying snow-hares down two at a time, and Fraskalder's flute squeaked to a sulky stop. 'You can't out-play arithmetic,' said Mr 6, 'it never loses the beat.'",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A brave numeral-six knight in a blue cape chalking numbers on blue glacier ice beside a rising meltwater pool, a flute-piping frost sprite perched on the ice dam above, snow-hares huddled on a narrow ledge in pale dawn light."
+}

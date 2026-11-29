@@ -1,0 +1,25 @@
+{
+  "id": "dreggamoth-barge-market-surcharge",
+  "tier": "champion",
+  "title": "The Scale-Tipper's Surcharge",
+  "monster": "Dreggamoth the Scale-Tipper",
+  "story": "The river barge market was chained together with rope ladders, and Dreggamoth the Scale-Tipper sat at the only rope stall with his thumb resting on the scales. Mr 6 needed three coils of rescue rope to haul a stuck ferryman out of the reeds, and each coil is priced at 14 copper sparrows. 'Rope's rope,' grinned Dreggamoth, 'but I add a 25% weighing surcharge to the total, and then a flat 6-sparrow cart fee on top.'",
+  "question": "How many copper sparrows must Mr 6 pay in all for the three coils?",
+  "answer": 58.5,
+  "unit": "copper sparrows",
+  "distractors": [
+    52.5,
+    48,
+    42
+  ],
+  "solution": [
+    "Three coils cost 3 x 14 = 42 copper sparrows.",
+    "The 25% surcharge adds 42 x 0.25 = 10.5, making 42 + 10.5 = 52.5.",
+    "Add the flat cart fee: 52.5 + 6 = 58.5 copper sparrows."
+  ],
+  "praise": "You tracked the price through the stall like a real market trader — one of the two add-ons just slipped past before the final total.",
+  "hint": "Do it in order: first the plain cost of three coils, then the percent of THAT, and only last the flat fee that doesn't change with size.",
+  "victory": "Mr 6 counted out 58.5 copper sparrows exactly, so Dreggamoth had no room to 'round up' a single coin, and his thumb slid off the scales in defeat. The ferryman was out of the reeds before the surcharge-weevil stopped sputtering.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A numeral-six knight with a blue cape haggling over coiled ropes at a lantern-lit market built on lashed-together river barges, a long-nosed weevil merchant pressing a sly claw on a brass scale, misty evening water all around."
+}

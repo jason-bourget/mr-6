@@ -1,0 +1,25 @@
+{
+  "id": "quendrel-mineshaft-halving",
+  "tier": "champion",
+  "title": "The Lampleech of Shaft Nine",
+  "monster": "Quendrel the Lampleech",
+  "story": "Deep in Shaft Nine, three stonecutters are waiting beside a single great glowstone while Quendrel the Lampleech drinks its light — every 20 minutes, the glowstone is left with exactly half the brightness it had before. Right now the glowstone measures 96 glimmers, and the rescue winch will take a full 2 hours to bring everyone up. Mr 6 holds up a chalk-smudged hand: 'Before anyone panics, let's find out how dim it will actually be.'",
+  "question": "How many glimmers will the glowstone have left after 2 hours of Quendrel's halving?",
+  "answer": 1.5,
+  "unit": "glimmers",
+  "distractors": [
+    3,
+    0.75,
+    16
+  ],
+  "solution": [
+    "In 2 hours there are 120 / 20 = 6 halvings.",
+    "Halving six times: 96 -> 48 -> 24 -> 12 -> 6 -> 3 -> 1.5.",
+    "The glowstone will be down to 1.5 glimmers."
+  ],
+  "praise": "Halving over and over was exactly the right move — the only thing to fix is counting how many 20-minute halvings fit inside 2 hours.",
+  "hint": "First work out how many 20-minute chunks are in 120 minutes, then halve 96 that many times.",
+  "victory": "Knowing the light would sink to a measly 1.5 glimmers, Mr 6 ringed the shaft with polished tin pans that bounced every last glimmer down the tunnel — and Quendrel, baffled by a mine that got brighter as it drank, slunk off to sulk in a crack.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A numeral-six knight in a little helmet holding up a fading glowstone in a deep mine shaft, a translucent leech-like shadow creature coiled around the light sipping its glow, three stonecutters waiting in the dim blue-grey gloom."
+}

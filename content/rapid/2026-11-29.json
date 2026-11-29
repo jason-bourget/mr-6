@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-29",
+  "title": "The Triple-Mirror Duel",
+  "monster": "Trilix the Thrice-Reflected Wyrm",
+  "story": "Trilix the Thrice-Reflected Wyrm coils inside a hall of frozen mirrors, and every blow it takes is copied by its two glassy twins — so any strike Mr 6 lands must be worth three. If the knight answers with less than triple force, the mirrors heal the wyrm and the hall grows one reflection colder. Triple fast, brave knight — Trilix blinks three times a second, and so must you!",
+  "rule": "Strike back with TRIPLE the force!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "7",
+      "answer": 21,
+      "distractors": [
+        14,
+        24,
+        20
+      ]
+    },
+    {
+      "q": "12",
+      "answer": 36,
+      "distractors": [
+        24,
+        32,
+        46
+      ]
+    },
+    {
+      "q": "15",
+      "answer": 45,
+      "distractors": [
+        30,
+        35,
+        55
+      ]
+    },
+    {
+      "q": "21",
+      "answer": 63,
+      "distractors": [
+        42,
+        61,
+        66
+      ]
+    },
+    {
+      "q": "24",
+      "answer": 72,
+      "distractors": [
+        48,
+        62,
+        74
+      ]
+    },
+    {
+      "q": "30",
+      "answer": 90,
+      "distractors": [
+        60,
+        93,
+        80
+      ]
+    },
+    {
+      "q": "35",
+      "answer": 105,
+      "distractors": [
+        70,
+        95,
+        115
+      ]
+    },
+    {
+      "q": "45",
+      "answer": 135,
+      "distractors": [
+        90,
+        125,
+        145
+      ]
+    },
+    {
+      "q": "60",
+      "answer": 180,
+      "distractors": [
+        120,
+        108,
+        160
+      ]
+    },
+    {
+      "q": "120",
+      "answer": 360,
+      "distractors": [
+        240,
+        306,
+        380
+      ]
+    }
+  ]
+}
