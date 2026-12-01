@@ -1,0 +1,25 @@
+{
+  "id": "bramblecourt-quintupling-burrs",
+  "tier": "champion",
+  "title": "The Burr That Loved Being Cut",
+  "monster": "Bramblecourt the Quintupling Burr-Hound",
+  "story": "In the thorn maze below the old chapel, Bramblecourt the Quintupling Burr-Hound bristles with 8 glowing burrs, and every burr Mr 6 snips off bursts into 5 brand-new ones. Three village children are tangled in the maze and the hound only sleeps when its burr count hits exactly 48. Mr 6 sheathes his sword and counts instead of swinging.",
+  "question": "How many burrs must Mr 6 snip to bring the hound from 8 burrs to exactly 48 burrs?",
+  "answer": 10,
+  "unit": "burrs",
+  "distractors": [
+    40,
+    8,
+    12
+  ],
+  "solution": [
+    "Each snip removes 1 burr but grows 5, so the count rises by 5 - 1 = 4 each time.",
+    "He needs the count to rise 48 - 8 = 40 burrs.",
+    "40 ÷ 4 = 10 snips, so Mr 6 must snip 10 burrs."
+  ],
+  "praise": "Spotting that the burrs grow with every snip was sharp thinking — the step to add was that one burr also LEAVES, so the net gain is 4, not 5.",
+  "hint": "One burr is removed and five appear. What is the net change in the burr count for a single snip?",
+  "victory": "On the tenth snip the maze glowed with exactly 48 burrs and Bramblecourt flopped down snoring like a hedge full of bees, while the children tiptoed out giggling over its sleeping ears.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A shaggy hound made of glowing thorn-burrs dozing in a moonlit thorn maze while a small numeral-six knight with shears counts burrs on his fingers and three children creep past in the hedge shadows."
+}

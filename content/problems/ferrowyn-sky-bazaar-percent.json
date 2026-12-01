@@ -1,0 +1,25 @@
+{
+  "id": "ferrowyn-sky-bazaar-percent",
+  "tier": "champion",
+  "title": "The Cloud Merchant's Three Bites",
+  "monster": "Ferrowyn the Cloudscale Assessor",
+  "story": "High on a floating bazaar deck, Ferrowyn the Cloudscale Assessor refuses to release a village's rescued grain wagon until its 480 gold crown value is paid out in \"small, polite\" fees. He takes 25% as a landing fee, then 20% of what remains as a weighing fee, then a flat 24 crowns for \"paperwork breeze.\" Mr 6 licks his pencil and starts at the top.",
+  "question": "How many gold crowns are left for the village after all three fees?",
+  "answer": 264,
+  "unit": "gold crowns",
+  "distractors": [
+    288,
+    264.5,
+    216
+  ],
+  "solution": [
+    "Landing fee: 480 × 0.25 = 120, leaving 480 - 120 = 360 crowns.",
+    "Weighing fee: 360 × 0.20 = 72, leaving 360 - 72 = 288 crowns.",
+    "Paperwork: 288 - 24 = 264 gold crowns left for the village."
+  ],
+  "praise": "Taking the percents one at a time was the right plan — the last little flat fee just needed subtracting at the end.",
+  "hint": "The second percent is taken from what's LEFT, not from the original 480. Find the leftover after the first fee first.",
+  "victory": "Mr 6 read the total back so crisply that Ferrowyn's scales went pink with embarrassment, and he waved the wagon through — paperwork breeze and all — for free.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A pompous winged lizard-clerk with brass scales and a ledger blocking a grain wagon on a floating market deck of rope bridges and cloud, warm sunset light behind a small caped numeral-six knight holding up a tally sheet."
+}

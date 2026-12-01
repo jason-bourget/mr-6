@@ -1,0 +1,25 @@
+{
+  "id": "wickerloam-vine-rescue-rate",
+  "tier": "champion",
+  "title": "The Vine That Grew Back Down",
+  "monster": "Wickerloam the Well Creeper",
+  "story": "A shepherd girl has slipped down a mossy well shaft, and Wickerloam the Well Creeper coils around the rope, pulling it back down as fast as Mr 6 hauls it up. Mr 6 measures carefully: his winch lifts the basket 9 feet every minute, but the creeper drags it back 5.4 feet in that same minute. The girl sits 36 feet below the rim, humming bravely.",
+  "question": "How many minutes will it take Mr 6 to lift the basket all 36 feet to the rim?",
+  "answer": 10,
+  "unit": "minutes",
+  "distractors": [
+    4,
+    6.67,
+    3.6
+  ],
+  "solution": [
+    "Each minute the basket really gains 9 - 5.4 = 3.6 feet.",
+    "Divide the distance by the real gain: 36 / 3.6 = 10.",
+    "It takes Mr 6 10 minutes to bring her safely to the rim."
+  ],
+  "praise": "Dividing by a speed was exactly the right move — the missing step was subtracting the creeper's pull first to find the TRUE climb per minute.",
+  "hint": "The winch lifts and the creeper drags in the same minute. What is the basket's net gain in one minute?",
+  "victory": "At the ten-minute mark the girl popped over the rim, patted Wickerloam on the snout, and the creeper — never once outmuscled, only outcounted — slunk down the shaft to sulk in the cool dark.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A brave numeral-six knight in a blue cape cranking a mossy stone well winch while a long green vine-creeper coils down the rope toward a girl in a basket, lit by lantern glow and drifting well-mist."
+}

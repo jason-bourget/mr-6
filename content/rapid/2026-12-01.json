@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-01",
+  "title": "The Halving of Splitzkrieg",
+  "monster": "Splitzkrieg the Splitting Slime",
+  "story": "Splitzkrieg is a wobbling green blob who grows bigger every time he's hit — unless he is cut EXACTLY in half, in which case both halves collapse into harmless puddles. Mr 6 raises his shining blade and shouts, 'One clean cut, perfectly even, or he doubles on me!' Sloppy math makes two monsters, so slice fast and slice true.",
+  "rule": "Cut it exactly in HALF!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "14",
+      "answer": 7,
+      "distractors": [
+        6,
+        8,
+        12
+      ]
+    },
+    {
+      "q": "26",
+      "answer": 13,
+      "distractors": [
+        12,
+        14,
+        16
+      ]
+    },
+    {
+      "q": "38",
+      "answer": 19,
+      "distractors": [
+        18,
+        17,
+        29
+      ]
+    },
+    {
+      "q": "50",
+      "answer": 25,
+      "distractors": [
+        20,
+        30,
+        35
+      ]
+    },
+    {
+      "q": "72",
+      "answer": 36,
+      "distractors": [
+        34,
+        38,
+        32
+      ]
+    },
+    {
+      "q": "94",
+      "answer": 47,
+      "distractors": [
+        42,
+        45,
+        49
+      ]
+    },
+    {
+      "q": "116",
+      "answer": 58,
+      "distractors": [
+        53,
+        56,
+        68
+      ]
+    },
+    {
+      "q": "150",
+      "answer": 75,
+      "distractors": [
+        70,
+        65,
+        85
+      ]
+    },
+    {
+      "q": "248",
+      "answer": 124,
+      "distractors": [
+        122,
+        128,
+        114
+      ]
+    },
+    {
+      "q": "370",
+      "answer": 185,
+      "distractors": [
+        175,
+        195,
+        135
+      ]
+    }
+  ]
+}

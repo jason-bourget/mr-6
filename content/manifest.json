@@ -378,6 +378,9 @@
     "problems/corvellane-glacier-tithe-percent.json",
     "problems/fraskalder-icedam-ledge-rescue.json",
     "problems/dreggamoth-barge-market-surcharge.json",
-    "problems/quendrel-mineshaft-halving.json"
+    "problems/quendrel-mineshaft-halving.json",
+    "problems/wickerloam-vine-rescue-rate.json",
+    "problems/ferrowyn-sky-bazaar-percent.json",
+    "problems/bramblecourt-quintupling-burrs.json"
   ]
 }

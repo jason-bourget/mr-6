@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-01",
+  "problems": [
+    "problems/cindrelith-crucible-average.json",
+    "problems/dolgrave-mire-tug-rate.json",
+    "problems/ghastlemoor-trisecting-stormcloud.json"
+  ]
+}
