@@ -381,6 +381,9 @@
     "problems/quendrel-mineshaft-halving.json",
     "problems/wickerloam-vine-rescue-rate.json",
     "problems/ferrowyn-sky-bazaar-percent.json",
-    "problems/bramblecourt-quintupling-burrs.json"
+    "problems/bramblecourt-quintupling-burrs.json",
+    "problems/mollagrast-tidemill-percent.json",
+    "problems/veldrathorn-quintupling-emberseed.json",
+    "problems/brindlewake-cliff-rescue-rate.json"
   ]
 }

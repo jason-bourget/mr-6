@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-02",
+  "title": "The Echo of Plus 25",
+  "monster": "Vexo the Echo Wraith",
+  "story": "Vexo the Echo Wraith howls numbers down a canyon of mirrors, and every echo comes back exactly 25 louder — if Mr 6 shouts the wrong echo, the whole canyon collapses into a giggling fog. The only way to silence a wraith is to out-echo it: hear a number, answer it plus 25, and the sound waves cancel like clashing shields. Vexo echoes fast, knight — can you echo faster?",
+  "rule": "Echo it back PLUS 25!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "15",
+      "answer": 40,
+      "distractors": [
+        35,
+        30,
+        50
+      ]
+    },
+    {
+      "q": "30",
+      "answer": 55,
+      "distractors": [
+        50,
+        45,
+        65
+      ]
+    },
+    {
+      "q": "45",
+      "answer": 70,
+      "distractors": [
+        60,
+        65,
+        80
+      ]
+    },
+    {
+      "q": "60",
+      "answer": 85,
+      "distractors": [
+        75,
+        80,
+        95
+      ]
+    },
+    {
+      "q": "48",
+      "answer": 73,
+      "distractors": [
+        63,
+        68,
+        83
+      ]
+    },
+    {
+      "q": "75",
+      "answer": 100,
+      "distractors": [
+        90,
+        95,
+        110
+      ]
+    },
+    {
+      "q": "88",
+      "answer": 113,
+      "distractors": [
+        103,
+        108,
+        123
+      ]
+    },
+    {
+      "q": "99",
+      "answer": 124,
+      "distractors": [
+        114,
+        119,
+        134
+      ]
+    },
+    {
+      "q": "126",
+      "answer": 151,
+      "distractors": [
+        141,
+        146,
+        161
+      ]
+    },
+    {
+      "q": "175",
+      "answer": 200,
+      "distractors": [
+        190,
+        195,
+        210
+      ]
+    }
+  ]
+}

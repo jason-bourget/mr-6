@@ -1,0 +1,25 @@
+{
+  "id": "mollagrast-tidemill-percent",
+  "tier": "champion",
+  "title": "The Tidemill's Crooked Share",
+  "monster": "Mollagrast the Tidemill Miser",
+  "story": "At the tidemill on Spindrift Creek, Mollagrast the Tidemill Miser grinds the villagers' barley and keeps a 'small share' for himself. Mr 6 watches the great wheel turn and notices the miser's share sack filling far too fast. The villagers brought 480 pounds of barley this morning, and Mollagrast grins that he keeps only 35 percent — then a 'wheel fee' of 24 pounds on top.",
+  "question": "How many pounds of barley do the villagers get back after Mollagrast takes 35% and then the 24-pound wheel fee?",
+  "answer": 288,
+  "unit": "pounds",
+  "distractors": [
+    312,
+    168,
+    192
+  ],
+  "solution": [
+    "Mollagrast's percent share is 480 x 0.35 = 168 pounds.",
+    "That leaves 480 - 168 = 312 pounds before the extra fee.",
+    "Take off the wheel fee: 312 - 24 = 288 pounds go back to the villagers."
+  ],
+  "praise": "Finding 35% of 480 was exactly the right opening move - the wheel fee was just one subtraction away.",
+  "hint": "First find 35% of 480 pounds. Then remember there are TWO things the miser takes, not one.",
+  "victory": "Mr 6 read the miser's own chalkboard back to him, pound by pound, and Mollagrast's grin slid right off into the creek. He now grinds for free on Thursdays, 'for the arithmetic practice.'",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A hunched barnacle-crusted miser clutching a bulging grain sack beside a huge dripping tidemill wheel at dawn, while a small knightly numeral 6 in a blue cape points at a chalked tally board."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "brindlewake-cliff-rescue-rate",
+  "tier": "champion",
+  "title": "The Rope and the Rising Mist",
+  "monster": "Brindlewake the Rope Gnawer",
+  "story": "Three shepherd children are stranded on a sea stack while Brindlewake the Rope Gnawer chews at their rescue rope from below. Mr 6 can haul the basket upward at 14 feet per minute, but Brindlewake's gnawing drags it back down 5.5 feet every minute. The ledge is 51 feet above the children.",
+  "question": "How many minutes will it take Mr 6 to haul the basket the full 51 feet up to the ledge?",
+  "answer": 6,
+  "unit": "minutes",
+  "distractors": [
+    8.5,
+    3.64,
+    19.5
+  ],
+  "solution": [
+    "Each minute the basket really gains 14 - 5.5 = 8.5 feet.",
+    "Time needed = 51 / 8.5 = 6 minutes.",
+    "So the rescue takes 6 minutes."
+  ],
+  "praise": "Spotting that the gnawing fights the hauling was the key insight - the net speed just needed to be found before dividing.",
+  "hint": "The basket goes up AND gets dragged down each minute. Find the real gain per minute first.",
+  "victory": "The basket thumped onto the ledge with four seconds to spare, and Brindlewake was left chewing a rope that no longer had anybody on it. Mr 6 gave him a licorice lace instead, which he liked much better.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A long-toothed eel-like creature gnawing a taut rope beneath a misty sea stack while a caped numeral 6 hauls a wicker basket of children upward in silvery dawn light."
+}

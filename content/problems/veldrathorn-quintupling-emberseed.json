@@ -1,0 +1,25 @@
+{
+  "id": "veldrathorn-quintupling-emberseed",
+  "tier": "champion",
+  "title": "The Quintupling Emberseed",
+  "monster": "Veldrathorn the Emberseed Bloom",
+  "story": "In the ash gardens beneath Mount Quill, Veldrathorn the Emberseed Bloom drops glowing seeds that multiply by 5 every single hour. Mr 6 counts 8 seeds glimmering at sunset and knows the garden's stone walls can hold only so many before they crack. He sits down with chalk instead of swinging his sword.",
+  "question": "If there are 8 emberseeds now and the count multiplies by 5 every hour, how many emberseeds will there be after 4 hours?",
+  "answer": 5000,
+  "unit": "emberseeds",
+  "distractors": [
+    1000,
+    160,
+    625
+  ],
+  "solution": [
+    "Each hour the count is multiplied by 5: after 1 hour 8 x 5 = 40, after 2 hours 40 x 5 = 200.",
+    "After 3 hours 200 x 5 = 1000, and after 4 hours 1000 x 5 = 5000.",
+    "So there will be 5000 emberseeds."
+  ],
+  "praise": "Multiplying by 5 over and over was the right engine - it just needed to run for all four hours.",
+  "hint": "Write the count hour by hour: 8, then 8x5, then that x5... how many times do you multiply before you stop?",
+  "victory": "Mr 6 showed Veldrathorn the number 5000 written out, and the bloom - who could only count to nine - fainted politely into a flowerpot. The gardeners harvested the seeds for winter lanterns.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A towering flower-beast of cracked lava petals scattering glowing orange seeds across a terraced ash garden at dusk, with a tiny caped numeral 6 calmly chalking numbers on a stone wall."
+}
