@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-03",
+  "title": "The Tenth-Taker's Toll",
+  "monster": "Shrinkwraith the Tenth-Taker",
+  "story": "Shrinkwraith is a smoky toll-ghost who swells fat on stolen numbers, and the only way to deflate him is to hand him exactly one tenth of whatever he grabs — one drop too much or too little and he doubles in size, cackling. Mr 6 raises his shining shield, slides the decimal point like a sword down its groove, and shaves off a perfect tenth every time. Shrinkwraith counts fast, knight — can you count faster?",
+  "rule": "Give back ONE TENTH of it!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "40",
+      "answer": 4,
+      "distractors": [
+        40,
+        400,
+        14
+      ]
+    },
+    {
+      "q": "70",
+      "answer": 7,
+      "distractors": [
+        70,
+        700,
+        17
+      ]
+    },
+    {
+      "q": "120",
+      "answer": 12,
+      "distractors": [
+        120,
+        20,
+        102
+      ]
+    },
+    {
+      "q": "90",
+      "answer": 9,
+      "distractors": [
+        90,
+        900,
+        19
+      ]
+    },
+    {
+      "q": "250",
+      "answer": 25,
+      "distractors": [
+        250,
+        52,
+        20
+      ]
+    },
+    {
+      "q": "360",
+      "answer": 36,
+      "distractors": [
+        360,
+        63,
+        30
+      ]
+    },
+    {
+      "q": "500",
+      "answer": 50,
+      "distractors": [
+        5,
+        500,
+        55
+      ]
+    },
+    {
+      "q": "840",
+      "answer": 84,
+      "distractors": [
+        8,
+        840,
+        48
+      ]
+    },
+    {
+      "q": "1000",
+      "answer": 100,
+      "distractors": [
+        10,
+        1000,
+        110
+      ]
+    },
+    {
+      "q": "1230",
+      "answer": 123,
+      "distractors": [
+        12,
+        1230,
+        132
+      ]
+    }
+  ]
+}

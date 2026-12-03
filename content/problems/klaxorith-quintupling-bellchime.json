@@ -1,0 +1,25 @@
+{
+  "id": "klaxorith-quintupling-bellchime",
+  "tier": "champion",
+  "title": "The Bell That Bred Itself",
+  "monster": "Klaxorith the Quintupling Chime",
+  "story": "Deep in the Hollow Spire, Mr 6 met Klaxorith the Quintupling Chime — a single floating bell that, every time it is struck, vanishes and is replaced by five smaller bells, each of which will do the same. Right now exactly 1 bell hangs in the dark, and the townsfolk below cover their ears.",
+  "question": "If Mr 6 strikes every bell present once per round, how many bells will be ringing after 4 rounds?",
+  "answer": 625,
+  "unit": "bells",
+  "distractors": [
+    125,
+    20,
+    500
+  ],
+  "solution": [
+    "Each round multiplies the number of bells by 5: round 1 gives 1 x 5 = 5 bells.",
+    "Round 2: 5 x 5 = 25, round 3: 25 x 5 = 125.",
+    "Round 4: 125 x 5 = 625 bells ringing."
+  ],
+  "praise": "Multiplying by 5 each round was precisely the right idea - it just needed one more round of growth.",
+  "hint": "Don't add 5 — each round every single bell becomes five. Write the count for round 1, then keep multiplying.",
+  "victory": "Mr 6 lowered his sword and whispered instead, and a bell that is never struck never splits. Klaxorith, lonely and unmultiplied, agreed to become the town's single, very polite clock bell.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A dim stone spire interior filled with hovering bronze bells of shrinking sizes glowing faintly, as a small numeral-6 knight holds his sword deliberately still, finger to his helmet in thought."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "solvanne-dye-vat-percent",
+  "tier": "champion",
+  "title": "The Vat That Drank the Colors",
+  "monster": "Solvanne the Dye-Thief Eel",
+  "story": "In the cliffside dyehouse of Pellamar, Mr 6 found Solvanne the Dye-Thief Eel coiled inside the great indigo vat, slurping color out of the water. The dyers wailed: the vat had held 240 gallons of dye, but the eel had already drunk 35% of it, and she gulps another 18 gallons every hour.",
+  "question": "If Solvanne keeps drinking at that rate, how many gallons of dye will be left in the vat 4 hours from now?",
+  "answer": 84,
+  "unit": "gallons",
+  "distractors": [
+    156,
+    72,
+    96
+  ],
+  "solution": [
+    "She has already drunk 35% of 240 gallons: 0.35 x 240 = 84 gallons gone, leaving 240 - 84 = 156 gallons.",
+    "In 4 more hours she drinks 18 x 4 = 72 gallons.",
+    "156 - 72 = 84 gallons of dye will be left."
+  ],
+  "praise": "Taking the percent first was exactly right - the four extra hours of gulping were the step still waiting.",
+  "hint": "Find 35% of 240 first and subtract it. Then figure out how much she drinks in the next 4 hours.",
+  "victory": "Mr 6 tipped in 84 gallons of harmless rinse-water first, so Solvanne drank herself rainbow-striped and fled, too embarrassed to ever return. The dyers named their new color 'Eel Blush.'",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A long shimmering eel coiled inside a huge wooden indigo vat in a cliffside dyehouse, purple stains dripping down the staves, while a small knightly numeral 6 in a blue cape studies a chalked tally on the wall."
+}
