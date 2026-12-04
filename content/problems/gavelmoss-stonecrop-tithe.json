@@ -1,0 +1,25 @@
+{
+  "id": "gavelmoss-stonecrop-tithe",
+  "tier": "champion",
+  "title": "The Stonecrop Tithe",
+  "monster": "Gavelmoss the Quarry Assessor",
+  "story": "At the chalk quarry, Mr 6 finds the carvers trembling before Gavelmoss, a moss-furred assessor who taxes every cart of stone. Gavelmoss claims the day's haul of 480 gold crowns owes a 35% quarry tithe, then a 'dust fee' of 24 crowns on whatever is left. Mr 6 raises his sword like a pencil and starts figuring.",
+  "question": "After the 35% tithe and the 24-crown dust fee are taken from 480 gold crowns, how many crowns do the carvers keep?",
+  "answer": 288,
+  "unit": "gold crowns",
+  "distractors": [
+    312,
+    168,
+    456
+  ],
+  "solution": [
+    "The tithe is 35% of 480 = 0.35 * 480 = 168 crowns.",
+    "After the tithe: 480 - 168 = 312 crowns remain.",
+    "Take the dust fee: 312 - 24 = 288 gold crowns kept."
+  ],
+  "praise": "Finding 35% of 480 was exactly the right opening move — the dust fee just needed one more subtraction.",
+  "hint": "First work out what 35% of 480 is, then remember there are TWO charges to take away.",
+  "victory": "Mr 6 read the tithe-scroll aloud so slowly that Gavelmoss fell asleep mid-sentence and rolled downhill like a mossy boulder. The carvers paid 288 crowns into their own pockets and laughed all the way home.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A chalk-white quarry at golden hour where a moss-furred assessor with a stone gavel looms over stacked carts of pale stone while a small heroic numeral 6 in a blue cape points at a long scroll of figures."
+}

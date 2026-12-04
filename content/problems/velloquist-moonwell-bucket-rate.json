@@ -1,0 +1,25 @@
+{
+  "id": "velloquist-moonwell-bucket-rate",
+  "tier": "champion",
+  "title": "The Moonwell Rescue",
+  "monster": "Velloquist the Moonwell Slurper",
+  "story": "A shepherd boy clings to a ledge 54 feet down inside the Moonwell, and Velloquist, a slurping shadow in the water below, is drinking the well dry just to make the ledge crumble. Mr 6 grabs the winch: the bucket climbs 7.5 feet every minute but slips back 1.5 feet each minute as the frayed rope stretches. The villagers hold their breath.",
+  "question": "How many minutes will the bucket take to climb all 54 feet to the top?",
+  "answer": 9,
+  "unit": "minutes",
+  "distractors": [
+    7.2,
+    6,
+    36
+  ],
+  "solution": [
+    "Each minute the bucket really gains 7.5 - 1.5 = 6 feet.",
+    "Minutes needed: 54 / 6 = 9 minutes.",
+    "The bucket reaches the top in 9 minutes."
+  ],
+  "praise": "Dividing the depth by a climbing speed was the right instinct — the slipping-back part had to be subtracted first.",
+  "hint": "The bucket climbs and slips in the same minute — what is the NET gain per minute?",
+  "victory": "Up came the bucket in nine exact minutes, shepherd boy and all, while Velloquist slurped at a well it had never managed to empty. Mr 6 bowed and said, 'Next time, do the subtraction first.'",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A moonlit stone well at night with a rope bucket rising past glistening walls, a small shepherd boy clinging to a ledge, a dark rippling slurping shadow in the water far below, and a caped numeral-6 knight turning the winch."
+}

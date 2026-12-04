@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-04",
+  "title": "The Five-Fang Frenzy",
+  "monster": "Quintaclaw the Five-Headed Hydra",
+  "story": "Quintaclaw the Five-Headed Hydra snaps with all five heads at once, and every head hisses a number it dares Mr 6 to match. The only blade that silences a five-headed beast is a strike worth FIVE of its own — swing too small and the heads just giggle and grow back. Quintaclaw bites fast, little knight: can you swing five times bigger before the sixth head sprouts?",
+  "rule": "Strike back FIVE times as hard!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "6",
+      "answer": 30,
+      "distractors": [
+        35,
+        25,
+        11
+      ]
+    },
+    {
+      "q": "8",
+      "answer": 40,
+      "distractors": [
+        45,
+        35,
+        13
+      ]
+    },
+    {
+      "q": "12",
+      "answer": 60,
+      "distractors": [
+        50,
+        65,
+        17
+      ]
+    },
+    {
+      "q": "14",
+      "answer": 70,
+      "distractors": [
+        60,
+        75,
+        45
+      ]
+    },
+    {
+      "q": "20",
+      "answer": 100,
+      "distractors": [
+        90,
+        110,
+        25
+      ]
+    },
+    {
+      "q": "30",
+      "answer": 150,
+      "distractors": [
+        140,
+        160,
+        135
+      ]
+    },
+    {
+      "q": "24",
+      "answer": 120,
+      "distractors": [
+        110,
+        125,
+        100
+      ]
+    },
+    {
+      "q": "18",
+      "answer": 90,
+      "distractors": [
+        80,
+        95,
+        85
+      ]
+    },
+    {
+      "q": "40",
+      "answer": 200,
+      "distractors": [
+        180,
+        210,
+        45
+      ]
+    },
+    {
+      "q": "36",
+      "answer": 180,
+      "distractors": [
+        170,
+        190,
+        150
+      ]
+    }
+  ]
+}

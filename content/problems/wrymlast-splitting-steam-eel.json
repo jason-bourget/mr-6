@@ -1,0 +1,25 @@
+{
+  "id": "wrymlast-splitting-steam-eel",
+  "tier": "champion",
+  "title": "The Eel That Quarters Itself",
+  "monster": "Wrymlast the Quartering Steam Eel",
+  "story": "In the geyser caverns, Mr 6 meets Wrymlast, a steam eel that bursts into 4 smaller eels every single time it is struck. Two careless guards had already struck it twice before Mr 6 arrived, and the cavern hisses with wriggling copies. Mr 6 sheathes his sword at once — this one is won with arithmetic, not swinging.",
+  "question": "If the eel started as 1 and 2 strikes have already happened, how many eels would there be after 3 MORE strikes, if every eel present quarters itself at each strike?",
+  "answer": 1024,
+  "unit": "eels",
+  "distractors": [
+    256,
+    64,
+    20
+  ],
+  "solution": [
+    "Each strike multiplies the number of eels by 4, and 2 strikes already happened: 1 * 4 * 4 = 16 eels now.",
+    "Three more strikes: 16 * 4 = 64, then 64 * 4 = 256, then 256 * 4 = 1024.",
+    "That would be 1024 eels — so Mr 6 strikes zero more times."
+  ],
+  "praise": "Multiplying by 4 each strike was exactly right — the two strikes that already happened needed counting too.",
+  "hint": "Work out how many eels there are RIGHT NOW after the two earlier strikes, then multiply by 4 three more times.",
+  "victory": "Mr 6 chalked the number 1024 on the cavern wall and showed it to the guards, who dropped their swords in horror. Wrymlast, finally left alone, sighed a puff of steam and slithered back into its warm pool, strangely grateful.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A steamy geyser cavern lit by amber vents where a long silver steam eel coils among sixteen wriggling copies of itself, while a small numeral-6 knight holds up a chalk-scrawled number instead of a sword."
+}
