@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-05",
+  "title": "The Hundred-Stone Golem",
+  "monster": "Grummock the Shield Golem",
+  "story": "Grummock the Shield Golem lumbers out of the quarry with exactly 100 stones of armor stacked on his lumpy shoulders, and he brags that no knight can ever empty him out. Mr 6 spots the trick instantly: every hit knocks off some stones, so the only strike that matters is naming how many stones are LEFT — shout the leftover and the golem crumbles a little more. Grummock restacks himself every few seconds, so be quick, brave knight, or you'll be chipping at rocks all day!",
+  "rule": "Take it away from 100!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "10",
+      "answer": 90,
+      "distractors": [
+        80,
+        100,
+        91
+      ]
+    },
+    {
+      "q": "25",
+      "answer": 75,
+      "distractors": [
+        85,
+        65,
+        74
+      ]
+    },
+    {
+      "q": "40",
+      "answer": 60,
+      "distractors": [
+        70,
+        50,
+        66
+      ]
+    },
+    {
+      "q": "35",
+      "answer": 65,
+      "distractors": [
+        75,
+        55,
+        64
+      ]
+    },
+    {
+      "q": "62",
+      "answer": 38,
+      "distractors": [
+        48,
+        28,
+        42
+      ]
+    },
+    {
+      "q": "48",
+      "answer": 52,
+      "distractors": [
+        62,
+        42,
+        58
+      ]
+    },
+    {
+      "q": "73",
+      "answer": 27,
+      "distractors": [
+        37,
+        17,
+        33
+      ]
+    },
+    {
+      "q": "86",
+      "answer": 14,
+      "distractors": [
+        24,
+        4,
+        16
+      ]
+    },
+    {
+      "q": "57",
+      "answer": 43,
+      "distractors": [
+        53,
+        33,
+        47
+      ]
+    },
+    {
+      "q": "94",
+      "answer": 6,
+      "distractors": [
+        16,
+        4,
+        14
+      ]
+    }
+  ]
+}

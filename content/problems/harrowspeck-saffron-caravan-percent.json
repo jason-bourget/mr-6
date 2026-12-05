@@ -1,0 +1,25 @@
+{
+  "id": "harrowspeck-saffron-caravan-percent",
+  "tier": "champion",
+  "title": "The Saffron Scales of Harrowspeck",
+  "monster": "Harrowspeck the Spice Weigher",
+  "story": "At the spice bazaar of Dune's End, Harrowspeck the Spice Weigher presses her crooked thumb on the scales and charges wanderers whatever she pleases. Mr 6 watches her weigh out saffron for a line of worried farmers, his helmet tipped back, doing sums in his head. 'You cannot haggle,' she hisses. 'You can only pay.' Mr 6 smiles — he never haggles, he calculates.",
+  "question": "Harrowspeck prices a sack of saffron at 240 gold crowns, then adds a 25% 'weighing fee', and then adds a 10% 'dust fee' on top of that new total. How many gold crowns does the sack cost in the end?",
+  "answer": 330,
+  "unit": "gold crowns",
+  "distractors": [
+    300,
+    324,
+    360
+  ],
+  "solution": [
+    "The weighing fee is 240 * 0.25 = 60 crowns, so the price becomes 240 + 60 = 300 crowns.",
+    "The dust fee is 10% of the NEW total: 300 * 0.10 = 30 crowns.",
+    "300 + 30 = 330 gold crowns in the end."
+  ],
+  "praise": "Stacking the fees one at a time was exactly right — the second fee just had to be taken on the new total, not the old one.",
+  "hint": "Work the fees in order: find the price after the 25% fee first, then take 10% of THAT number.",
+  "victory": "Mr 6 announced the true total before Harrowspeck finished scribbling, and the crowd cheered so loudly her crooked scales rattled honest. She now weighs saffron perfectly, and grumbles about it daily.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A hunched, many-armed spice merchant monster with brass scales under striped desert awnings, golden saffron dust glittering in warm afternoon light, as a small brave numeral 6 in a blue cape points confidently at the ledger."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "kolvathrene-glacier-bucket-rate",
+  "tier": "champion",
+  "title": "The Melting Stair of Kolvathrene",
+  "monster": "Kolvathrene the Thaw Lurker",
+  "story": "Deep in the Blue Stair glacier, Kolvathrene the Thaw Lurker breathes warm fog to melt an ice cellar where six snow-hares are sheltering. Meltwater is pouring into the cellar fast, and Mr 6 has a chain of villagers with buckets. He needs to know whether the bailing will outrun the flood — and how long the hares have.",
+  "question": "Meltwater pours into the cellar at 14 gallons per minute while the bucket chain bails out 9.5 gallons per minute. The cellar can hold 72 more gallons before the hares must swim. How many minutes until it reaches that level?",
+  "answer": 16,
+  "unit": "minutes",
+  "distractors": [
+    4.5,
+    7.6,
+    23.5
+  ],
+  "solution": [
+    "The water really rises by 14 - 9.5 = 4.5 gallons each minute.",
+    "Time to add 72 gallons: 72 / 4.5 = 16 minutes.",
+    "The hares have 16 minutes."
+  ],
+  "praise": "Dividing by a rate was exactly the right move — the rate just needed to be the NET gain, pour-in minus bail-out.",
+  "hint": "The buckets fight the flood: first find how much the water level actually gains in one minute.",
+  "victory": "Mr 6 used fourteen of those sixteen minutes to carve an escape ramp, and all six snow-hares skated out dry. Kolvathrene huffed so hard she fogged her own eyes and lost track of the whole thing.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A long-necked steaming frost lurker breathing warm mist into a blue ice cellar as meltwater rises around huddled snow-hares, villagers passing buckets up a glittering ice stair, a small numeral-6 knight directing them with his sword raised."
+}

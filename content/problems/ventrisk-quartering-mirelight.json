@@ -1,0 +1,25 @@
+{
+  "id": "ventrisk-quartering-mirelight",
+  "tier": "champion",
+  "title": "Ventrisk and the Quartering Mirelight",
+  "monster": "Ventrisk the Quartering Mirelight",
+  "story": "In the drowned chapel of Fen Hollow, a single pale Mirelight drifts above the water, and every time a sword touches it, it bursts into four smaller Mirelights. Three knights before Mr 6 swung three times each and fled from the glowing swarm. Mr 6 sits on a pew, counts, and decides exactly how many swings are safe.",
+  "question": "One Mirelight becomes 4 when struck, and each of those becomes 4 more when struck, and so on. If Mr 6 strikes every Mirelight present four times in a row (each round, all of them split), how many Mirelights would be floating after the fourth round?",
+  "answer": 256,
+  "unit": "Mirelights",
+  "distractors": [
+    16,
+    64,
+    1024
+  ],
+  "solution": [
+    "Round 1: 1 * 4 = 4 Mirelights. Round 2: 4 * 4 = 16 Mirelights.",
+    "Round 3: 16 * 4 = 64 Mirelights. Round 4: 64 * 4 = 256 Mirelights.",
+    "So there would be 256 Mirelights — which is why Mr 6 wisely swung zero times."
+  ],
+  "praise": "Multiplying by 4 each round was the right engine — it just needed to run for all four rounds.",
+  "hint": "Each round multiplies the whole swarm by 4. Write the count after each round: 1, then 4, then...",
+  "victory": "Instead of swinging, Mr 6 cupped the single Mirelight in his hands and carried it to the chapel window, where it became a harmless nightlight for the fen. Not one splinter of light was wasted.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A glowing pale wisp-creature hovering over black flooded chapel water, ghostly reflections rippling, a small numeral-6 knight sheathing his sword thoughtfully in cool blue moonlight."
+}
