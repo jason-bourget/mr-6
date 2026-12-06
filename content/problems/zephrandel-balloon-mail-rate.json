@@ -1,0 +1,25 @@
+{
+  "id": "zephrandel-balloon-mail-rate",
+  "tier": "champion",
+  "title": "The Mail That Never Arrives",
+  "monster": "Zephrandel the Letter Lurcher",
+  "story": "High above the Quilted Valley, Mr 6 clings to the rail of the mail balloon while Zephrandel the Letter Lurcher, a long ribbony sky-eel, drags the basket backward with her tail. The balloon's propeller pushes it forward at 18 leagues per hour, but Zephrandel hauls it back at 11.5 leagues per hour. The mountain post office is 26 leagues ahead, and the valley children's birthday letters are inside.",
+  "question": "At that net speed, how many hours will it take the balloon to cover the 26 leagues to the post office?",
+  "answer": 4,
+  "unit": "hours",
+  "distractors": [
+    6.5,
+    1.44,
+    26
+  ],
+  "solution": [
+    "Net speed is the push minus the pull: 18 - 11.5 = 6.5 leagues per hour.",
+    "Time = distance ÷ net speed: 26 ÷ 6.5 = 4.",
+    "The balloon reaches the post office in 4 hours."
+  ],
+  "praise": "Finding the speed difference is exactly the right move — the last step was dividing the 26 leagues by that net speed.",
+  "hint": "The balloon gains ground each hour only by the amount the propeller beats the tail-pull. What is that gain per hour?",
+  "victory": "Zephrandel tugged for four solid hours and arrived at the post office exhausted — where Mr 6 handed her a letter addressed to her. She has been the valley's fastest mail carrier ever since.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A striped mail balloon straining above patchwork valleys at golden hour, a ribbon-like sky-eel coiled around its basket rope, while a brave numeral-six knight in a blue cape checks a pocket chart."
+}

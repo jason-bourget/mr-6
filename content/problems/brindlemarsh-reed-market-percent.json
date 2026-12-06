@@ -1,0 +1,25 @@
+{
+  "id": "brindlemarsh-reed-market-percent",
+  "tier": "champion",
+  "title": "The Ninety-Percent Promise",
+  "monster": "Brindlemarsh the Reed Assessor",
+  "story": "At the floating reed market, Brindlemarsh the Reed Assessor — a heron-necked bogle with a brass ledger — charges the weavers a \"small tax.\" The village's woven mats sell for 240 gold crowns in total, but Brindlemarsh takes 35% of that, then charges a flat 14-crown dock fee on top.",
+  "question": "How many gold crowns do the weavers keep after both charges?",
+  "answer": 142,
+  "unit": "crowns",
+  "distractors": [
+    156,
+    84,
+    226
+  ],
+  "solution": [
+    "The tax is 35% of 240: 0.35 × 240 = 84 crowns.",
+    "Subtract the tax: 240 - 84 = 156 crowns.",
+    "Subtract the dock fee: 156 - 14 = 142 crowns kept."
+  ],
+  "praise": "Taking 35% of 240 was spot on — the dock fee just needed to come off at the end too.",
+  "hint": "Find 35% of 240 first, take it away, and don't forget the flat fee that comes after.",
+  "victory": "Mr 6 read the ledger aloud and found Brindlemarsh had charged the dock fee eleven times before; the heron-bogle turned pink, refunded everyone, and now works as the market's honest (and very nervous) scorekeeper.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A bustling floating market of reed rafts at misty dawn, a tall heron-necked bogle clutching a brass ledger, a small numeral-six knight standing on a stack of woven mats pointing at the figures."
+}

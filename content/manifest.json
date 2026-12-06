@@ -392,6 +392,9 @@
     "problems/velloquist-moonwell-bucket-rate.json",
     "problems/harrowspeck-saffron-caravan-percent.json",
     "problems/ventrisk-quartering-mirelight.json",
-    "problems/kolvathrene-glacier-bucket-rate.json"
+    "problems/kolvathrene-glacier-bucket-rate.json",
+    "problems/zephrandel-balloon-mail-rate.json",
+    "problems/ossivane-crypt-quartering-sparks.json",
+    "problems/brindlemarsh-reed-market-percent.json"
   ]
 }

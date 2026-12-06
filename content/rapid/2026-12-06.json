@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-06",
+  "title": "The Fourfold Fury",
+  "monster": "Quadrex the Four-Headed Hydra",
+  "story": "Quadrex the Four-Headed Hydra hisses from the swamp of Soggy Sums, and every head sneers that a single knight can only strike once. Mr 6 grins, lifts his blade, and vows to answer each head at the same time — one swing times FOUR — because a hydra that bites in fours must be beaten in fours. Quadrex regrows a head every few seconds, brave knight, so you'd better be faster than it is slimy!",
+  "rule": "Strike back FOUR times as hard!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "5",
+      "answer": 20,
+      "distractors": [
+        10,
+        15,
+        25
+      ]
+    },
+    {
+      "q": "7",
+      "answer": 28,
+      "distractors": [
+        14,
+        21,
+        32
+      ]
+    },
+    {
+      "q": "12",
+      "answer": 48,
+      "distractors": [
+        24,
+        36,
+        44
+      ]
+    },
+    {
+      "q": "15",
+      "answer": 60,
+      "distractors": [
+        45,
+        50,
+        64
+      ]
+    },
+    {
+      "q": "20",
+      "answer": 80,
+      "distractors": [
+        40,
+        60,
+        88
+      ]
+    },
+    {
+      "q": "11",
+      "answer": 44,
+      "distractors": [
+        22,
+        33,
+        48
+      ]
+    },
+    {
+      "q": "18",
+      "answer": 72,
+      "distractors": [
+        36,
+        54,
+        82
+      ]
+    },
+    {
+      "q": "25",
+      "answer": 100,
+      "distractors": [
+        50,
+        75,
+        90
+      ]
+    },
+    {
+      "q": "35",
+      "answer": 140,
+      "distractors": [
+        70,
+        105,
+        120
+      ]
+    },
+    {
+      "q": "45",
+      "answer": 180,
+      "distractors": [
+        90,
+        135,
+        160
+      ]
+    }
+  ]
+}

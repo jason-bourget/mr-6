@@ -1,0 +1,25 @@
+{
+  "id": "ossivane-crypt-quartering-sparks",
+  "tier": "champion",
+  "title": "The Sparks That Split in Four",
+  "monster": "Ossivane the Quartering Sparkwight",
+  "story": "In the chalk crypt beneath Hollowbell, Mr 6 meets Ossivane the Quartering Sparkwight, a hovering bead of cold light. Every time a torch flame touches her, she splits into 4 sparks — and each of those will split into 4 again at the next touch. The crypt guards have already swung their torches once, leaving 4 sparks drifting in the dark.",
+  "question": "If the guards swing their torches 3 more times after that first swing, how many sparks will be drifting in the crypt?",
+  "answer": 256,
+  "unit": "sparks",
+  "distractors": [
+    64,
+    16,
+    20
+  ],
+  "solution": [
+    "After the first swing there are 4 sparks.",
+    "Each further swing multiplies the count by 4: 4 × 4 = 16, 16 × 4 = 64, 64 × 4 = 256.",
+    "There would be 256 sparks drifting in the crypt."
+  ],
+  "praise": "Multiplying by 4 each swing was the right engine — it just needed one more turn of the crank to count all four swings.",
+  "hint": "Start at 4 sparks and multiply by 4 once for each extra swing — count carefully how many extra swings there are.",
+  "victory": "Mr 6 told the guards to sheathe their torches and simply hold up a mirror; 256 sparks saw 256 sparks, decided the crypt was crowded, and politely drifted out the vent.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A chalk-white crypt corridor glittering with hundreds of tiny blue-white sparks, a small numeral-six knight calmly raising a polished shield-mirror, torchlight and cold glow mixing in the gloom."
+}
