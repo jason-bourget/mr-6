@@ -1,0 +1,25 @@
+{
+  "id": "glisswade-glacier-ferry-rate",
+  "tier": "champion",
+  "title": "The Melting Ferry Run",
+  "monster": "Glisswade the Thaw Lurker",
+  "story": "Glisswade the Thaw Lurker breathes warm fog under the ice bridge of Coldspire, melting it from both ends. Thirty-two stranded lamb-herders stand on the far side, and the only way across is Mr 6's little sled-ferry, which carries 5 passengers per trip and takes 4 minutes for each round trip. The bridge of ice has 48 minutes left before it gives way.",
+  "question": "If Mr 6 carries 5 herders per trip and each trip takes 4 minutes, how many minutes does he need to carry all 32 herders across?",
+  "answer": 28,
+  "unit": "minutes",
+  "distractors": [
+    26,
+    24,
+    32
+  ],
+  "solution": [
+    "Trips needed: 32 / 5 = 6.4, and you cannot run a partial trip, so round up to 7 trips.",
+    "Time: 7 trips x 4 minutes = 28 minutes.",
+    "Mr 6 needs 28 minutes - comfortably inside the 48 the ice has left."
+  ],
+  "praise": "Dividing to find the trips was exactly the right move - the leftover herders just needed one more whole trip of their own.",
+  "hint": "How many trips does it take to move 32 people 5 at a time? Remember the last few riders still need a full trip.",
+  "victory": "Mr 6 made the last crossing with 2 minutes to spare and a lamb asleep on his helmet. Glisswade huffed one more warm breath, saw an empty bridge, and slunk off to fog up somebody else's schedule.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A long-necked misty-breathed lurker exhaling warm fog beneath a cracking blue ice bridge, as a number-six knight in a blue cape steers a small sled-ferry packed with bundled herders across a glacier channel at dusk."
+}

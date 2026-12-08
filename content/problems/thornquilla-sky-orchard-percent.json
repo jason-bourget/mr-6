@@ -1,0 +1,25 @@
+{
+  "id": "thornquilla-sky-orchard-percent",
+  "tier": "champion",
+  "title": "The Sky Orchard Toll",
+  "monster": "Thornquilla the Cloud Wasp Baroness",
+  "story": "High above the clouds, a floating orchard of silver pears feeds the whole village of Nimbledown, but Thornquilla the Cloud Wasp Baroness has claimed it. She buzzes over the harvest crates and announces her tax: she will take 40% of the pears, and then 25% of whatever is left. Mr 6 pulls out his scratch slate, because the Baroness is counting on nobody doing the second step.",
+  "question": "The harvest is 480 silver pears. After Thornquilla takes 40%, then takes 25% of what remains, how many pears are left for the village?",
+  "answer": 216,
+  "unit": "pears",
+  "distractors": [
+    288,
+    168,
+    120
+  ],
+  "solution": [
+    "Thornquilla's first bite leaves 100% - 40% = 60%, so 480 x 0.6 = 288 pears remain.",
+    "Her second bite leaves 75% of those: 288 x 0.75 = 216 pears.",
+    "The village keeps 216 pears."
+  ],
+  "praise": "Taking the percent off was exactly right - the Baroness just stings twice, so the second bite needed its own subtraction.",
+  "hint": "After the first tax, how many pears are sitting in the crates? Take the second percent of THAT number, not of 480.",
+  "victory": "Mr 6 read the total back to her so fast that Thornquilla dropped her ledger into a cloud. 'Fine,' she buzzed, 'but only because you did the second step' - and she flew off to tax somebody with worse arithmetic.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A huge striped wasp baroness in a tiny tax-collector hat hovering over floating orchard islands of silver pear trees, while a brave number-six knight with a blue cape holds up a chalk slate in golden sunset clouds."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "murkvane-sixfold-sinkhole",
+  "tier": "champion",
+  "title": "The Sixfold Sinkhole",
+  "monster": "Murkvane the Sextupling Mudling",
+  "story": "In the drowned quarry of Sodden Hollow, Mr 6 meets a mudling that laughs at swords: strike it once and it splits into six smaller mudlings, each as noisy as the first. Murkvane starts as a single blob and dares Mr 6 to swing. Mr 6 sheathes his sword and does the arithmetic instead — because he wants to know how bad swinging three times would be.",
+  "question": "Murkvane starts as 1 mudling, and every strike turns EVERY mudling into 6. How many mudlings would there be after 3 strikes?",
+  "answer": 216,
+  "unit": "mudlings",
+  "distractors": [
+    18,
+    36,
+    42
+  ],
+  "solution": [
+    "After 1 strike: 1 x 6 = 6 mudlings.",
+    "After 2 strikes: 6 x 6 = 36 mudlings; after 3 strikes: 36 x 6 = 216 mudlings.",
+    "That would be 216 mudlings - so Mr 6 keeps his sword down."
+  ],
+  "praise": "You spotted that each strike multiplies - the trick is that it multiplies the WHOLE crowd, not just the first blob.",
+  "hint": "Work one strike at a time: 1 becomes 6, then each of those 6 becomes 6 more. Write the running total down.",
+  "victory": "Mr 6 showed Murkvane the number 216 and said, 'You'd have to split a sixth of my family name into mud.' The mudling was so flattered to be compared to a six that it slurped back into one polite blob and offered directions out of the quarry.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A grinning blob of glistening mud rearing up in a flooded stone quarry under grey drizzle, while a small number-six knight calmly lowers his sword and holds up three fingers."
+}
