@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-08",
+  "title": "The Triple Strike",
+  "monster": "Trifang the Three-Headed Echo Wyrm",
+  "story": "Trifang the Echo Wyrm has three snapping heads, and every head screams the same number at Mr 6 like a thunderclap. A single sword swing just bounces off — but if Mr 6 answers each roar with TRIPLE its force, one blow silences all three heads at once. The wyrm's heads are already inhaling for the next shout, brave knight, so swing fast!",
+  "rule": "Strike back with TRIPLE the force!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "4",
+      "answer": 12,
+      "distractors": [
+        8,
+        7,
+        16
+      ]
+    },
+    {
+      "q": "7",
+      "answer": 21,
+      "distractors": [
+        14,
+        24,
+        18
+      ]
+    },
+    {
+      "q": "12",
+      "answer": 36,
+      "distractors": [
+        24,
+        33,
+        39
+      ]
+    },
+    {
+      "q": "15",
+      "answer": 45,
+      "distractors": [
+        30,
+        55,
+        35
+      ]
+    },
+    {
+      "q": "20",
+      "answer": 60,
+      "distractors": [
+        40,
+        50,
+        600
+      ]
+    },
+    {
+      "q": "24",
+      "answer": 72,
+      "distractors": [
+        48,
+        62,
+        76
+      ]
+    },
+    {
+      "q": "30",
+      "answer": 90,
+      "distractors": [
+        60,
+        80,
+        900
+      ]
+    },
+    {
+      "q": "33",
+      "answer": 99,
+      "distractors": [
+        66,
+        93,
+        96
+      ]
+    },
+    {
+      "q": "45",
+      "answer": 135,
+      "distractors": [
+        90,
+        125,
+        145
+      ]
+    },
+    {
+      "q": "70",
+      "answer": 210,
+      "distractors": [
+        140,
+        180,
+        211
+      ]
+    }
+  ]
+}

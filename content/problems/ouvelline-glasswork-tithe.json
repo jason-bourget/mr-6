@@ -1,0 +1,25 @@
+{
+  "id": "ouvelline-glasswork-tithe",
+  "tier": "champion",
+  "title": "The Stained-Glass Tithe",
+  "monster": "Ouvelline the Pane Assessor",
+  "story": "In the Cathedral of Colored Light, Ouvelline the Pane Assessor flutters between windows charging the glaziers an unfair tithe. She demands 40% of every panel's value in moonstone shards — and today the guild has three panels worth 150, 240, and 210 shards.",
+  "question": "How many moonstone shards would Ouvelline's 40% tithe take from all three panels together?",
+  "answer": 240,
+  "unit": "shards",
+  "distractors": [
+    600,
+    360,
+    96
+  ],
+  "solution": [
+    "Add the panel values: 150 + 240 + 210 = 600 shards.",
+    "Take 40% of that: 600 × 0.4 = 240.",
+    "Ouvelline's tithe would take 240 shards."
+  ],
+  "praise": "Adding the three panels first was the perfect opening move — the percent step was the one still waiting.",
+  "hint": "Find the total value of all three panels before you take any percent of it.",
+  "victory": "Mr 6 showed her the sum on a chalk slate, then the guild charter: tithes above 200 shards need a bishop's seal. Ouvelline fluttered off grumbling in six colors at once.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A small knightly numeral six holding a chalk slate beneath towering stained-glass windows while a moth-winged assessor in robes hovers with a ledger, rainbow light pooling on the stone floor."
+}

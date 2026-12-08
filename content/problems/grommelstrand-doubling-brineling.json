@@ -1,0 +1,25 @@
+{
+  "id": "grommelstrand-doubling-brineling",
+  "tier": "champion",
+  "title": "The Doubling Brineling",
+  "monster": "Grommelstrand the Splitting Brineling",
+  "story": "In the tide caves below Saltspar, Mr 6 meets Grommelstrand — a jelly-bodied brineling that splits into two whenever a blade touches it. There are 3 of them now, and the cave's narrow mouth will jam shut if more than 40 brinelings crowd it. Mr 6 counts on his fingers before swinging.",
+  "question": "If Mr 6 strikes every single brineling once, and then strikes every brineling again, and then once more a third time, how many brinelings will there be?",
+  "answer": 24,
+  "unit": "brinelings",
+  "distractors": [
+    6,
+    12,
+    9
+  ],
+  "solution": [
+    "After the first round every brineling doubles: 3 × 2 = 6.",
+    "Second round: 6 × 2 = 12. Third round: 12 × 2 = 24.",
+    "There would be 24 brinelings — so Mr 6 wisely sheathes his sword instead."
+  ],
+  "praise": "You tracked the doubling — the trick was doing it for all three rounds, not stopping early.",
+  "hint": "Doubling three times means multiplying by 2, then by 2 again, then by 2 once more.",
+  "victory": "Mr 6 put his sword away, scooped the three brinelings into his helmet, and carried them to a tidepool. 'Multiply all you like out here,' he said. 'There's room.'",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A caped numeral-six knight thoughtfully sheathing his sword in a glowing turquoise tide cave as three wobbling jelly creatures quiver on the wet rocks, cool shimmering light."
+}

@@ -395,6 +395,9 @@
     "problems/kolvathrene-glacier-bucket-rate.json",
     "problems/zephrandel-balloon-mail-rate.json",
     "problems/ossivane-crypt-quartering-sparks.json",
-    "problems/brindlemarsh-reed-market-percent.json"
+    "problems/brindlemarsh-reed-market-percent.json",
+    "problems/skaldraven-ropewalk-rescue.json",
+    "problems/ouvelline-glasswork-tithe.json",
+    "problems/grommelstrand-doubling-brineling.json"
   ]
 }

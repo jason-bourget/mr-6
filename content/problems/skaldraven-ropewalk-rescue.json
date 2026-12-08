@@ -1,0 +1,25 @@
+{
+  "id": "skaldraven-ropewalk-rescue",
+  "tier": "champion",
+  "title": "The Ropewalk Rescue",
+  "monster": "Skaldraven the Rope Nibbler",
+  "story": "High over the Chasm of Gulls, a woven rope bridge holds three stranded goat-herders — and Skaldraven, a rat-winged nibbler, is chewing the rope strand by strand. Mr 6 measures the rope: 48 feet of it still stretches to safety, and the nibbler eats 1.5 feet of rope every minute. Mr 6 can crank the rescue winch to reel the bridge in at 4.5 feet per minute.",
+  "question": "If Mr 6 cranks while Skaldraven keeps chewing, how many minutes until all 48 feet of rope are reeled in and the herders are safe?",
+  "answer": 16,
+  "unit": "minutes",
+  "distractors": [
+    10.67,
+    32,
+    8
+  ],
+  "solution": [
+    "Each minute the rope really comes in by 4.5 - 1.5 = 3 feet.",
+    "Divide the rope length by the real gain: 48 ÷ 3 = 16.",
+    "Mr 6 needs 16 minutes to reel everyone to safety."
+  ],
+  "praise": "Dividing by a rate was exactly right — the missing step was subtracting the chewing from the cranking first.",
+  "hint": "Mr 6 gains rope and Skaldraven takes rope away. What is the NET gain in one minute?",
+  "victory": "At minute sixteen the herders tumbled onto solid stone, and Skaldraven was left gnawing one sad, empty knot. 'Rope's all gone,' shrugged Mr 6, 'but I hear hay is delicious.'",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A brave numeral-six knight with a blue cape cranking a winch at a windy cliff edge while a rat-winged creature chews a swaying rope bridge above a misty gull-filled chasm, dramatic dawn light."
+}
