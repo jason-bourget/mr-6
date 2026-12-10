@@ -1,0 +1,25 @@
+{
+  "id": "calcivane-crypt-quartering-chill",
+  "tier": "champion",
+  "title": "The Quartering Chill of the Salt Crypt",
+  "monster": "Calcivane the Quartering Chill",
+  "story": "Deep in the Salt Crypt, Calcivane the Quartering Chill is a frost that splits into four smaller frosts every time it is struck — and each new frost is weaker, but there are more of them. Mr 6 counts 3 frost-motes drifting over the crypt's warm spring, and he knows that if he strikes them twice, their count quarters out of control. Instead, he does the arithmetic on his gauntlet first.",
+  "question": "If Mr 6 struck the frost three times in a row — each strike turning every single mote into 4 motes — how many motes would be drifting in the crypt?",
+  "answer": 192,
+  "unit": "motes",
+  "distractors": [
+    48,
+    36,
+    12
+  ],
+  "solution": [
+    "After one strike: 3 x 4 = 12 motes.",
+    "After two strikes: 12 x 4 = 48 motes; after three: 48 x 4 = 192 motes.",
+    "Three strikes would make 192 motes — so Mr 6 wisely strikes none."
+  ],
+  "praise": "Multiplying by 4 was the right move — the trick was doing it once for each of the three strikes, not just one or two.",
+  "hint": "Work one strike at a time and write the new total down before the next strike.",
+  "victory": "Mr 6 sheathed his sword, nudged the warm spring open instead, and the 3 motes melted into one friendly puddle. 'Two hundred frosts avoided,' he said, 'by thinking for ten seconds.'",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A pale blue swirl of frost-motes hovering above a steaming spring in a glittering salt crypt, with a small armored numeral 6 calmly sheathing his sword instead of swinging it."
+}

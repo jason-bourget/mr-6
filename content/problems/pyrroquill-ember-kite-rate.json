@@ -1,0 +1,25 @@
+{
+  "id": "pyrroquill-ember-kite-rate",
+  "tier": "champion",
+  "title": "The Ember Kite's Burning Tether",
+  "monster": "Pyrroquill the Ember Kite",
+  "story": "High over the Cinder Steppe, Pyrroquill the Ember Kite has snatched the village's supply kite and is gliding away with three dozing shepherd pups in its basket. Mr 6 grabs the tether rope and hauls himself up hand over hand, climbing 14 feet every minute — but the Ember Kite's smouldering tail burns the rope away from the top at 6.5 feet each minute. The rope is 90 feet long from Mr 6's hands to the basket.",
+  "question": "How many minutes until Mr 6 reaches the basket?",
+  "answer": 12,
+  "unit": "minutes",
+  "distractors": [
+    7.5,
+    20.5,
+    6.43
+  ],
+  "solution": [
+    "Each minute Mr 6 really gains 14 - 6.5 = 7.5 feet of rope.",
+    "Time needed: 90 / 7.5 = 12 minutes.",
+    "Mr 6 reaches the basket in 12 minutes."
+  ],
+  "praise": "Spotting that two rates were fighting each other is exactly right — the missing step was subtracting the burn rate before dividing.",
+  "hint": "Mr 6 climbs up while the rope burns down — what is his true gain in one minute?",
+  "victory": "Mr 6 swung into the basket with three seconds and three snoring pups to spare, and Pyrroquill, startled by a polite 'excuse me,' dropped the whole kite into a haystack. The pups never even woke up.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A fiery orange kite-bird trailing smouldering feathers soars over a dusky ash-plain while a small knightly numeral 6 in a blue cape climbs a glowing rope toward a wicker basket of sleeping puppies."
+}

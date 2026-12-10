@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-10",
+  "title": "The Slime That Split",
+  "monster": "Gloopzilla the Splitting Slime",
+  "story": "Gloopzilla the Splitting Slime grows every time she's hit wrong — one sloppy swing and she becomes two gurgling blobs of giggling goo. Mr 6 knows the secret: a blade stroke of EXACTLY half her size cancels her out, because a slime cut perfectly in two simply cancels itself in a puff of bubbles. She's bubbling up fast, Knight — can you halve her before she doubles?",
+  "rule": "Cut it exactly in HALF!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "18",
+      "answer": 9,
+      "distractors": [
+        8,
+        12,
+        36
+      ]
+    },
+    {
+      "q": "26",
+      "answer": 13,
+      "distractors": [
+        12,
+        16,
+        52
+      ]
+    },
+    {
+      "q": "44",
+      "answer": 22,
+      "distractors": [
+        21,
+        24,
+        11
+      ]
+    },
+    {
+      "q": "70",
+      "answer": 35,
+      "distractors": [
+        30,
+        45,
+        25
+      ]
+    },
+    {
+      "q": "58",
+      "answer": 29,
+      "distractors": [
+        28,
+        24,
+        39
+      ]
+    },
+    {
+      "q": "86",
+      "answer": 43,
+      "distractors": [
+        42,
+        34,
+        38
+      ]
+    },
+    {
+      "q": "112",
+      "answer": 56,
+      "distractors": [
+        55,
+        66,
+        46
+      ]
+    },
+    {
+      "q": "134",
+      "answer": 67,
+      "distractors": [
+        66,
+        57,
+        72
+      ]
+    },
+    {
+      "q": "150",
+      "answer": 75,
+      "distractors": [
+        70,
+        55,
+        85
+      ]
+    },
+    {
+      "q": "248",
+      "answer": 124,
+      "distractors": [
+        122,
+        142,
+        114
+      ]
+    }
+  ]
+}

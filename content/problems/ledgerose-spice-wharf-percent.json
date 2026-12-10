@@ -1,0 +1,25 @@
+{
+  "id": "ledgerose-spice-wharf-percent",
+  "tier": "champion",
+  "title": "The Spice Wharf Skimmer",
+  "monster": "Ledgerose the Wharf Assessor",
+  "story": "At the Spice Wharf, Ledgerose the Wharf Assessor taxes every crate of saffron-moss that the river families bring in. Today the families landed goods worth 480 gold crowns, and Ledgerose's crooked ledger takes 35% as a 'landing tithe' plus a flat 22 crowns for 'rope wear.' Mr 6 asks to see the ledger — and the realm's true law allows only a 15% tithe and no rope fee at all.",
+  "question": "How many crowns must Ledgerose hand back to the families?",
+  "answer": 118,
+  "unit": "crowns",
+  "distractors": [
+    96,
+    190,
+    72
+  ],
+  "solution": [
+    "Ledgerose took 480 x 0.35 = 168 crowns, plus 22 = 190 crowns.",
+    "The lawful tithe is only 480 x 0.15 = 72 crowns.",
+    "Refund: 190 - 72 = 118 crowns."
+  ],
+  "praise": "Finding both percentages was strong thinking — the step left out was adding the 22-crown rope fee into what he actually took.",
+  "hint": "First work out everything Ledgerose collected, then work out what he was allowed to collect, then compare.",
+  "victory": "Mr 6 tipped the crooked ledger upside down and 118 crowns rained onto the dock. Ledgerose now works as an honest weight-checker, supervised by a very suspicious seagull.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A long-nosed assessor creature in a moss-green coat clutching a huge ledger on a sunlit spice wharf, coins tumbling from its sleeves while a small caped numeral 6 points calmly at a column of figures."
+}
