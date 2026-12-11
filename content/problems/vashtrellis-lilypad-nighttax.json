@@ -1,0 +1,25 @@
+{
+  "id": "vashtrellis-lilypad-nighttax",
+  "tier": "champion",
+  "title": "The Lily-Pad Night Market",
+  "monster": "Vashtrellis the Night-Tax Heron",
+  "story": "The swamp market floats on lily pads, and Mr 6 needs rope to haul a stuck reed-barge full of sleepy frogs back to shore. Vashtrellis the Night-Tax Heron stalks the stalls on stilt legs, stamping a glowing surcharge onto every price after sundown. \"Nothing is cheap at night,\" she croaks.",
+  "question": "Mr 6 buys 7 coils of rope at 12 sunflake coins each, then Vashtrellis adds her night-tax of 25% on top of that total. He hands over a dragon-scale chit worth 30 sunflake coins as part of the payment. How many sunflake coins does Mr 6 still owe?",
+  "answer": 75,
+  "unit": "sunflake coins",
+  "distractors": [
+    84,
+    105,
+    54
+  ],
+  "solution": [
+    "Rope first: 7 × 12 = 84 sunflake coins.",
+    "Night-tax: 25% of 84 = 21, so the bill is 84 + 21 = 105.",
+    "Trade in the chit: 105 - 30 = 75 sunflake coins still owed."
+  ],
+  "praise": "Totalling the rope first was the right opening move — the tax had to go on BEFORE the chit came off.",
+  "hint": "Find the plain cost of the rope first, then add the heron's extra quarter, and only then take off the chit.",
+  "victory": "Mr 6 paid to the exact coin, and Vashtrellis — who had never met a customer who could out-count her — folded her stilt legs and flapped off into the reeds, muttering about sixes.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A moonlit swamp market of glowing lily-pad stalls, a tall stilt-legged heron merchant stamping luminous price tags, with Mr 6 the knightly numeral counting coils of rope on the floating boards."
+}

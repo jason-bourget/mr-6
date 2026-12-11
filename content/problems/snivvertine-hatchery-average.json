@@ -1,0 +1,25 @@
+{
+  "id": "snivvertine-hatchery-average",
+  "tier": "champion",
+  "title": "The Warm-Stone Hatchery",
+  "monster": "Snivvertine the Heat Weevil",
+  "story": "Deep in a volcano's cellar, five nests of dragon eggs rest on warm stones. Snivvertine the Heat Weevil has been sipping the warmth out of them, and the hatchery keeper is in tears. Mr 6 checks the warmth gauge on each nest, scratch-paper ready.",
+  "question": "The first four nests read 71, 64, 58, and 69 ember-degrees, and the eggs only hatch if the five nests AVERAGE 67 ember-degrees. How many ember-degrees must the fifth nest reach?",
+  "answer": 73,
+  "unit": "ember-degrees",
+  "distractors": [
+    67,
+    65.5,
+    335
+  ],
+  "solution": [
+    "For an average of 67 across 5 nests, the total must be 67 × 5 = 335 ember-degrees.",
+    "The first four nests add to 71 + 64 + 58 + 69 = 262.",
+    "So the fifth nest needs 335 - 262 = 73 ember-degrees."
+  ],
+  "praise": "Thinking about the average was the perfect start — the trick is turning the average into a TOTAL first, then subtracting what you already have.",
+  "hint": "If five numbers average 67, what do all five add up to together?",
+  "victory": "Mr 6 banked the fifth nest to exactly 73, the shells cracked in a chorus of squeaks, and Snivvertine fled the hatchery complaining that this knight was far too warm-blooded for a numeral.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A glowing volcanic cellar with five stone nests of dragon eggs, a frost-grey weevil siphoning shimmering heat into its belly, and Mr 6 the caped numeral six reading a brass warmth gauge in the amber light."
+}

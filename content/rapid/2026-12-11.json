@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-11",
+  "title": "The Sixfold Strike",
+  "monster": "Hexagrim the Six-Headed Hydra",
+  "story": "Hexagrim the Six-Headed Hydra hisses from the moat of the Numeral Keep, and every head sneers the same insult: 'You are only ONE six!' But Mr 6 knows his secret power — whatever force a head spits at him, he hurls it back multiplied by six, one blazing strike per head. Six heads mean six chances to flinch, so think fast, knight: can you multiply before Hexagrim can hiss?",
+  "rule": "Strike back SIX times as hard!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "3",
+      "answer": 18,
+      "distractors": [
+        15,
+        21,
+        24
+      ]
+    },
+    {
+      "q": "5",
+      "answer": 30,
+      "distractors": [
+        25,
+        35,
+        20
+      ]
+    },
+    {
+      "q": "7",
+      "answer": 42,
+      "distractors": [
+        36,
+        48,
+        35
+      ]
+    },
+    {
+      "q": "9",
+      "answer": 54,
+      "distractors": [
+        45,
+        63,
+        56
+      ]
+    },
+    {
+      "q": "11",
+      "answer": 66,
+      "distractors": [
+        60,
+        76,
+        56
+      ]
+    },
+    {
+      "q": "12",
+      "answer": 72,
+      "distractors": [
+        62,
+        78,
+        66
+      ]
+    },
+    {
+      "q": "15",
+      "answer": 90,
+      "distractors": [
+        80,
+        95,
+        75
+      ]
+    },
+    {
+      "q": "20",
+      "answer": 120,
+      "distractors": [
+        110,
+        126,
+        100
+      ]
+    },
+    {
+      "q": "25",
+      "answer": 150,
+      "distractors": [
+        125,
+        160,
+        140
+      ]
+    },
+    {
+      "q": "50",
+      "answer": 300,
+      "distractors": [
+        250,
+        350,
+        30
+      ]
+    }
+  ]
+}

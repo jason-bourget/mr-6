@@ -1,0 +1,25 @@
+{
+  "id": "clinkerlow-carousel-spring",
+  "tier": "champion",
+  "title": "The Attic Carousel",
+  "monster": "Clinkerlow the Spring Nibbler",
+  "story": "High in the toymaker's dusty attic, a brass music-box carousel doubles as a tiny lift, and three kittens are riding it down from the rafters. Clinkerlow the Spring Nibbler, a weevil of clicking cogs, is chewing the mainspring loose so the ride stalls halfway. Mr 6 grabs the crank with both hands and starts winding.",
+  "question": "The spring needs to gain 60 more turns to finish the kittens' ride. Mr 6 winds 19.5 turns each minute while Clinkerlow unwinds 12 turns each minute. How many minutes until the spring gains those 60 turns?",
+  "answer": 8,
+  "unit": "minutes",
+  "distractors": [
+    5,
+    7.5,
+    31.5
+  ],
+  "solution": [
+    "Each minute the spring really gains 19.5 - 12 = 7.5 turns.",
+    "Minutes needed: 60 / 7.5 = 8.",
+    "Mr 6 needs 8 minutes of steady winding."
+  ],
+  "praise": "Working with the rates was exactly right — the missing step was subtracting Clinkerlow's unwinding from Mr 6's winding before dividing.",
+  "hint": "Mr 6 and Clinkerlow are pulling the same spring in opposite directions. How many turns does the spring actually GAIN in one minute?",
+  "victory": "At turn sixty the carousel chimed, the kittens stepped off purring, and Clinkerlow — out-wound and out-thought — skittered into a teapot and refused to come out.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A warm dusty attic lit by a slanting window beam, a brass music-box carousel lowering three kittens while a clockwork weevil gnaws its coiled spring and Mr 6, a knightly numeral six in a blue cape, cranks the handle with determination."
+}
