@@ -1,0 +1,25 @@
+{
+  "id": "korrivast-tripling-ashling",
+  "tier": "champion",
+  "title": "Korrivast and the Tripling Ashlings",
+  "monster": "Korrivast the Tripling Ashling",
+  "story": "On the black slopes of the Cinder Steps, a single ember-creature called Korrivast taunts Mr 6: 'Strike me and I become three!' Mr 6 knows better than to swing wildly, so he counts first. The village water-brigade can douse exactly 200 ashlings at once, no more.",
+  "question": "Korrivast starts as 1 ashling and triples every time it is struck. If Mr 6 strikes it 5 times, how many ashlings MORE than 200 would there be?",
+  "answer": 43,
+  "unit": "ashlings",
+  "distractors": [
+    243,
+    81,
+    143
+  ],
+  "solution": [
+    "Tripling 5 times: 1 x 3 x 3 x 3 x 3 x 3 = 243 ashlings.",
+    "Compare to the brigade's limit: 243 - 200 = 43.",
+    "There would be 43 ashlings more than the brigade can douse."
+  ],
+  "praise": "Tripling five times was the hard part and you tracked the growth well — the last step was comparing your total to the brigade's limit of 200.",
+  "hint": "First find the ashling count after 5 triplings, then see how far past 200 that lands.",
+  "victory": "Mr 6 struck only FOUR times — 81 ashlings, well under the limit — and the water-brigade swept them into a fizzing puddle. Korrivast reformed as one tiny polite spark and asked to be carried home in a lantern.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "Glowing orange ember-creatures multiplying across a black volcanic slope at dusk, with a small numeral-six knight standing calmly, sword lowered, counting on his fingers while villagers ready water barrels.imagePrompt placeholder"
+}

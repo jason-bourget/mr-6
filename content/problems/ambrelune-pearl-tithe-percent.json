@@ -1,0 +1,25 @@
+{
+  "id": "ambrelune-pearl-tithe-percent",
+  "tier": "champion",
+  "title": "The Pearl Tithe of Ambrelune",
+  "monster": "Ambrelune the Lagoon Notary",
+  "story": "At the warm lagoon market, a many-armed notary named Ambrelune stamps every basket of moon-pearls with a tithe stamp before the divers may sell them. Today the divers brought up 480 moon-pearls and Ambrelune is already licking her stamp. Mr 6 steps up with a slate and a very polite smile.",
+  "question": "Ambrelune first takes 25% of the 480 pearls as her 'stamping tithe,' then takes 15% of whatever is LEFT as her 'carrying tithe.' How many pearls do the divers keep?",
+  "answer": 306,
+  "unit": "pearls",
+  "distractors": [
+    360,
+    288,
+    192
+  ],
+  "solution": [
+    "Stamping tithe: 480 x 0.25 = 120 pearls taken, leaving 480 - 120 = 360.",
+    "Carrying tithe: 360 x 0.15 = 54 pearls taken, leaving 360 - 54 = 306.",
+    "The divers keep 306 pearls."
+  ],
+  "praise": "Taking the percent off step by step was the right plan — the second tithe just had to come from the 360 that were left, not the original 480.",
+  "hint": "Find what's left after the first tithe, then take 15% of THAT number, not of 480.",
+  "victory": "Mr 6 read the two tithes aloud so clearly that the whole market counted along, and Ambrelune, out-stamped and out-shouted, folded up her desk and became the lagoon's (honest) pearl counter.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A frilly many-armed lagoon notary with ink stamps in every tentacle standing at a floating market desk under turquoise morning light, while a small numeral-six knight holds up a chalk slate of percentages to cheering divers."
+}

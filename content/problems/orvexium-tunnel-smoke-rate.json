@@ -1,0 +1,25 @@
+{
+  "id": "orvexium-tunnel-smoke-rate",
+  "tier": "champion",
+  "title": "The Smoke in the Bellmine Tunnel",
+  "monster": "Orvexium the Choke Vapor",
+  "story": "Deep in the Bellmine, a lazy cloud of green smoke named Orvexium creeps along the tunnel toward eleven trapped singing-crickets in a wicker cage. Mr 6 cranks the great wind-fan, which pushes the smoke backward, but the vapor keeps oozing forward. A sign on the wall says the cage is 84 feet from where the smoke now sits.",
+  "question": "Orvexium creeps forward 9.5 feet every minute, but Mr 6's fan pushes it back 5.5 feet every minute. How many minutes until the smoke reaches the cricket cage 84 feet away?",
+  "answer": 21,
+  "unit": "minutes",
+  "distractors": [
+    8.8,
+    15.3,
+    42
+  ],
+  "solution": [
+    "Each minute the smoke really gains 9.5 - 5.5 = 4 feet.",
+    "Divide the distance by the real gain: 84 / 4 = 21.",
+    "The smoke needs 21 minutes to reach the cage."
+  ],
+  "praise": "Dividing was exactly the right move — the missing step was subtracting the fan's push first to find the REAL speed.",
+  "hint": "The smoke moves forward AND gets pushed back each minute. What is its true gain in one minute?",
+  "victory": "At minute 20, Mr 6 swung the cage out on a rope and the crickets sang a thank-you chord so bright that Orvexium curled up and drifted out the air shaft in embarrassment. 'Math beats haste,' said Mr 6, dusting his cape.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A brave numeral-six knight with a blue cape cranking a huge wooden wind-fan in a lantern-lit mine tunnel, holding back a glowing green smoke-creature with sly eyes while a wicker cage of glowing crickets waits on a ledge."
+}
