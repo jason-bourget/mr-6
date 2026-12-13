@@ -410,6 +410,9 @@
     "problems/snivvertine-hatchery-average.json",
     "problems/orvexium-tunnel-smoke-rate.json",
     "problems/ambrelune-pearl-tithe-percent.json",
-    "problems/korrivast-tripling-ashling.json"
+    "problems/korrivast-tripling-ashling.json",
+    "problems/scrivenmoor-ink-cellar-rate.json",
+    "problems/cindrathe-stormglass-ratio.json",
+    "problems/vandravore-shell-percent.json"
   ]
 }

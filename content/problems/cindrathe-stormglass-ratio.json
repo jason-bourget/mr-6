@@ -1,0 +1,25 @@
+{
+  "id": "cindrathe-stormglass-ratio",
+  "tier": "champion",
+  "title": "The Stormglass Blend",
+  "monster": "Cindrathe the Glare Hound",
+  "story": "Cindrathe the Glare Hound prowls the rim of the Emberfall volcano, and only a dome of true stormglass can politely cage her until she cools off. The old glassblower swears stormglass must be mixed in a ratio of 5 parts ashmeal to 3 parts silver sand — no cheating, or the dome shatters. Mr 6 needs 56 pounds of stormglass, and the shed already holds 11 pounds of ashmeal.",
+  "question": "How many more pounds of ashmeal must Mr 6 gather to mix all 56 pounds of stormglass?",
+  "answer": 24,
+  "unit": "pounds",
+  "distractors": [
+    35,
+    7,
+    45
+  ],
+  "solution": [
+    "The ratio 5:3 means the batch is split into 5 + 3 = 8 equal parts, so one part is 56 / 8 = 7 pounds.",
+    "Ashmeal is 5 parts: 5 x 7 = 35 pounds needed in total.",
+    "He already has 11, so he still needs 35 - 11 = 24 pounds of ashmeal."
+  ],
+  "praise": "Splitting the batch into equal ratio parts was the master-glassblower move — the last step was subtracting what was already in the shed.",
+  "hint": "First find how big ONE part is: how many equal parts does a 5-to-3 mix have altogether?",
+  "victory": "The dome cooled into a shimmering bubble of stormglass, and Cindrathe lay down inside it like a cat in a sunbeam, perfectly happy. Mr 6 left a door in it, because a hero who can measure can also be merciful.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A small numeral 6 knight pours glowing ashmeal into a crucible beside a huge shimmering glass dome on a volcanic rim, a lanky glowing hound of heat-haze pacing in the orange firelight."
+}

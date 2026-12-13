@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-13",
+  "title": "The Fivefold Flare",
+  "monster": "Quintarq the Five-Headed Mirror Hydra",
+  "story": "Quintarq the Mirror Hydra rears up in the Hall of Polished Shields, and every one of her five heads copies whatever strike she sees — so a weak blow comes back five times nastier. Mr 6 grins and flips the trick around: he aims at the mirrors himself, so each of his own strikes is multiplied by FIVE before it lands. Quintarq's heads can only hold a reflection for a heartbeat, so multiply fast, knight — hesitate and the flare fizzles!",
+  "rule": "Strike back FIVE times as hard!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "6",
+      "answer": 30,
+      "distractors": [
+        36,
+        25,
+        35
+      ]
+    },
+    {
+      "q": "8",
+      "answer": 40,
+      "distractors": [
+        48,
+        35,
+        45
+      ]
+    },
+    {
+      "q": "12",
+      "answer": 60,
+      "distractors": [
+        55,
+        72,
+        65
+      ]
+    },
+    {
+      "q": "14",
+      "answer": 70,
+      "distractors": [
+        75,
+        84,
+        60
+      ]
+    },
+    {
+      "q": "20",
+      "answer": 100,
+      "distractors": [
+        10,
+        90,
+        110
+      ]
+    },
+    {
+      "q": "16",
+      "answer": 80,
+      "distractors": [
+        96,
+        75,
+        85
+      ]
+    },
+    {
+      "q": "24",
+      "answer": 120,
+      "distractors": [
+        144,
+        110,
+        125
+      ]
+    },
+    {
+      "q": "18",
+      "answer": 90,
+      "distractors": [
+        95,
+        108,
+        80
+      ]
+    },
+    {
+      "q": "30",
+      "answer": 150,
+      "distractors": [
+        15,
+        140,
+        180
+      ]
+    },
+    {
+      "q": "44",
+      "answer": 220,
+      "distractors": [
+        200,
+        240,
+        210
+      ]
+    }
+  ]
+}

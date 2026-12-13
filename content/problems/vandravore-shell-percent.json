@@ -1,0 +1,25 @@
+{
+  "id": "vandravore-shell-percent",
+  "tier": "champion",
+  "title": "The Thunder Carapace",
+  "monster": "Vandravore the Storm Carapace",
+  "story": "Vandravore the Storm Carapace, a thunder-beetle the size of a barn, has clamped its armored shell over the only well on Mesa Hollow, and the village is getting thirsty. Mr 6 borrows the temple's ringing bell-hammer: each ring sends 120 ember-sparks of force into the shell. But the shell is clever — it absorbs 35% of every blow, and the ward holding it shut needs 390 sparks to crack.",
+  "question": "How many rings of the bell-hammer does Mr 6 need to crack the ward?",
+  "answer": 5,
+  "unit": "rings",
+  "distractors": [
+    3.25,
+    78,
+    42
+  ],
+  "solution": [
+    "The shell absorbs 35%, so only 100% - 35% = 65% of each ring gets through: 120 x 0.65 = 78 sparks per ring.",
+    "The ward needs 390 sparks: 390 / 78 = 5.",
+    "So Mr 6 needs 5 rings of the bell-hammer."
+  ],
+  "praise": "Dividing to find the number of rings was exactly right — the missing step was shrinking each ring to the 65% that actually gets past the shell.",
+  "hint": "If the shell swallows 35 out of every 100 sparks, what percent of one 120-spark ring actually lands?",
+  "victory": "On the fifth ring the shell popped open like a music box, and Vandravore skittered off grumbling that armor should really come with better math. The villagers drew water all afternoon, and Mr 6 got the first cup.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A numeral 6 knight swings a glowing bell-hammer at an enormous iridescent beetle hunched over a stone well on a windswept mesa, lightning-blue shockwaves rippling off its armored shell under storm clouds."
+}

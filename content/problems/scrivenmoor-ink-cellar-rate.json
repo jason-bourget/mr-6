@@ -1,0 +1,25 @@
+{
+  "id": "scrivenmoor-ink-cellar-rate",
+  "tier": "champion",
+  "title": "The Rising Ink",
+  "monster": "Scrivenmoor the Ink Tide",
+  "story": "Deep under the Library of Quiet Pages, Scrivenmoor the Ink Tide has burst a thousand inkwells at once, and black ink is pouring into the scroll cellar where three apprentice scribes are frantically rescuing maps. Mr 6 jams his siphon-hose into the drain and starts counting. The cellar can hold 108 gallons before the ink reaches the top stair — and 9 gallons are already sloshing on the floor.",
+  "question": "Ink pours in at 14 gallons per minute while Mr 6's siphon pulls out 9.5 gallons per minute. How many minutes do the scribes have before the ink reaches the top stair?",
+  "answer": 22,
+  "unit": "minutes",
+  "distractors": [
+    24,
+    4.5,
+    99
+  ],
+  "solution": [
+    "The cellar still has room for 108 - 9 = 99 more gallons.",
+    "With the siphon running, the ink really rises by 14 - 9.5 = 4.5 gallons each minute.",
+    "99 / 4.5 = 22, so the scribes have 22 minutes."
+  ],
+  "praise": "Finding the net rate is exactly the clever move — the only thing missing was remembering the 9 gallons already on the floor.",
+  "hint": "The ink is coming in AND going out at the same time. How much does the puddle actually grow in one single minute?",
+  "victory": "At minute 21 the last map sailed up the stairs, and Scrivenmoor slurped itself down the drain in embarrassment, muttering that nobody had ever subtracted it before. The scribes now call the drain 'the Six-Minute-Saver,' which is twenty-two times wrong but very affectionate.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A heroic numeral 6 knight with blue cape braces a brass siphon-hose against a wave of glossy black ink flooding a candlelit library cellar of scroll shelves, scribes scrambling up a stone stair in the warm lamplight."
+}
