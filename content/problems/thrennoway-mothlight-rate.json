@@ -1,0 +1,25 @@
+{
+  "id": "thrennoway-mothlight-rate",
+  "tier": "champion",
+  "title": "The Lantern-Moth Blackout",
+  "monster": "Thrennoway the Mothlight Thief",
+  "story": "High in the glass observatory of Starhollow, Thrennoway the Mothlight Thief drinks the glow from the great signal lamp so ships on the night-river lose their way. Mr 6 scrambles up the brass ladder with a jar of fresh glowdust, cape snapping in the cold draft. The lamp shines at 480 lumes right now, and the moth sips away 18 lumes every minute while Mr 6's glowdust pours in 6 lumes every minute.",
+  "question": "If the river pilots cannot steer once the lamp drops below 240 lumes, how many minutes does Mr 6 have before the lamp falls to exactly 240 lumes?",
+  "answer": 20,
+  "unit": "minutes",
+  "distractors": [
+    12,
+    40,
+    26.67
+  ],
+  "solution": [
+    "Net loss each minute: 18 - 6 = 12 lumes.",
+    "The lamp can afford to lose 480 - 240 = 240 lumes.",
+    "240 / 12 = 20 minutes before the lamp hits 240 lumes."
+  ],
+  "praise": "Finding the drop of 240 lumes was exactly the right first move - the missing step was subtracting the glowdust so you use the NET loss of 12 per minute.",
+  "hint": "The moth takes away and Mr 6 puts back at the same time - what is the lamp's real loss in one minute?",
+  "victory": "At minute 19, Mr 6 tips the whole jar in at once and the lamp flares white; Thrennoway gets a mouthful of pure glowdust, hiccups a beam of light, and flutters off to be a nightlight for owls.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A heroic numeral-six knight with a blue cape pouring shimmering glowdust into an enormous brass observatory lamp while a huge pale moth with lantern-patterned wings recoils from the sudden blaze, cold starry night beyond the glass dome."
+}

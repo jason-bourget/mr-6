@@ -1,0 +1,25 @@
+{
+  "id": "quarrowbell-trisecting-slush",
+  "tier": "champion",
+  "title": "The Thrice-Splitting Slush Wight",
+  "monster": "Quarrowbell the Trisecting Slush Wight",
+  "story": "In the melt-tunnels under Hollowglass Glacier, Quarrowbell the Trisecting Slush Wight blocks the only way out with its cold grey bulk. Every time a blade touches it, each slush wight splits into three smaller ones — and Mr 6 has watched two other knights learn that the hard way. There is one wight now, and the tunnel can hold no more than 70 of them before the passage is packed shut.",
+  "question": "Starting from 1 wight, what is the greatest number of strikes Mr 6 could make while keeping the total number of wights at 70 or fewer?",
+  "answer": 3,
+  "unit": "strikes",
+  "distractors": [
+    4,
+    27,
+    81
+  ],
+  "solution": [
+    "Each strike turns every wight into three, so the counts go 1, then 3, then 9, then 27, then 81.",
+    "After 3 strikes there are 27 wights (fine), but after 4 strikes there would be 81, which is more than 70.",
+    "So the greatest safe number of strikes is 3."
+  ],
+  "praise": "Tripling step by step was exactly the right method - the last check needed was testing whether the NEXT tripling, 81, still fits under 70.",
+  "hint": "Write the chain 1, 3, 9, 27, 81... and stop at the last number that is still 70 or less - then count how many triplings that took.",
+  "victory": "Mr 6 strikes three times, then sheathes his sword and simply walks the 27 slushlings toward a warm vent, where they melt into one very surprised puddle that giggles and drains away.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A blue-caped numeral-six knight standing calmly in a glowing ice tunnel as a lumpy grey slush creature splits into three, then nine, smaller copies, pale turquoise light shimmering off the glacier walls."
+}

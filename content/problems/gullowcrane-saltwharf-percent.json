@@ -1,0 +1,25 @@
+{
+  "id": "gullowcrane-saltwharf-percent",
+  "tier": "champion",
+  "title": "The Salt-Wharf Surcharge",
+  "monster": "Gullowcrane the Wharf Assessor",
+  "story": "At the salt wharf of Brinemarch, Gullowcrane the Wharf Assessor stamps every crate with a beak like a pair of shears and invents fees out of thin air. A family of reed-weavers must pay the day's dock charge or lose their boat, so Mr 6 steps up to the tally desk and asks to see the numbers. The weavers' cargo is listed at 240 silver acorns, the dock charge is 35% of that, and Gullowcrane adds a \"paperwork plume\" fee of 12 silver acorns on top.",
+  "question": "If Mr 6 proves the plume fee is invented and gets the dock charge cut by one quarter, how many silver acorns do the weavers actually owe?",
+  "answer": 63,
+  "unit": "silver acorns",
+  "distractors": [
+    84,
+    96,
+    21
+  ],
+  "solution": [
+    "The dock charge is 35% of 240 = 0.35 * 240 = 84 silver acorns.",
+    "Cutting it by one quarter leaves three quarters: 84 * 0.75 = 63.",
+    "The invented 12-acorn plume fee is dropped, so they owe 63 silver acorns."
+  ],
+  "praise": "Taking 35% of 240 was spot on - the step still waiting was trimming that 84 down by a quarter.",
+  "hint": "Work out the 35% charge first, then ask what fraction of it survives after one quarter is cut away.",
+  "victory": "Mr 6 reads the fee ledger aloud twice, and the plume fee vanishes from the page in embarrassment; Gullowcrane squawks, stamps his own foot, and refunds the weavers a bonus crate of salt.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A tall crane-headed assessor in a dockmaster's coat glowering over a tally desk piled with salt crates while a small brave numeral-six knight points calmly at a ledger, gulls and grey harbor mist all around."
+}

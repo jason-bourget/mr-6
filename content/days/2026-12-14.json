@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-14",
+  "problems": [
+    "problems/obrynthal-amber-mine-percent.json",
+    "problems/draventhe-reservoir-fractions.json",
+    "problems/wendralith-scaffold-rate.json"
+  ]
+}

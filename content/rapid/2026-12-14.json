@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-14",
+  "title": "The Hundred-Shield Stand",
+  "monster": "Bulwark the Hundred-Shield Golem",
+  "story": "Bulwark the Hundred-Shield Golem lumbers across the courtyard with exactly 100 points of stone armor humming around him, and he giggles like a rockslide every time he blocks a blow. Mr 6 spots the trick: each strike the golem absorbs eats into that armor, so the knight must instantly shout the force still left — 100 minus the hit — or Bulwark re-stacks his shields and starts over. Count down faster than stone can stack, brave knight!",
+  "rule": "Take it from 100 — what's left?",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "20",
+      "answer": 80,
+      "distractors": [
+        70,
+        90,
+        20
+      ]
+    },
+    {
+      "q": "35",
+      "answer": 65,
+      "distractors": [
+        75,
+        55,
+        35
+      ]
+    },
+    {
+      "q": "60",
+      "answer": 40,
+      "distractors": [
+        50,
+        30,
+        46
+      ]
+    },
+    {
+      "q": "45",
+      "answer": 55,
+      "distractors": [
+        65,
+        45,
+        54
+      ]
+    },
+    {
+      "q": "72",
+      "answer": 28,
+      "distractors": [
+        38,
+        18,
+        32
+      ]
+    },
+    {
+      "q": "88",
+      "answer": 12,
+      "distractors": [
+        22,
+        2,
+        18
+      ]
+    },
+    {
+      "q": "19",
+      "answer": 81,
+      "distractors": [
+        91,
+        71,
+        89
+      ]
+    },
+    {
+      "q": "64",
+      "answer": 36,
+      "distractors": [
+        46,
+        26,
+        34
+      ]
+    },
+    {
+      "q": "37",
+      "answer": 63,
+      "distractors": [
+        73,
+        53,
+        67
+      ]
+    },
+    {
+      "q": "93",
+      "answer": 7,
+      "distractors": [
+        17,
+        13,
+        3
+      ]
+    }
+  ]
+}
