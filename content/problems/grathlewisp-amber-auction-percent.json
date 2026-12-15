@@ -1,0 +1,25 @@
+{
+  "id": "grathlewisp-amber-auction-percent",
+  "tier": "champion",
+  "title": "The Mantis Who Took a Cut",
+  "monster": "Grathlewisp the Auction Mantis",
+  "story": "On a cliff-top amber market, Grathlewisp the Auction Mantis clacks her gavel over every sale and sweeps a fat slice of each one into her own pouch. The village needs 200 ember coins to buy back their stolen harvest bell. Mr 6 steps up with the twelve lantern-pearls the villagers gathered.",
+  "question": "Each lantern-pearl sells for 25 ember coins, and Grathlewisp keeps 30% of the whole sale as her commission. How many ember coins does Mr 6 walk away with?",
+  "answer": 210,
+  "unit": "ember coins",
+  "distractors": [
+    90,
+    300,
+    270
+  ],
+  "solution": [
+    "The pearls sell for 12 × 25 = 300 ember coins in total.",
+    "Grathlewisp keeps 30%, so Mr 6 keeps 100% - 30% = 70% of the sale.",
+    "70% of 300 is 0.70 × 300 = 210 ember coins — enough to buy back the bell."
+  ],
+  "praise": "Finding the full sale price first was smart bookkeeping — the step left out was taking the mantis's 30% off that total.",
+  "hint": "First find what all twelve pearls are worth together, then ask: what percent of that total stays in Mr 6's hands?",
+  "victory": "Mr 6 counted out 200 coins for the bell and tipped the last 10 into the mantis's pouch \"for honest math lessons,\" which made her clack her gavel in pure embarrassment.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A towering mantis auctioneer with a gavel looming over a windy cliff-top market of glowing amber pearls, while a small numeral-six knight calmly tallies coins on a slate at golden hour."
+}

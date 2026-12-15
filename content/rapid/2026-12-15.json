@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-15",
+  "title": "The Fourfold Fury",
+  "monster": "Quadrax the Four-Armed Clockwork Ogre",
+  "story": "Quadrax the Four-Armed Clockwork Ogre clanks out of the gear-caves swinging four hammers at once, bellowing that no single knight can match four arms. But Mr 6 knows a secret: every blow he lands returns FOUR times as hard, and Quadrax's springs can only take so many. Answer before the ogre winds his gears again — can you strike four-fold faster than he can swing?",
+  "rule": "Strike back FOUR times as hard!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "5",
+      "answer": 20,
+      "distractors": [
+        10,
+        15,
+        25
+      ]
+    },
+    {
+      "q": "8",
+      "answer": 32,
+      "distractors": [
+        16,
+        24,
+        34
+      ]
+    },
+    {
+      "q": "12",
+      "answer": 48,
+      "distractors": [
+        24,
+        36,
+        44
+      ]
+    },
+    {
+      "q": "15",
+      "answer": 60,
+      "distractors": [
+        30,
+        45,
+        54
+      ]
+    },
+    {
+      "q": "21",
+      "answer": 84,
+      "distractors": [
+        42,
+        63,
+        80
+      ]
+    },
+    {
+      "q": "25",
+      "answer": 100,
+      "distractors": [
+        50,
+        75,
+        90
+      ]
+    },
+    {
+      "q": "35",
+      "answer": 140,
+      "distractors": [
+        70,
+        105,
+        120
+      ]
+    },
+    {
+      "q": "50",
+      "answer": 200,
+      "distractors": [
+        100,
+        150,
+        220
+      ]
+    },
+    {
+      "q": "75",
+      "answer": 300,
+      "distractors": [
+        150,
+        225,
+        280
+      ]
+    },
+    {
+      "q": "125",
+      "answer": 500,
+      "distractors": [
+        250,
+        375,
+        450
+      ]
+    }
+  ]
+}
