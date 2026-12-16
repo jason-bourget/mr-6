@@ -1,0 +1,25 @@
+{
+  "id": "thrannock-saltglass-stare-tax",
+  "tier": "champion",
+  "title": "The Stare Tax of the Saltglass Bazaar",
+  "monster": "Thrannock the Tally Jackal",
+  "story": "In the canyon bazaar of Saltglass, Mr 6 needs four sun-lenses to light the village signal fire. Thrannock the Tally Jackal guards the stall, and he charges a 20% \"stare tax\" on every purchase just for looking at his wares. Mr 6 sets down a single 50-chit token and grins: a six is very good at keeping track of a bill.",
+  "question": "The sun-lenses cost 7.5 sunfire chits each, Mr 6 buys 4 of them, Thrannock adds a 20% stare tax to that total, and Mr 6 pays with 50 chits — how many chits does he get back?",
+  "answer": 14,
+  "unit": "chits",
+  "distractors": [
+    36,
+    20,
+    6
+  ],
+  "solution": [
+    "Four lenses at 7.5 chits each cost 4 × 7.5 = 30 chits.",
+    "The 20% stare tax adds 30 × 0.20 = 6 chits, so the bill is 30 + 6 = 36 chits.",
+    "Paying with 50 chits, Mr 6 gets 50 − 36 = 14 chits back."
+  ],
+  "praise": "Working out the lens total first was exactly right — the tax step just needed to be folded in before subtracting from 50.",
+  "hint": "Find the cost of the four lenses first, then ask what 20% of that number is before you think about the 50-chit token.",
+  "victory": "Thrannock counts the change three times, finds it flawless, and slinks off muttering that numbers with capes should be illegal. The signal fire blazes that very night.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A sly jackal-headed merchant in a canyon bazaar of glittering salt-glass stalls, shaking a coin tally-board at a small brave numeral 6 in a blue cape under hot golden sunlight."
+}

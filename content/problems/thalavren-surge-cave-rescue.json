@@ -1,0 +1,25 @@
+{
+  "id": "thalavren-surge-cave-rescue",
+  "tier": "champion",
+  "title": "The Hag of the Rising Spout",
+  "monster": "Thalavren the Surge Hag",
+  "story": "Deep in a sea cave, three otter pups are huddled on a ledge while Thalavren the Surge Hag pipes seawater up through the floor, raising the pool 0.9 feet every minute. Mr 6 wedges open a cracked drain that pulls water back out at 0.4 feet every minute. The water sits 9 feet below the pups' ledge — and Mr 6 needs to know exactly how long his rope has.",
+  "question": "With the water rising 0.9 feet per minute and draining 0.4 feet per minute, how many minutes until the water reaches the ledge 9 feet above it?",
+  "answer": 18,
+  "unit": "minutes",
+  "distractors": [
+    10,
+    22.5,
+    0.5
+  ],
+  "solution": [
+    "Each minute the water really gains 0.9 − 0.4 = 0.5 feet.",
+    "To climb 9 feet at 0.5 feet per minute takes 9 ÷ 0.5 = 18.",
+    "Mr 6 has 18 minutes to lift the pups to safety."
+  ],
+  "praise": "Dividing the 9 feet by a rate was the right instinct — the drain had to be subtracted from the rise first.",
+  "hint": "The water is doing two things at once. What is its true gain in a single minute?",
+  "victory": "Mr 6 hauls all three pups up with four minutes to spare, and Thalavren's spout fizzles into a grumpy puddle. The otters now whistle whenever a six walks by.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A barnacled sea hag piping a geyser of green water inside a glowing tide cave while a small numeral 6 knight lowers a rope to three otter pups on a high ledge, cool blue light and dramatic spray."
+}

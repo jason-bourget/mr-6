@@ -1,0 +1,25 @@
+{
+  "id": "wickermourn-relighting-flames",
+  "tier": "champion",
+  "title": "The Chandelier That Would Not Sleep",
+  "monster": "Wickermourn the Relighting Gloom",
+  "story": "Above the drowned chapel hangs Wickermourn, a chandelier-spirit with 30 ghostly flames whose flicker keeps the whole village dozing in a trance. With one sweep of his blue cape Mr 6 can snuff 7 flames — but as long as any flame is left burning, it flares 4 of them back to life. Mr 6 sits down on a pew to think before he sweeps, because a wasted sweep is a wasted minute.",
+  "question": "Starting at 30 flames, with each sweep snuffing 7 and 4 relighting afterward only if flames remain, how many sweeps does Mr 6 need to put out every flame?",
+  "answer": 9,
+  "unit": "sweeps",
+  "distractors": [
+    10,
+    8,
+    6
+  ],
+  "solution": [
+    "After each sweep that leaves flames burning, the count drops by only 7 − 4 = 3.",
+    "Mr 6 needs the count down to 7 or fewer before a sweep can finish the job: from 30 that takes (30 − 7) ÷ 3 = 23 ÷ 3, rounded up to 8 sweeps, leaving 6 flames.",
+    "One final sweep snuffs those last 6, so 8 + 1 = 9 sweeps in all."
+  ],
+  "praise": "Tracking the net loss of 3 per sweep was smart thinking — the last sweep is special, because nothing is left to relight.",
+  "hint": "Each sweep only nets 3 flames gone... until the sweep where 7 is enough to clear them all at once.",
+  "victory": "The ninth sweep leaves the chapel dark and silent, and Wickermourn drifts down as a plain, friendly candelabra. The village wakes up, yawns, and asks who has been doing all the arithmetic.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A vast ghostly chandelier of 30 pale green flames hanging over a flooded moonlit chapel, with a tiny caped numeral 6 knight mid-sweep on a pew, half the flames guttering out in swirling smoke."
+}
