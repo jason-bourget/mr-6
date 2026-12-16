@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-16",
+  "title": "The Echo That Grew",
+  "monster": "Ekko the Echo Wraith",
+  "story": "Deep in the Hollow Canyon lurks Ekko the Echo Wraith, a shrieking ghost who steals a knight's battle cry and hurls it back twenty-five times louder. Mr 6 discovered the trick: if he shouts the exact size of the returning echo before it lands, the wraith chokes on its own noise and fizzles into a squeaky whisper. Add 25 to every number the wraith throws — and shout it FAST, before the canyon howls again!",
+  "rule": "Echo it back PLUS 25!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "10",
+      "answer": 35,
+      "distractors": [
+        30,
+        45,
+        25
+      ]
+    },
+    {
+      "q": "25",
+      "answer": 50,
+      "distractors": [
+        45,
+        60,
+        40
+      ]
+    },
+    {
+      "q": "40",
+      "answer": 65,
+      "distractors": [
+        55,
+        75,
+        60
+      ]
+    },
+    {
+      "q": "48",
+      "answer": 73,
+      "distractors": [
+        63,
+        83,
+        72
+      ]
+    },
+    {
+      "q": "55",
+      "answer": 80,
+      "distractors": [
+        70,
+        90,
+        75
+      ]
+    },
+    {
+      "q": "67",
+      "answer": 92,
+      "distractors": [
+        82,
+        102,
+        87
+      ]
+    },
+    {
+      "q": "76",
+      "answer": 101,
+      "distractors": [
+        91,
+        111,
+        96
+      ]
+    },
+    {
+      "q": "88",
+      "answer": 113,
+      "distractors": [
+        103,
+        123,
+        108
+      ]
+    },
+    {
+      "q": "99",
+      "answer": 124,
+      "distractors": [
+        114,
+        134,
+        119
+      ]
+    },
+    {
+      "q": "137",
+      "answer": 162,
+      "distractors": [
+        152,
+        172,
+        157
+      ]
+    }
+  ]
+}

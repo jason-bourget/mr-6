@@ -1,0 +1,25 @@
+{
+  "id": "skuldravel-quartering-frostwisp",
+  "tier": "champion",
+  "title": "Skuldravel Splits in Four",
+  "monster": "Skuldravel the Quartering Frostwisp",
+  "story": "In the blue halls under the Everwinter Glacier, Skuldravel the Quartering Frostwisp giggles as Mr 6 raises his sword — because every strike splits the wisp into 4 smaller wisps. One wisp guards the frozen door; Mr 6 knows that if the swarm ever reaches more than 300 wisps, the door freezes shut forever. He decides to THINK before swinging.",
+  "question": "If Mr 6 strikes the swarm 4 times in a row and every single wisp splits into 4 each time, how many wisps would there be after the fourth strike?",
+  "answer": 256,
+  "unit": "wisps",
+  "distractors": [
+    64,
+    16,
+    20
+  ],
+  "solution": [
+    "Each strike multiplies the whole swarm by 4: 1 → 4 → 16 → 64.",
+    "The fourth strike gives 64 x 4 = 256 wisps.",
+    "That's 256 wisps — too many, so Mr 6 sheathes his sword instead."
+  ],
+  "praise": "Multiplying by 4 each round was exactly the right idea — it just needed one more round of growth before stopping.",
+  "hint": "Start at 1 wisp and multiply by 4 once for each strike. Write down the swarm after every strike so you don't lose count.",
+  "victory": "Mr 6 put his sword away, held up the number 256, and let the single wisp shiver alone. 'You only grow when I swing,' he said — and the frostwisp, with nobody to multiply into, melted into a polite puddle and opened the door.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A glowing pale-blue frostwisp hovering before an icy carved door deep in a glacier cavern, with a six-shaped knight lowering his sword thoughtfully, shimmering cold light and drifting snow sparkles."
+}

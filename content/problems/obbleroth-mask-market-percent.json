@@ -1,0 +1,25 @@
+{
+  "id": "obbleroth-mask-market-percent",
+  "tier": "champion",
+  "title": "The Mask Market Markup",
+  "monster": "Obbleroth the Mask Broker",
+  "story": "In the lantern-lit Mask Market, Obbleroth the Mask Broker sells back the faces he has stolen from sleeping villagers — at a cruel markup. A kind spectacle-maker needs her own face returned, and Obbleroth has priced it at 240 gold crowns. Mr 6 steps up with a ledger and the broker's own posted rules.",
+  "question": "Obbleroth's sign says loyal customers get 25% off, and anyone who solves his riddle gets another 20% off the already-reduced price. Mr 6 earns both discounts — what does the mask cost in gold crowns?",
+  "answer": 144,
+  "unit": "gold crowns",
+  "distractors": [
+    180,
+    108,
+    120
+  ],
+  "solution": [
+    "Take 25% off first: 240 - 60 = 180 gold crowns.",
+    "Now take 20% off that new price: 180 - 36 = 144.",
+    "The mask costs 144 gold crowns."
+  ],
+  "praise": "Taking the discounts one at a time was the right plan — the second discount just has to come off the NEW price, not the original 240.",
+  "hint": "Discounts stack one after another: find the price after the 25% off first, then take 20% off that number.",
+  "victory": "Mr 6 counted out 144 crowns exactly, and Obbleroth's sign curled up in embarrassment. The spectacle-maker got her face back — and smiled with it immediately.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A tall cloaked broker hung with dozens of porcelain faces, haggling at a lantern-lit night market stall with a small knight shaped like the numeral six holding an open ledger, warm orange glow and curious onlookers."
+}

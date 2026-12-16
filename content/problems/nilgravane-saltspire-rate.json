@@ -1,0 +1,25 @@
+{
+  "id": "nilgravane-saltspire-rate",
+  "tier": "champion",
+  "title": "The Siphon on the Saltspire",
+  "monster": "Nilgravane the Spire Siphon",
+  "story": "High on the Saltspire, a crystal cistern holds the drinking water for a whole cliff village, and Nilgravane the Spire Siphon has coiled around it, slurping 18 gallons an hour. Mr 6 scrambles up the ladder, cape snapping, and sees the villagers' rain funnel pouring 11.5 gallons an hour back in. The cistern holds 91 gallons right now, and the village cart can arrive with a rescue barrel in time only if Mr 6 knows exactly how long the water lasts.",
+  "question": "If the siphon drains 18 gallons per hour while the funnel adds 11.5 gallons per hour, how many hours until the 91-gallon cistern is empty?",
+  "answer": 14,
+  "unit": "hours",
+  "distractors": [
+    6.5,
+    5,
+    29.5
+  ],
+  "solution": [
+    "Find the real loss each hour: 18 - 11.5 = 6.5 gallons per hour.",
+    "Divide the water by the real loss: 91 / 6.5 = 14.",
+    "The cistern runs dry in 14 hours."
+  ],
+  "praise": "Looking at both the draining and the refilling was exactly right — the last move was dividing the 91 gallons by that net loss.",
+  "hint": "The funnel is fighting back! Work out how much water the cistern really loses in one single hour before you divide.",
+  "victory": "Mr 6 calmly announced 'fourteen hours — plenty of time,' and the villagers hauled up the barrel with an hour to spare. Nilgravane, out-planned and out of water, slithered off to sulk in a puddle.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A long pale siphon-serpent coiled around a glittering crystal cistern atop a windy white salt spire, with a small number-six knight in a blue cape chalking calculations on the rim at golden sunset."
+}
