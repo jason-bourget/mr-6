@@ -425,6 +425,9 @@
     "problems/skuldravel-quartering-frostwisp.json",
     "problems/thrannock-saltglass-stare-tax.json",
     "problems/thalavren-surge-cave-rescue.json",
-    "problems/wickermourn-relighting-flames.json"
+    "problems/wickermourn-relighting-flames.json",
+    "problems/grivvensoot-spring-siphon-rate.json",
+    "problems/dandrivel-mirage-silk-percent.json",
+    "problems/chandrovel-chime-average.json"
   ]
 }

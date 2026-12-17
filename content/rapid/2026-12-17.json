@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-17",
+  "title": "The Splitting Slime Showdown",
+  "monster": "Glorpex the Everdoubling Slime",
+  "story": "Glorpex the Everdoubling Slime oozes across the castle hall, swelling bigger with every second it is left alone — and if it ever grows past the drawbridge, the whole kingdom gets slimed. Mr 6 discovers the slime's one weakness: a blade stroke that lands on the EXACT halfway point splits Glorpex into two harmless puddles, but a sloppy cut just makes it giggle and grow. Halve every number it shouts, and halve it fast — Glorpex grows again in three... two...",
+  "rule": "Slice it EXACTLY in half!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "14",
+      "answer": 7,
+      "distractors": [
+        8,
+        6,
+        28
+      ]
+    },
+    {
+      "q": "26",
+      "answer": 13,
+      "distractors": [
+        12,
+        14,
+        52
+      ]
+    },
+    {
+      "q": "48",
+      "answer": 24,
+      "distractors": [
+        23,
+        26,
+        96
+      ]
+    },
+    {
+      "q": "70",
+      "answer": 35,
+      "distractors": [
+        30,
+        36,
+        34
+      ]
+    },
+    {
+      "q": "96",
+      "answer": 48,
+      "distractors": [
+        46,
+        49,
+        38
+      ]
+    },
+    {
+      "q": "124",
+      "answer": 62,
+      "distractors": [
+        61,
+        64,
+        52
+      ]
+    },
+    {
+      "q": "150",
+      "answer": 75,
+      "distractors": [
+        70,
+        85,
+        65
+      ]
+    },
+    {
+      "q": "238",
+      "answer": 119,
+      "distractors": [
+        118,
+        129,
+        109
+      ]
+    },
+    {
+      "q": "342",
+      "answer": 171,
+      "distractors": [
+        161,
+        172,
+        181
+      ]
+    },
+    {
+      "q": "500",
+      "answer": 250,
+      "distractors": [
+        205,
+        25,
+        200
+      ]
+    }
+  ]
+}

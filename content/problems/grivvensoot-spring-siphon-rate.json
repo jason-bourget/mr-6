@@ -1,0 +1,25 @@
+{
+  "id": "grivvensoot-spring-siphon-rate",
+  "tier": "champion",
+  "title": "The Siphon in the Steam Cave",
+  "monster": "Grivvensoot the Steam Siphon",
+  "story": "Deep under the volcano, a warm spring pool shelters a drowsy family of moon-newts who cannot survive the dry rock. Grivvensoot, a snorkel-nosed vapor beast, has jammed his trunk into the pool and begun slurping it away. Mr 6 forms a bucket chain with the cave's beetle-folk, but he needs to know exactly how long the water will last.",
+  "question": "The pool holds 108 gallons. Grivvensoot drains 12 gallons every minute while Mr 6's bucket chain pours in 7.5 gallons every minute. How many minutes until the pool is empty?",
+  "answer": 24,
+  "unit": "minutes",
+  "distractors": [
+    9,
+    14.4,
+    4.5
+  ],
+  "solution": [
+    "Each minute the pool really loses 12 − 7.5 = 4.5 gallons.",
+    "Time to empty 108 gallons: 108 ÷ 4.5 = 24.",
+    "Mr 6 has 24 minutes to carry every moon-newt to safety."
+  ],
+  "praise": "Dividing to find the time was exactly the right move — the missing step was subtracting the refill rate first, so the pool drains slower than it looks.",
+  "hint": "The pool isn't losing all 12 gallons a minute — Mr 6 is pouring some back. What's the net loss each minute?",
+  "victory": "Mr 6 ferried the last sleepy moon-newt out with 40 seconds to spare, then corked Grivvensoot's trunk with a mossy stopper. The siphon puffed one embarrassed cloud of steam and whistled away like a kettle with somewhere else to be.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A glowing turquoise thermal pool in a steamy volcanic cavern where a long-trunked vapor beast slurps the water while a small knightly number six in a blue cape directs a chain of beetle-folk passing buckets, warm orange light and drifting mist."
+}

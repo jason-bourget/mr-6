@@ -1,0 +1,25 @@
+{
+  "id": "chandrovel-chime-average",
+  "tier": "champion",
+  "title": "The Cage of Five Tones",
+  "monster": "Chandrovel the Tone Wight",
+  "story": "In a cavern of hanging crystals, Chandrovel the Tone Wight has sealed a flock of cave-swallows inside a cage of humming light. The lock only opens when five tuning crystals hum at an average of exactly 46 hums — and the wight has smugly set four of them himself. Mr 6 climbs the ledge to tune the last crystal, humming thoughtfully.",
+  "question": "The four crystals Chandrovel set read 52, 39, 60, and 41 hums. What must the fifth crystal read so that all five average exactly 46 hums?",
+  "answer": 38,
+  "unit": "hums",
+  "distractors": [
+    48,
+    46,
+    230
+  ],
+  "solution": [
+    "Five crystals averaging 46 must total 46 × 5 = 230 hums.",
+    "The four set crystals add to 52 + 39 + 60 + 41 = 192 hums.",
+    "So the last crystal must read 230 − 192 = 38 hums."
+  ],
+  "praise": "Looking at the average of the four crystals was clever thinking — the key move is working backwards from the total all five need.",
+  "hint": "An average hides a total: if five crystals average 46, what must they add up to altogether?",
+  "victory": "Mr 6 tapped the fifth crystal to a perfect 38 and the cage dissolved into a chord of light. The swallows burst out in a spiral, and Chandrovel — who had never once checked his own arithmetic — faded off to practice.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A vast crystal cavern of hanging glowing chimes where a pale, hollow-eyed tone wight guards a cage of woven light full of small swallows, as a brave number-six knight in a blue cape taps a crystal with his sword, cool blue-violet glow."
+}

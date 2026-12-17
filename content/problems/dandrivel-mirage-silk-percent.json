@@ -1,0 +1,25 @@
+{
+  "id": "dandrivel-mirage-silk-percent",
+  "tier": "champion",
+  "title": "The Shimmer Surcharge",
+  "monster": "Dandrivel the Mirage Broker",
+  "story": "At the desert night bazaar, a stranded caravan of children needs four bolts of mirage-silk to build sun-shades before dawn. Dandrivel, a broker with sixteen rings and a smile like a crack in a jug, quotes a fair price — then slaps on a surcharge he invented three seconds ago. Mr 6 counts his pouch and starts scribbling on the back of a map.",
+  "question": "Mirage-silk costs 18.50 gold crowns per bolt, and Dandrivel adds a 20% shimmer surcharge to the cost of all 4 bolts. If Mr 6 pays from a pouch holding 120 gold crowns, how many crowns are left?",
+  "answer": 31.2,
+  "unit": "gold crowns",
+  "distractors": [
+    46,
+    88.8,
+    14.8
+  ],
+  "solution": [
+    "Four bolts cost 18.50 × 4 = 74 gold crowns.",
+    "The surcharge is 20% of 74 = 14.80, so the total is 74 + 14.80 = 88.80 crowns.",
+    "Change from the pouch: 120 − 88.80 = 31.20 gold crowns."
+  ],
+  "praise": "Multiplying the price by four was exactly right — the surcharge and then the subtraction were the two steps still waiting.",
+  "hint": "Find the plain cost of 4 bolts first, then work out 20% of that before you take anything away from 120.",
+  "victory": "Mr 6 counted the change aloud so the whole bazaar could hear, and Dandrivel's surcharge shriveled under the crowd's stare. By sunrise the caravan sat in cool striped shade, and the broker was quietly posting honest prices.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A torchlit desert night bazaar of silk awnings where a many-ringed, smirking broker holds up a shimmering bolt of cloth while a small number-six knight with a blue cape does arithmetic on a map, warm lanterns and star-filled sky."
+}
