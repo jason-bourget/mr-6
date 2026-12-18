@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-18",
+  "title": "The Triple-Headed Thunder",
+  "monster": "Trilix the Three-Headed Grudge-Wyrm",
+  "story": "Trilix the Three-Headed Grudge-Wyrm hisses from a cave of glittering slate, and every head insists on biting at once — so one puny nibble always lands as three. Mr 6 discovered the wyrm's weakness long ago: it can only survive a blow it can split evenly between its heads, so a strike of TRIPLE force always leaves one head overwhelmed and all three sulking. Trilix bites fast, knight — can you triple faster?",
+  "rule": "Strike back with TRIPLE the force!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "5",
+      "answer": 15,
+      "distractors": [
+        10,
+        20,
+        8
+      ]
+    },
+    {
+      "q": "8",
+      "answer": 24,
+      "distractors": [
+        16,
+        21,
+        32
+      ]
+    },
+    {
+      "q": "12",
+      "answer": 36,
+      "distractors": [
+        24,
+        32,
+        39
+      ]
+    },
+    {
+      "q": "15",
+      "answer": 45,
+      "distractors": [
+        30,
+        35,
+        54
+      ]
+    },
+    {
+      "q": "21",
+      "answer": 63,
+      "distractors": [
+        42,
+        61,
+        66
+      ]
+    },
+    {
+      "q": "24",
+      "answer": 72,
+      "distractors": [
+        48,
+        62,
+        74
+      ]
+    },
+    {
+      "q": "33",
+      "answer": 99,
+      "distractors": [
+        66,
+        93,
+        96
+      ]
+    },
+    {
+      "q": "45",
+      "answer": 135,
+      "distractors": [
+        125,
+        145,
+        90
+      ]
+    },
+    {
+      "q": "60",
+      "answer": 180,
+      "distractors": [
+        120,
+        18,
+        160
+      ]
+    },
+    {
+      "q": "90",
+      "answer": 270,
+      "distractors": [
+        180,
+        27,
+        240
+      ]
+    }
+  ]
+}

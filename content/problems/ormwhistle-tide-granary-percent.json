@@ -1,0 +1,25 @@
+{
+  "id": "ormwhistle-tide-granary-percent",
+  "tier": "champion",
+  "title": "The Granary That Shrinks",
+  "monster": "Ormwhistle the Chaff Wyrm",
+  "story": "In the stilt-village of Breddle, a long grey wyrm named Ormwhistle coils through the granary rafters and eats a share of every sack hauled inside. Mr 6 climbs the ladder with his cape tucked into his belt and finds the villagers weeping over 480 pounds of winter barley. 'I take forty percent,' hisses Ormwhistle, 'then I take a quarter of what's left, because I am very hungry and very bad at being satisfied.'",
+  "question": "After Ormwhistle takes 40% of the 480 pounds and then a quarter of whatever remains, how many pounds of barley are left for the village?",
+  "answer": 216,
+  "unit": "pounds",
+  "distractors": [
+    288,
+    192,
+    120
+  ],
+  "solution": [
+    "Ormwhistle's first bite is 40% of 480 = 192 pounds, so 480 - 192 = 288 pounds remain.",
+    "He then takes a quarter of 288, which is 72 pounds, leaving 288 - 72 = 216 pounds.",
+    "The village keeps 216 pounds of barley."
+  ],
+  "praise": "Taking the 40% first was exactly right — the second, smaller bite just had to come off the leftovers, not the original pile.",
+  "hint": "Find what's left after the first 40% bite, THEN take a quarter of that new number — not a quarter of 480.",
+  "victory": "Mr 6 recites the leftovers aloud and Ormwhistle, who hates being outcounted, slithers off to sulk in an empty silo. The villagers paint a giant 6 on the granary door for luck.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A long grey wyrm coiled in the dusty rafters of a stilt-house granary while a small knightly numeral six stands atop a barley sack pointing at a chalked tally, warm dusty sunbeams slanting through slats."
+}

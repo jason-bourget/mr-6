@@ -1,0 +1,25 @@
+{
+  "id": "saffrine-glass-caravan-rate",
+  "tier": "champion",
+  "title": "The Caravan and the Creeping Dune",
+  "monster": "Saffrine the Creeping Dune",
+  "story": "A living dune named Saffrine rolls across the glass desert, swallowing anything slower than she is. The sandship caravan sits 63 leagues from the safe stone harbor, and Saffrine is sliding toward them at 4.5 leagues per hour. Mr 6 climbs the mast with a spyglass and does the only thing that ever works on a dune: arithmetic.",
+  "question": "The caravan sails at 11.5 leagues per hour toward the harbor 63 leagues away, but Saffrine's drag slows them by 4.5 leagues per hour; how many hours will the caravan need to reach the harbor?",
+  "answer": 9,
+  "unit": "hours",
+  "distractors": [
+    7,
+    5.48,
+    14
+  ],
+  "solution": [
+    "The caravan's real speed is 11.5 - 4.5 = 7 leagues per hour.",
+    "Time is distance divided by real speed: 63 / 7 = 9 hours.",
+    "The caravan reaches the harbor in 9 hours."
+  ],
+  "praise": "Dividing to find the time was the right move — the one missing step was subtracting the dune's drag before dividing.",
+  "hint": "Before dividing, work out how fast the caravan is REALLY gaining ground with the dune dragging at them.",
+  "victory": "Nine hours later the sandships grind onto stone, and Saffrine — who cannot cross rock — flops into a very grumpy pile of sparkling sand. Mr 6 bows to her anyway; a knight is polite even to geology.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A towering rolling dune with sand-swirl eyes chasing wind-driven sandships across a glittering glass desert, a tiny caped numeral six on the mast with a spyglass, blazing amber sunset."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "klavven-doubling-storm-urchin",
+  "tier": "champion",
+  "title": "The Urchin That Doubles in the Dark",
+  "monster": "Klavven the Doubling Storm Urchin",
+  "story": "Deep in a thunder-cave under the sea cliffs, a spiky blue urchin named Klavven splits into two whenever lightning flashes overhead. Mr 6 counts 3 urchins when he arrives, and the storm charts say lightning will flash exactly 5 more times tonight. 'Striking them would only make more,' Mr 6 says, 'so let's see how many lantern-nets the fisherfolk must weave.'",
+  "question": "If there are 3 urchins now and their number doubles at each of the 5 remaining lightning flashes, and one lantern-net can hold 8 urchins, how many lantern-nets must the fisherfolk weave?",
+  "answer": 12,
+  "unit": "nets",
+  "distractors": [
+    96,
+    11,
+    30
+  ],
+  "solution": [
+    "Doubling 5 times multiplies by 2*2*2*2*2 = 32, so 3 * 32 = 96 urchins.",
+    "Each net holds 8, so 96 / 8 = 12 nets exactly.",
+    "The fisherfolk need 12 lantern-nets."
+  ],
+  "praise": "Tracking the doubling is the hard part, and that instinct was spot on — the last move was sharing those urchins into nets of 8.",
+  "hint": "Double 3 five times first (3, 6, 12...), and only then split the total into groups of 8.",
+  "victory": "Twelve glowing nets scoop up every last urchin, and Klavven — now very crowded and slightly embarrassed — agrees to flash-split only on calm nights. Mr 6 waves goodbye with a very salty cape.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A cavern of spiky glowing blue urchins multiplying in flashes of lightning while a small six-shaped knight calmly counts on his fingers, cold storm light and sea spray."
+}
