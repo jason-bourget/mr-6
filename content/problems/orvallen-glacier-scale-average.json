@@ -1,0 +1,25 @@
+{
+  "id": "orvallen-glacier-scale-average",
+  "tier": "champion",
+  "title": "The Cradle Scale of the Glacier Pass",
+  "monster": "Orvallen the Frost Ram",
+  "story": "At the top of the glacier pass stands Orvallen, a great frost-furred ram who guards the Cradle Scale: a sled may cross only when the average weight of its six sacks is exactly 40 pounds, not a crumb more or less. The village medicine sled has five sacks loaded already — 46, 38, 44, 35, and 41 pounds — and one empty sack waiting to be filled with grain.",
+  "question": "How many pounds of grain must go into the sixth sack so the Cradle Scale opens the pass?",
+  "answer": 36,
+  "unit": "pounds",
+  "distractors": [
+    40,
+    240,
+    40.8
+  ],
+  "solution": [
+    "For an average of 40 across 6 sacks, the total must be 6 × 40 = 240 pounds.",
+    "The five loaded sacks weigh 46 + 38 + 44 + 35 + 41 = 204 pounds.",
+    "240 - 204 = 36, so the sixth sack needs 36 pounds of grain."
+  ],
+  "praise": "Thinking about the average was the right path — the trick is turning that average into a total first, then subtracting what's already on the sled.",
+  "hint": "An average of 40 across 6 sacks tells you what ALL six sacks must weigh together. Start there.",
+  "victory": "The Cradle Scale balanced with a crystal chime, and Orvallen stamped once and stepped aside. 'You weighed the whole flock, not just one sheep,' he said — the highest compliment a ram can give.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A windswept glacier pass at pale blue dawn where a huge frost-furred ram guards an enormous balance scale of ice and brass, as a numeral-six knight in a blue cape pours grain into the last sack on a laden sled."
+}

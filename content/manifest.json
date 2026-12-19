@@ -431,6 +431,9 @@
     "problems/chandrovel-chime-average.json",
     "problems/ormwhistle-tide-granary-percent.json",
     "problems/klavven-doubling-storm-urchin.json",
-    "problems/saffrine-glass-caravan-rate.json"
+    "problems/saffrine-glass-caravan-rate.json",
+    "problems/vaporlisk-stack-fog.json",
+    "problems/thalquorn-anchor-anemone.json",
+    "problems/orvallen-glacier-scale-average.json"
   ]
 }

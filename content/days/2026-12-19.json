@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-19",
+  "problems": [
+    "problems/candlemarch-wick-ledger-percent.json",
+    "problems/skelvorn-glacier-crevasse-rescue.json",
+    "problems/murrabel-tripling-thundershroom.json"
+  ]
+}

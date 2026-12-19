@@ -1,0 +1,25 @@
+{
+  "id": "vaporlisk-stack-fog",
+  "tier": "champion",
+  "title": "The Fog in the Stacks",
+  "monster": "Vaporlisk the Stack Fog",
+  "story": "In the Deep Library of Ellendune, a creeping grey fog named Vaporlisk slides between the shelves, blanking every page it touches. Mr 6 cranks the great wind-fans at the door while the librarians haul scrolls up the ladders. The fog already laps 2 feet up the shelves, and the last rare scrolls sit on the top shelf, 11 feet above the floor.",
+  "question": "Vaporlisk rises 0.8 feet every minute, but Mr 6's fans push it back down 0.3 feet every minute. How many minutes do the librarians have before the fog reaches the top shelf?",
+  "answer": 18,
+  "unit": "minutes",
+  "distractors": [
+    22,
+    11.25,
+    9
+  ],
+  "solution": [
+    "Each minute the fog really gains 0.8 - 0.3 = 0.5 feet.",
+    "The fog must climb from 2 feet to 11 feet, which is 11 - 2 = 9 feet.",
+    "9 ÷ 0.5 = 18, so the librarians have 18 minutes."
+  ],
+  "praise": "Working with the rate was exactly right — the missing step was subtracting the fans' push before dividing.",
+  "hint": "The fog climbs and the fans shove it down at the same time. What is its real gain in one minute?",
+  "victory": "At minute seventeen the last scroll swung up the ladder, and Vaporlisk — with nothing left to blank — sulked out the window as a damp little cloud. Mr 6 bowed and stamped the fog 'RETURNED, OVERDUE.'",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A towering candlelit library of spiral shelves with grey fog creeping up the lower rungs while a brave numeral-six knight in a blue cape cranks enormous wooden wind-fans, scrolls flying upward in librarians' arms."
+}

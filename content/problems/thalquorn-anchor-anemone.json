@@ -1,0 +1,25 @@
+{
+  "id": "thalquorn-anchor-anemone",
+  "tier": "champion",
+  "title": "The Arms Beneath the Boat",
+  "monster": "Thalquorn the Anchor Anemone",
+  "story": "In a sea cave of green glowing water, Thalquorn has wrapped 68 sticky arms around a fishing boat full of villagers and refuses to let go until someone out-riddles her. Mr 6 rows up, sword sheathed, riddle-book open. Every riddle he wins makes exactly 8 arms let go — but Thalquorn is stubborn.",
+  "question": "Each riddle Mr 6 wins releases 8 arms, and if any arms are still holding the boat afterward, 3 brand-new arms sprout before the next riddle. How many riddles must Mr 6 win to free the boat completely?",
+  "answer": 13,
+  "unit": "riddles",
+  "distractors": [
+    14,
+    9,
+    5
+  ],
+  "solution": [
+    "Every riddle except the very last one gives a net loss of 8 - 3 = 5 arms.",
+    "Mr 6 wants to get down to 8 arms so one final riddle finishes the job: (68 - 8) ÷ 5 = 12 riddles of grinding down.",
+    "12 + 1 = 13, so Mr 6 must win 13 riddles."
+  ],
+  "praise": "Spotting the net loss of 5 arms was clever thinking — the last riddle just needed its own line, because nothing regrows once the arms are gone.",
+  "hint": "Work out the net change per riddle, but think about the last riddle separately: after it, there is nothing left to regrow.",
+  "victory": "On the thirteenth riddle Thalquorn let go, laughed a bubbly laugh, and asked for a harder one next time. Mr 6 left her the riddle-book — she had earned it by listening.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A glowing green sea cave where a vast pale anemone wraps dozens of sticky arms around a little fishing boat, while a numeral-six knight with a blue cape stands in the bow reading riddles from a book."
+}
