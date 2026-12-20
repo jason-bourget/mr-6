@@ -1,0 +1,25 @@
+{
+  "id": "nurrowthane-bellfruit-percent",
+  "tier": "champion",
+  "title": "The Bellfruit Toll",
+  "monster": "Nurrowthane the Orchard Assessor",
+  "story": "In the chiming bellfruit groves, Mr 6 finds the pickers weeping: Nurrowthane the Orchard Assessor has stamped every crate with a greedy tax. The villagers harvested 240 bellfruit, and the Assessor's parchment demands 35% of them, 'plus a tidy handling fee of 12 fruit.' Mr 6 polishes his helmet and reaches for the parchment — a tax only works if nobody checks the arithmetic.",
+  "question": "If Nurrowthane takes 35% of the 240 bellfruit plus 12 more as a handling fee, how many bellfruit do the villagers get to keep?",
+  "answer": 144,
+  "unit": "bellfruit",
+  "distractors": [
+    156,
+    96,
+    84
+  ],
+  "solution": [
+    "35% of 240 is 0.35 x 240 = 84 bellfruit taken as tax.",
+    "Add the handling fee: 84 + 12 = 96 bellfruit go to Nurrowthane.",
+    "The villagers keep 240 - 96 = 144 bellfruit."
+  ],
+  "praise": "Finding 35% of 240 was exactly the right opening move — the handling fee of 12 just needed to join the pile before subtracting.",
+  "hint": "First work out what 35% of 240 actually is, then remember the fee is 12 MORE fruit on top of that.",
+  "victory": "Mr 6 reads the total aloud and Nurrowthane's parchment curls up in embarrassment, blowing away like a leaf. The pickers ring the bellfruit in a victory chord that can be heard three valleys over.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A brass-spectacled lanky assessor monster clutching a stamped scroll in a golden orchard of bell-shaped fruit, while a small knightly numeral 6 with a blue cape points calmly at the figures, warm late-afternoon light."
+}

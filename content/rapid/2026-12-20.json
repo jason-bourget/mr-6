@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-20",
+  "title": "The Five-Fanged Fury",
+  "monster": "Quintus the Five-Fanged Hydra",
+  "story": "Quintus the Five-Fanged Hydra snaps with all five heads at once, and every head howls a number as it lunges. Mr 6 has learned the hydra's secret: a strike only lands if it carries FIVE times the force of the number shouted, one blast for each greedy head. Quintus bites fast, knight — can you blast back faster?",
+  "rule": "Blast back FIVE times as strong!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "4",
+      "answer": 20,
+      "distractors": [
+        9,
+        24,
+        10
+      ]
+    },
+    {
+      "q": "7",
+      "answer": 35,
+      "distractors": [
+        30,
+        40,
+        12
+      ]
+    },
+    {
+      "q": "12",
+      "answer": 60,
+      "distractors": [
+        50,
+        65,
+        17
+      ]
+    },
+    {
+      "q": "20",
+      "answer": 100,
+      "distractors": [
+        10,
+        90,
+        25
+      ]
+    },
+    {
+      "q": "11",
+      "answer": 55,
+      "distractors": [
+        50,
+        56,
+        16
+      ]
+    },
+    {
+      "q": "16",
+      "answer": 80,
+      "distractors": [
+        70,
+        85,
+        75
+      ]
+    },
+    {
+      "q": "30",
+      "answer": 150,
+      "distractors": [
+        15,
+        140,
+        160
+      ]
+    },
+    {
+      "q": "24",
+      "answer": 120,
+      "distractors": [
+        110,
+        125,
+        130
+      ]
+    },
+    {
+      "q": "13",
+      "answer": 65,
+      "distractors": [
+        55,
+        60,
+        75
+      ]
+    },
+    {
+      "q": "18",
+      "answer": 90,
+      "distractors": [
+        80,
+        95,
+        85
+      ]
+    }
+  ]
+}

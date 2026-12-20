@@ -1,0 +1,25 @@
+{
+  "id": "velundra-quartering-stormjelly",
+  "tier": "champion",
+  "title": "The Quartering Stormjelly",
+  "monster": "Velundra the Quartering Stormjelly",
+  "story": "Deep in the thunder-lagoon, Mr 6 meets Velundra, a crackling jelly that splits into 4 smaller jellies every single time it is struck. There is exactly 1 jelly now, and it is drifting toward the fishing village. Mr 6 sheathes his sword and does the smarter thing: he counts.",
+  "question": "If Mr 6 struck Velundra 4 times in a row, with every jelly present splitting into 4 each time, how many jellies would be drifting in the lagoon?",
+  "answer": 256,
+  "unit": "jellies",
+  "distractors": [
+    64,
+    16,
+    20
+  ],
+  "solution": [
+    "Each strike turns every jelly into 4, so after 1 strike there are 4 jellies.",
+    "Keep going: 4 x 4 = 16 after two strikes, 16 x 4 = 64 after three strikes.",
+    "One more: 64 x 4 = 256 jellies after four strikes — which is why Mr 6 keeps his sword down."
+  ],
+  "praise": "Multiplying by 4 again and again was exactly right — it just needed one more round of splitting before the count was done.",
+  "hint": "Start with 1 jelly and multiply by 4 for each strike — write the four numbers down in a row.",
+  "victory": "Mr 6 announces '256!' so confidently that Velundra, who has never been counted before, deflates into a polite puddle and offers to guard the fishing nets instead.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A glowing blue electric jellyfish monster hovering over a storm-lit lagoon as a small caped numeral 6 knight holds up a hand and counts on his fingers instead of attacking, dramatic lightning behind."
+}

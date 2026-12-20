@@ -434,6 +434,9 @@
     "problems/saffrine-glass-caravan-rate.json",
     "problems/vaporlisk-stack-fog.json",
     "problems/thalquorn-anchor-anemone.json",
-    "problems/orvallen-glacier-scale-average.json"
+    "problems/orvallen-glacier-scale-average.json",
+    "problems/nurrowthane-bellfruit-percent.json",
+    "problems/velundra-quartering-stormjelly.json",
+    "problems/holmgrevve-glacier-sled-rate.json"
   ]
 }

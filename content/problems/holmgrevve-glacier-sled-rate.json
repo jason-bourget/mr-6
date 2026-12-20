@@ -1,0 +1,25 @@
+{
+  "id": "holmgrevve-glacier-sled-rate",
+  "tier": "champion",
+  "title": "The Glacier Sled Race",
+  "monster": "Holmgrevve the Crevasse Creaker",
+  "story": "A crack is creeping across the Hushing Glacier at the gnaw of Holmgrevve the Crevasse Creaker, and three children are stranded on an ice shelf 7.5 miles away. Mr 6 borrows a sled pulled by snow-hares that runs 12 miles per hour, but the Creaker's frost-wind pushes back, slowing him by 2 miles per hour the whole way. The ice shelf holds for only 45 minutes.",
+  "question": "How many minutes will Mr 6 have left to spare after reaching the stranded children?",
+  "answer": 0.0,
+  "unit": "minutes",
+  "distractors": [
+    7.5,
+    37.5,
+    45
+  ],
+  "solution": [
+    "His real speed is 12 - 2 = 10 miles per hour against the frost-wind.",
+    "Time to cover 7.5 miles: 7.5 / 10 = 0.75 hours, and 0.75 x 60 = 45 minutes.",
+    "Spare time: 45 - 45 = 0 minutes — he arrives at the very last tick."
+  ],
+  "praise": "Subtracting the frost-wind to get the true speed was the key move — the last step was turning 0.75 hours into minutes before comparing.",
+  "hint": "First find the sled's real speed with the wind pushing back, then turn the travel time from hours into minutes.",
+  "victory": "Mr 6 skids onto the shelf at the exact final second, scoops up all three children, and the crevasse closes behind him with a disappointed creak. 'Zero minutes to spare,' he grins, 'is still enough minutes.'",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A small caped numeral 6 knight driving a snow-hare sled across a cracking blue glacier toward three stranded children, a long frost-breathing crevasse monster yawning open behind him, cold dawn light."
+}
