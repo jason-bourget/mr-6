@@ -1,0 +1,25 @@
+{
+  "id": "ironbrack-tripling-slagling",
+  "tier": "champion",
+  "title": "Ironbrack and the Tripling Slaglings",
+  "monster": "Ironbrack the Tripling Slagling",
+  "story": "At the lip of a volcano, a single molten pebble called Ironbrack rolls toward the village cart road. Every time it is struck, it does not break — it becomes three. Mr 6 sheathes his sword at once, because striking is exactly what Ironbrack wants.",
+  "question": "Ironbrack starts as 1 slagling, and each strike turns every slagling into 3. A careless guard strikes 4 times. How many slaglings are there after the fourth strike?",
+  "answer": 81,
+  "unit": "slaglings",
+  "distractors": [
+    12,
+    27,
+    243
+  ],
+  "solution": [
+    "Each strike multiplies the whole swarm by 3: after strike 1 there are 1 x 3 = 3.",
+    "Keep tripling: 3 x 3 = 9 after strike 2, 9 x 3 = 27 after strike 3, 27 x 3 = 81 after strike 4.",
+    "There are 81 slaglings after the fourth strike."
+  ],
+  "praise": "Spotting that the swarm triples each time was the key idea — just count the triplings carefully: four strikes means four multiplications, not three.",
+  "hint": "Write the swarm size after each strike in a little list, multiplying by 3 each line, and stop after the fourth line.",
+  "victory": "Mr 6 lowers his sword, rolls a cool barrel of river water down the slope instead, and 81 slaglings harden into 81 harmless pebbles — which the village uses to pave the cart road.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A swarm of glowing orange molten pebbles multiplying across black volcanic rock under a smoky red sky, with Mr 6 the numeral knight deliberately holding his sword down and thinking hard."
+}

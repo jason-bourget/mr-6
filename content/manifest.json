@@ -437,6 +437,8 @@
     "problems/orvallen-glacier-scale-average.json",
     "problems/nurrowthane-bellfruit-percent.json",
     "problems/velundra-quartering-stormjelly.json",
-    "problems/holmgrevve-glacier-sled-rate.json"
+    "problems/holmgrevve-glacier-sled-rate.json",
+    "problems/quellowrast-spice-vault-percent.json",
+    "problems/ironbrack-tripling-slagling.json"
   ]
 }

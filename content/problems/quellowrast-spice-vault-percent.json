@@ -1,0 +1,25 @@
+{
+  "id": "quellowrast-spice-vault-percent",
+  "tier": "champion",
+  "title": "The Spice Vault Skimmer",
+  "monster": "Quellowrast the Vault Weevil",
+  "story": "In the cinnamon-scented vaults of Harrowmarket, Quellowrast the Vault Weevil nibbles a secret slice out of every merchant's chest of gold crowns. The spice guild can't figure out where their money goes. Mr 6 borrows a ledger, licks his pencil, and follows the crumbs.",
+  "question": "A merchant's chest held 480 gold crowns. Quellowrast first ate 25% of the chest, then came back and ate 40% of whatever was left. How many gold crowns remain in the chest?",
+  "answer": 216,
+  "unit": "gold crowns",
+  "distractors": [
+    360,
+    168,
+    144
+  ],
+  "solution": [
+    "After the first nibble, 25% of 480 = 120 crowns are gone, leaving 480 - 120 = 360 crowns.",
+    "The second nibble takes 40% of 360 = 144 crowns, leaving 360 - 144 = 216 crowns.",
+    "216 gold crowns remain in the chest."
+  ],
+  "praise": "Taking the percent off in two stages was smart thinking — the trick is that the second percent applies to the NEW smaller pile, not the original 480.",
+  "hint": "Find the pile after the first bite, then take the second percent of that new pile — not of the starting amount.",
+  "victory": "Caught by his own arithmetic, Quellowrast coughs up the crowns in a tiny golden sneeze and is hired as the guild's honest counter — supervised by Mr 6, naturally.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A plump armored weevil perched on a spilled chest of gold coins inside a warm lantern-lit spice vault, sacks of cinnamon and saffron around, Mr 6 the numeral knight holding a ledger with a knowing grin."
+}
