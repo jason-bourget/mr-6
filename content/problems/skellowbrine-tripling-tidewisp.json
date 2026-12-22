@@ -1,0 +1,25 @@
+{
+  "id": "skellowbrine-tripling-tidewisp",
+  "tier": "champion",
+  "title": "The Tripling Tidewisp",
+  "monster": "Skellowbrine the Tripling Tidewisp",
+  "story": "In the flooded sea-stair of Lantern Cove, Mr 6 meets Skellowbrine, a jellyfish-wisp that triples itself every single time a blade touches it. A careless guard already struck it twice, and now the stairs glow with drifting copies. Mr 6 sheathes his sword and reaches for chalk instead.",
+  "question": "Skellowbrine starts as 2 wisps and triples every time it is struck; if it is struck 4 times in total, how many wisps are there at the end?",
+  "answer": 162,
+  "unit": "wisps",
+  "distractors": [
+    54,
+    24,
+    81
+  ],
+  "solution": [
+    "Each strike multiplies the wisps by 3: 2 -> 6 -> 18 -> 54 -> 162.",
+    "So 4 strikes means 2 x 3 x 3 x 3 x 3 = 162.",
+    "There would be 162 wisps."
+  ],
+  "praise": "Tripling over and over was the right idea - it just needed one more round of x3 to count all four strikes.",
+  "hint": "Write the count after each strike in a row, starting at 2, and multiply by 3 each step.",
+  "victory": "Mr 6 proves that one more strike means 162 glowing nuisances, so he simply dims his lantern instead - the wisps drift together, bored, and melt back into one sleepy blob.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A numeral-six knight with chalk in hand on a flooded stone sea-stair, surrounded by dozens of softly glowing jellyfish-wisps multiplying in the blue-green dark."
+}

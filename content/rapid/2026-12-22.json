@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-22",
+  "title": "The Four-Fanged Fury",
+  "monster": "Quadrivor the Four-Headed Hydra",
+  "story": "Quadrivor the Four-Headed Hydra guards the Bridge of Broken Sums, and every head sneers a number at Mr 6 at once. The knight discovered the hydra's secret: it can only be pushed back when it hears its own number multiplied by its four hungry heads — one roar per head, FOUR times as strong. Four heads means four times the speed, Knight — can your mind swing faster than they can snap?",
+  "rule": "Strike back FOUR times as hard!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "3",
+      "answer": 12,
+      "distractors": [
+        6,
+        9,
+        16
+      ]
+    },
+    {
+      "q": "7",
+      "answer": 28,
+      "distractors": [
+        21,
+        14,
+        32
+      ]
+    },
+    {
+      "q": "12",
+      "answer": 48,
+      "distractors": [
+        36,
+        24,
+        44
+      ]
+    },
+    {
+      "q": "15",
+      "answer": 60,
+      "distractors": [
+        45,
+        30,
+        64
+      ]
+    },
+    {
+      "q": "20",
+      "answer": 80,
+      "distractors": [
+        60,
+        40,
+        800
+      ]
+    },
+    {
+      "q": "25",
+      "answer": 100,
+      "distractors": [
+        75,
+        50,
+        90
+      ]
+    },
+    {
+      "q": "35",
+      "answer": 140,
+      "distractors": [
+        120,
+        105,
+        130
+      ]
+    },
+    {
+      "q": "45",
+      "answer": 180,
+      "distractors": [
+        160,
+        135,
+        190
+      ]
+    },
+    {
+      "q": "60",
+      "answer": 240,
+      "distractors": [
+        180,
+        220,
+        24
+      ]
+    },
+    {
+      "q": "75",
+      "answer": 300,
+      "distractors": [
+        280,
+        225,
+        290
+      ]
+    }
+  ]
+}

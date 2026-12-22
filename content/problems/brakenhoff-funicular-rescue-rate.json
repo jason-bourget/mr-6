@@ -1,0 +1,25 @@
+{
+  "id": "brakenhoff-funicular-rescue-rate",
+  "tier": "champion",
+  "title": "Race of the Rope Cart",
+  "monster": "Brakenhoff the Cable Gnawer",
+  "story": "High above Thistle Gorge, Brakenhoff the Cable Gnawer is chewing the rope that holds the rescue cart carrying six lantern-children. The rope sinks the cart 0.4 feet every minute, but Mr 6 and the winch crew can haul it up 2.65 feet per minute. The cart must climb 36 feet to reach the safe ledge.",
+  "question": "If the crew hauls while Brakenhoff keeps gnawing, how many minutes will it take the cart to rise the full 36 feet?",
+  "answer": 16,
+  "unit": "minutes",
+  "distractors": [
+    13.6,
+    14.4,
+    2.25
+  ],
+  "solution": [
+    "Each minute the cart really gains 2.65 - 0.4 = 2.25 feet.",
+    "36 / 2.25 = 16 minutes of hauling.",
+    "It takes 16 minutes to reach the ledge."
+  ],
+  "praise": "Using the haul rate was smart thinking - the missing step was subtracting the gnawing slip first to get the real climb per minute.",
+  "hint": "The cart goes up AND slips down each minute - find the net gain per minute before you divide.",
+  "victory": "Mr 6 calls the count aloud minute by minute, and the cart clinks onto the ledge right on schedule - Brakenhoff gets a mouthful of empty air and sulks off to chew a harmless log.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A wiry cable-gnawing beast clinging to a rope high over a misty gorge while a numeral-six knight and villagers crank a winch, dawn light spilling across the canyon."
+}

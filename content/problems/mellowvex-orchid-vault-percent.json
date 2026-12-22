@@ -1,0 +1,25 @@
+{
+  "id": "mellowvex-orchid-vault-percent",
+  "tier": "champion",
+  "title": "The Orchid Vault Toll",
+  "monster": "Mellowvex the Petal Assessor",
+  "story": "Deep in the Glass Orchid Vault, Mr 6 finds the flower-keepers weeping: Mellowvex the Petal Assessor, a moth-winged clerk with ink-stained antennae, has locked their rarest bloom behind a toll of 240 gold crowns. The villagers have pooled every crown they own. Mellowvex fans her wings and sniffs, 'Pay in full, or the orchid stays mine forever.'",
+  "question": "The flower-keepers have already paid 35% of the 240-crown toll, and Mr 6 pays another 1/4 of the toll from his own purse. How many crowns are still owed?",
+  "answer": 96,
+  "unit": "crowns",
+  "distractors": [
+    84,
+    144,
+    60
+  ],
+  "solution": [
+    "35% of 240 is 240 x 0.35 = 84 crowns already paid.",
+    "Mr 6's quarter is 240 / 4 = 60 crowns, so together they have paid 84 + 60 = 144 crowns.",
+    "240 - 144 = 96 crowns are still owed."
+  ],
+  "praise": "Finding the percent was exactly the right move - the only thing missing was subtracting BOTH payments from the full toll.",
+  "hint": "Work out each payment separately first: what is 35% of 240, and what is one quarter of 240?",
+  "victory": "Mr 6 shows Mellowvex the tidy column of figures, and the assessor's antennae droop in defeat - she accepts a bouquet instead and flutters off, dusted in pollen and embarrassment.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A moth-winged clerk with ink-stained antennae hovering over a glowing glass vault of luminous orchids, as a brave numeral-six knight holds up a ledger in the green-gold underground light."
+}
