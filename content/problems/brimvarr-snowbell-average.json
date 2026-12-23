@@ -1,0 +1,25 @@
+{
+  "id": "brimvarr-snowbell-average",
+  "tier": "champion",
+  "title": "The Snowbell Balance",
+  "monster": "Brimvarr the Snowbell Warden",
+  "story": "High in the glacier belfry hang five snowbells, and Brimvarr the Snowbell Warden insists the set must average exactly 12.4 pounds or the whole ice shelf shakes loose. Four bells are already hung: 11.5, 14, 9.5 and 12 pounds. The fifth bell is still being cast, and the villagers below are holding their breath.",
+  "question": "How many pounds must the fifth snowbell weigh so that the five bells average exactly 12.4 pounds?",
+  "answer": 15,
+  "unit": "pounds",
+  "distractors": [
+    12.4,
+    11.75,
+    62
+  ],
+  "solution": [
+    "For an average of 12.4 across 5 bells, the total must be 12.4 × 5 = 62 pounds.",
+    "The four hung bells weigh 11.5 + 14 + 9.5 + 12 = 47 pounds.",
+    "So the last bell must be 62 - 47 = 15 pounds."
+  ],
+  "praise": "Thinking about the average was the right doorway — the step that was missing is turning the average back into a TOTAL first.",
+  "hint": "An average of 12.4 for five bells tells you what all five must add up to. Find that total first.",
+  "victory": "Mr 6 orders a 15-pound bell, the belfry hums in perfect balance, and Brimvarr bows so politely that frost flakes off his beard. He now rings the hour for the village — free of charge.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A small numeral-six knight on an icy belfry platform inside a blue glacier, weighing a snowbell on a rope scale while a tall frost-bearded warden watches, pale light glittering off hanging bells."
+}

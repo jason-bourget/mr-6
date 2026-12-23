@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-23",
+  "title": "Twice as Brave",
+  "monster": "Dubbletail the Twin-Headed Troll",
+  "story": "Dubbletail the Twin-Headed Troll laughs with both mouths at once, because every hit he takes only makes him grin wider — unless the hit is twice as big as the one he just threw. Mr 6 has learned the trick: whatever number the troll roars, the knight must roar back DOUBLE, and the troll's second head faints from sheer arithmetic. Both heads are counting down — can you double faster than a troll can grumble?",
+  "rule": "Roar back DOUBLE the number!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "12",
+      "answer": 24,
+      "distractors": [
+        22,
+        26,
+        14
+      ]
+    },
+    {
+      "q": "17",
+      "answer": 34,
+      "distractors": [
+        24,
+        44,
+        33
+      ]
+    },
+    {
+      "q": "26",
+      "answer": 52,
+      "distractors": [
+        42,
+        54,
+        62
+      ]
+    },
+    {
+      "q": "35",
+      "answer": 70,
+      "distractors": [
+        60,
+        75,
+        65
+      ]
+    },
+    {
+      "q": "48",
+      "answer": 96,
+      "distractors": [
+        86,
+        98,
+        94
+      ]
+    },
+    {
+      "q": "53",
+      "answer": 106,
+      "distractors": [
+        96,
+        116,
+        103
+      ]
+    },
+    {
+      "q": "67",
+      "answer": 134,
+      "distractors": [
+        124,
+        144,
+        127
+      ]
+    },
+    {
+      "q": "79",
+      "answer": 158,
+      "distractors": [
+        148,
+        168,
+        157
+      ]
+    },
+    {
+      "q": "86",
+      "answer": 172,
+      "distractors": [
+        162,
+        182,
+        174
+      ]
+    },
+    {
+      "q": "95",
+      "answer": 190,
+      "distractors": [
+        180,
+        200,
+        185
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "pernithal-tripling-gloamsnails",
+  "tier": "champion",
+  "title": "The Gloamsnails That Wouldn't Stop",
+  "monster": "Pernithal the Tripling Gloamsnail",
+  "story": "In the swamp wash-house, four glowing gloamsnails are chewing the villagers' laundry ropes — and every 10 minutes, each snail quietly splits into three. Mr 6 knows that poking them only speeds things up, so he grabs the stack of glass jars instead. Each jar can hold exactly 8 snails.",
+  "question": "If the 4 snails triple every 10 minutes for 30 minutes, how many jars does Mr 6 need to hold every snail?",
+  "answer": 14,
+  "unit": "jars",
+  "distractors": [
+    13,
+    108,
+    36
+  ],
+  "solution": [
+    "In 30 minutes there are three triplings: 4 × 3 × 3 × 3 = 108 snails.",
+    "Each jar holds 8, and 108 / 8 = 13.5 jars.",
+    "You can't use half a jar, so round up: Mr 6 needs 14 jars."
+  ],
+  "praise": "Tripling step by step was strong thinking — the last move was rounding UP, because a leftover half-jar of snails still needs a whole jar.",
+  "hint": "Triple three times first, then see how many groups of 8 that makes — and ask what happens to the leftovers.",
+  "victory": "Mr 6 scoops all 108 glimmering snails into 14 jars, and the last four get a jar to themselves like tiny royalty. Pernithal, out-counted and oddly flattered, agrees to glow for the wash-house at night instead.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A numeral-six knight in a lantern-lit swamp wash-house carefully scooping dozens of softly glowing snails into rows of glass jars while a big luminous snail-fiend watches from a dripping rafter."
+}

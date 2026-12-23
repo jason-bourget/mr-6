@@ -1,0 +1,25 @@
+{
+  "id": "quenthavel-canyon-barrel-rate",
+  "tier": "champion",
+  "title": "The Thirsty Wind of Glass Canyon",
+  "monster": "Quenthavel the Dust Kite",
+  "story": "Halfway through Glass Canyon, a shrieking paper-winged kite called Quenthavel swoops down and starts siphoning the caravan's great water barrel, 7.5 gallons every hour. Luckily a tiny seep-spring trickles into the same barrel at 3 gallons every hour. Mr 6 counts the 36 gallons still sloshing inside and starts doing math instead of swinging.",
+  "question": "If the barrel holds 36 gallons, Quenthavel drains 7.5 gallons per hour, and the spring adds 3 gallons per hour, how many hours until the barrel is empty?",
+  "answer": 8,
+  "unit": "hours",
+  "distractors": [
+    4.8,
+    12,
+    4.5
+  ],
+  "solution": [
+    "Each hour the barrel really loses 7.5 - 3 = 4.5 gallons.",
+    "Divide the water by the real loss: 36 / 4.5 = 8.",
+    "The barrel runs dry in 8 hours — plenty of time for Mr 6's plan."
+  ],
+  "praise": "Dividing the gallons by a rate was exactly right — the missing step was subtracting the spring's refill first.",
+  "hint": "The barrel is losing AND gaining at the same time. What is the net change in one hour?",
+  "victory": "Mr 6 tips the barrel so the seep-spring pours straight into Quenthavel's hollow wing, and the soggy kite flaps off grumbling that water weighs far too much. The caravan drinks, cheers, and names a canyon after a numeral.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A brave numeral-six knight with a blue cape standing beside a huge wooden water barrel in a narrow sunlit canyon of glassy rock, as a ragged paper-winged kite-monster hovers overhead siphoning a thin silver thread of water."
+}
