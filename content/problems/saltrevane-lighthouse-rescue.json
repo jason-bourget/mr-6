@@ -1,0 +1,25 @@
+{
+  "id": "saltrevane-lighthouse-rescue",
+  "tier": "champion",
+  "title": "The Stair of Rising Brine",
+  "monster": "Saltrevane the Brine Climber",
+  "story": "Saltrevane the Brine Climber has plugged the drains of the Thornlight Lighthouse, and seawater is climbing the spiral stair at 1.8 feet every minute. Three lamp-keepers are huddled on a ledge 45 feet above the water, and the rescue gulls can only carry them off once Mr 6 opens the roof hatch. Mr 6 sprints up the stair, popping drain-plugs as he goes — each plug he pulls slows the rise by 0.4 feet per minute, and he can pull 2 plugs.",
+  "question": "After Mr 6 pulls both drain plugs, how many minutes do the keepers have before the water reaches their ledge 45 feet up?",
+  "answer": 45,
+  "unit": "minutes",
+  "distractors": [
+    25,
+    32.14,
+    22.5
+  ],
+  "solution": [
+    "Each plug slows the rise by 0.4 feet per minute, so two plugs slow it by 0.4 + 0.4 = 0.8 feet per minute.",
+    "The water now rises at 1.8 - 0.8 = 1.0 foot per minute.",
+    "Time to climb 45 feet: 45 / 1.0 = 45 minutes before the water reaches the ledge."
+  ],
+  "praise": "Dividing the height by the rate was the perfect plan — the rate just needed BOTH plugs subtracted first.",
+  "hint": "First find the new rising speed after both plugs are pulled, then divide the 45 feet by that slower speed.",
+  "victory": "With 45 whole minutes to spare, Mr 6 walked the keepers up to the hatch at a leisurely pace, and Saltrevane — furious that nobody was panicking — sulked back out to sea on the ebb tide.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A spiral lighthouse stairwell half-flooded with glowing green seawater, a long salt-crusted eel-like creature coiled around the railing, and a small caped numeral 6 yanking a brass drain plug while three lamp-keepers wave from a ledge above."
+}

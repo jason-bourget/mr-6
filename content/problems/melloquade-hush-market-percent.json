@@ -1,0 +1,25 @@
+{
+  "id": "melloquade-hush-market-percent",
+  "tier": "champion",
+  "title": "The Hush Market Markup",
+  "monster": "Melloquade the Whisper Broker",
+  "story": "In the Hush Market, where every price is murmured and never written down, Melloquade the Whisper Broker sells silence-jars to frightened villagers. Mr 6 watches her quote a kindly weaver a price of 240 gold crowns for a jar, then whisper a 'night surcharge' of 25% on top, then — with a sly flick — a 'quiet discount' of 20% off that new total. The weaver's ears droop; Mr 6 pulls out his chalk and does the one thing whisper-brokers fear: arithmetic out loud.",
+  "question": "After the 25% surcharge is added to 240 crowns and then a 20% discount is taken off that new total, what is the final price of the silence-jar?",
+  "answer": 240,
+  "unit": "crowns",
+  "distractors": [
+    300,
+    288,
+    252
+  ],
+  "solution": [
+    "The surcharge makes the price 240 + 25% of 240 = 240 + 60 = 300 crowns.",
+    "The discount takes 20% of 300 = 60 crowns off: 300 - 60 = 240 crowns.",
+    "The final price is 240 crowns — exactly what it started at, so the whole deal was hot air."
+  ],
+  "praise": "Finding 25% of 240 was exactly the right opening move — the second percent just had to be taken off the NEW total, not the old one.",
+  "hint": "Work it in two stages: first find the price after the surcharge, then take 20% of that bigger number, not of 240.",
+  "victory": "Mr 6 announced the final number out loud, and the whole market heard it — Melloquade's whisper-magic shattered like a dropped jar and she fled, squeaking at full volume.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A cloaked whisper-broker with a face of swirling mist holding glowing silence-jars in a lantern-lit night market, while a small knightly numeral 6 writes big chalk numbers on a market stall as hooded shoppers lean in to read."
+}

@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-24",
+  "title": "The Slime That Split",
+  "monster": "Gloopzilla the Splitting Slime",
+  "story": "Gloopzilla oozes into the Hall of Halves, wobbling and giggling, growing fatter with every second Mr 6 hesitates. This slime can only be defeated by a clean cleave — shout EXACTLY half its size and the blob splits into two harmless puddles, but guess wrong and it doubles instead! Mr 6 raises his shining blade: can you halve the goo faster than it can jiggle?",
+  "rule": "Cleave it in HALF!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "24",
+      "answer": 12,
+      "distractors": [
+        14,
+        11,
+        48
+      ]
+    },
+    {
+      "q": "38",
+      "answer": 19,
+      "distractors": [
+        18,
+        17,
+        76
+      ]
+    },
+    {
+      "q": "46",
+      "answer": 23,
+      "distractors": [
+        22,
+        24,
+        33
+      ]
+    },
+    {
+      "q": "70",
+      "answer": 35,
+      "distractors": [
+        30,
+        45,
+        37
+      ]
+    },
+    {
+      "q": "86",
+      "answer": 43,
+      "distractors": [
+        42,
+        34,
+        48
+      ]
+    },
+    {
+      "q": "94",
+      "answer": 47,
+      "distractors": [
+        45,
+        49,
+        42
+      ]
+    },
+    {
+      "q": "128",
+      "answer": 64,
+      "distractors": [
+        62,
+        74,
+        68
+      ]
+    },
+    {
+      "q": "150",
+      "answer": 75,
+      "distractors": [
+        70,
+        85,
+        55
+      ]
+    },
+    {
+      "q": "176",
+      "answer": 88,
+      "distractors": [
+        86,
+        78,
+        98
+      ]
+    },
+    {
+      "q": "234",
+      "answer": 117,
+      "distractors": [
+        116,
+        107,
+        127
+      ]
+    }
+  ]
+}

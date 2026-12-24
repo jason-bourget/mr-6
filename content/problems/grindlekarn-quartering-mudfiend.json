@@ -1,0 +1,25 @@
+{
+  "id": "grindlekarn-quartering-mudfiend",
+  "tier": "champion",
+  "title": "The Mud Fiend That Quarters",
+  "monster": "Grindlekarn the Quartering Mudfiend",
+  "story": "Deep in the Sunkbottom Quarry, Grindlekarn the Quartering Mudfiend guards a trapped crew of diggers. Every time a sword strikes him, he splits into 4 smaller mudfiends — and each of those splits into 4 again on the next strike. Mr 6 sits on a boulder and counts before he swings even once.",
+  "question": "Starting with 1 mudfiend, if Mr 6 struck every mudfiend once per round for 4 rounds, how many mudfiends would be squelching around the quarry at the end?",
+  "answer": 256,
+  "unit": "mudfiends",
+  "distractors": [
+    64,
+    16,
+    20
+  ],
+  "solution": [
+    "Each round multiplies the count by 4: round 1 gives 1 x 4 = 4 mudfiends.",
+    "Round 2: 4 x 4 = 16, round 3: 16 x 4 = 64, round 4: 64 x 4 = 256.",
+    "After 4 rounds there would be 256 mudfiends — so Mr 6 wisely sheathes his sword."
+  ],
+  "praise": "Multiplying by 4 each round was precisely right — it just needed one more round of growth before stopping.",
+  "hint": "Write the count round by round: 1, then x4, then x4 again... how many times do you multiply?",
+  "victory": "Mr 6 put his sword away, offered Grindlekarn a bucket, and asked him to help dig the crew out instead — a mudfiend who never gets struck never splits, and he turned out to be a marvelous shoveler.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A lumpy grinning mud creature mid-split in a dim flooded quarry, four smaller copies oozing out of it, while a brave numeral 6 in a knight helmet holds up a warning hand instead of a sword."
+}
