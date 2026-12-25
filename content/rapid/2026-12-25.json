@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-25",
+  "title": "The Triple Echo Duel",
+  "monster": "Triplicus the Three-Headed Echo Wyrm",
+  "story": "Triplicus the Three-Headed Echo Wyrm coils around the Hall of Mirrors, and every number it hisses is swallowed by its three throats and spat back three times louder. Mr 6 discovered the trick: if he shouts the TRIPLED number before the wyrm's third head can finish its echo, all three throats clash, tangle, and the beast ties itself in a polite knot. Three heads think fast, Knight — can you think three times faster?",
+  "rule": "Echo it back TRIPLED!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "4",
+      "answer": 12,
+      "distractors": [
+        8,
+        7,
+        16
+      ]
+    },
+    {
+      "q": "7",
+      "answer": 21,
+      "distractors": [
+        14,
+        24,
+        18
+      ]
+    },
+    {
+      "q": "12",
+      "answer": 36,
+      "distractors": [
+        24,
+        32,
+        39
+      ]
+    },
+    {
+      "q": "15",
+      "answer": 45,
+      "distractors": [
+        30,
+        35,
+        54
+      ]
+    },
+    {
+      "q": "20",
+      "answer": 60,
+      "distractors": [
+        40,
+        50,
+        600
+      ]
+    },
+    {
+      "q": "23",
+      "answer": 69,
+      "distractors": [
+        66,
+        46,
+        68
+      ]
+    },
+    {
+      "q": "31",
+      "answer": 93,
+      "distractors": [
+        63,
+        92,
+        96
+      ]
+    },
+    {
+      "q": "45",
+      "answer": 135,
+      "distractors": [
+        125,
+        145,
+        90
+      ]
+    },
+    {
+      "q": "60",
+      "answer": 180,
+      "distractors": [
+        120,
+        18,
+        160
+      ]
+    },
+    {
+      "q": "80",
+      "answer": 240,
+      "distractors": [
+        160,
+        230,
+        24
+      ]
+    }
+  ]
+}

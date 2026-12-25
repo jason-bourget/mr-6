@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-25",
+  "problems": [
+    "problems/scrimshank-salt-barge-percent.json",
+    "problems/glacewither-tripling-frostlings.json",
+    "problems/thrashwell-cistern-rescue-rate.json"
+  ]
+}

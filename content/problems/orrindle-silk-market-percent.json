@@ -1,0 +1,25 @@
+{
+  "id": "orrindle-silk-market-percent",
+  "tier": "champion",
+  "title": "The Velvet Appraiser's Price",
+  "monster": "Orrindle the Velvet Appraiser",
+  "story": "Under the Waterfall Market, Orrindle the Velvet Appraiser — a moth the size of a cart, draped in price tags — has caged eight glass finches and set a ransom in moonstone shards. Mr 6 can't out-haggle a moth, but he CAN read. On the market post hangs a rule in faded gold: all rescue purchases get 35% off.",
+  "question": "Orrindle demands 240 moonstone shards for the eight finches. The market rule takes 35% off that price, and Mr 6 also trades in a rare storm-feather that Orrindle values at 26 shards. How many moonstone shards does Mr 6 pay?",
+  "answer": 130,
+  "unit": "shards",
+  "distractors": [
+    156,
+    84,
+    214
+  ],
+  "solution": [
+    "Taking 35% off means Mr 6 pays 65%: 240 x 0.65 = 156 shards.",
+    "The storm-feather trade knocks off 26 more: 156 - 26 = 130.",
+    "Mr 6 pays 130 shards."
+  ],
+  "praise": "Working out the discount was smart, careful thinking — the feather trade was one last subtraction waiting at the end.",
+  "hint": "If 35% comes off, what percent of 240 is Mr 6 still paying? Find that first, then handle the feather.",
+  "victory": "Mr 6 counted out 130 shards exactly, and Orrindle's wings drooped so far the price tags fell off. The glass finches now sing the market's opening bell for free.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A giant velvet moth merchant covered in dangling price tags fumes behind a cage of shimmering glass finches in a lamplit market tucked behind a waterfall, while a small numeral-six knight points proudly at a faded golden rule board."
+}

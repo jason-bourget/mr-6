@@ -1,0 +1,25 @@
+{
+  "id": "barnthistle-hull-paste-ratio",
+  "tier": "champion",
+  "title": "The Hull Weevil's Holes",
+  "monster": "Barnthistle the Hull Weevil",
+  "story": "High above the clouds, the sky-ferry Lark's Lantern is sinking slowly — Barnthistle the Hull Weevil has been chewing neat little holes in her hull all morning. The shipwrights have resin and ash but no idea of the mixture, and the passengers are getting nervous. Mr 6 flips open the old shipwright's book and finds the recipe for patch-paste.",
+  "question": "Patch-paste must be mixed with resin and ash in a ratio of 5 to 3, and the crew needs 72 pounds of paste in total. How many pounds of resin does Mr 6 need?",
+  "answer": 45,
+  "unit": "pounds",
+  "distractors": [
+    27,
+    9,
+    36
+  ],
+  "solution": [
+    "The ratio 5 to 3 means the paste is made of 5 + 3 = 8 equal parts.",
+    "Each part weighs 72 / 8 = 9 pounds.",
+    "Resin is 5 parts: 5 x 9 = 45 pounds of resin."
+  ],
+  "praise": "Splitting the paste into equal ratio parts was exactly right — the last step was remembering resin takes five of those parts, not one.",
+  "hint": "Add the two ratio numbers to see how many equal parts the 72 pounds splits into.",
+  "victory": "The patches held, the Lark's Lantern rose like a cork, and Barnthistle — now stuck to a 45-pound blob of resin — was gently lowered into an orchard where chewing is encouraged.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A plump armored weevil clings to the chewed wooden hull of a floating cloud-ferry at sunrise while a numeral-six knight in a blue cape stirs a bucket of golden patch-paste on the deck, open recipe book at his feet."
+}

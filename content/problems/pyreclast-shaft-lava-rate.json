@@ -1,0 +1,25 @@
+{
+  "id": "pyreclast-shaft-lava-rate",
+  "tier": "champion",
+  "title": "The Rising Shaft",
+  "monster": "Pyreclast the Vent Stoker",
+  "story": "Deep in the Cinder Mine, Pyreclast the Vent Stoker fans the magma with his glowing bellows-wings, making the lava creep up the old shaft where three ore-gatherers are stranded on a ledge. Mr 6 can't out-shout a volcano, so he does something better: he hauls open the ancient drain gate at the bottom of the shaft. His cape snapping in the heat, he starts counting.",
+  "question": "Pyreclast's bellows raise the lava 2.4 feet every hour, while the open drain gate lowers it 0.9 feet every hour. If the ledge with the gatherers is 18 feet above the lava right now, how many hours does Mr 6 have before the lava reaches the ledge?",
+  "answer": 12,
+  "unit": "hours",
+  "distractors": [
+    7.5,
+    20,
+    1.5
+  ],
+  "solution": [
+    "Lava rises 2.4 feet per hour but drains 0.9 feet per hour, so the real climb is 2.4 - 0.9 = 1.5 feet each hour.",
+    "The lava must climb 18 feet to reach the ledge: 18 / 1.5 = 12.",
+    "Mr 6 has 12 hours to get everyone out."
+  ],
+  "praise": "Dividing to find the time was exactly the right move — the missing step was subtracting the drain first, so the lava climbs slower than it looks.",
+  "hint": "Before you divide, ask: in ONE hour, how much higher is the lava really, once the drain takes some back?",
+  "victory": "Mr 6 walked the gatherers out with hours to spare, and Pyreclast flapped so hard trying to catch up that he blew his own fire out. He now works as a very apologetic lantern-lighter.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A brave numeral-six knight in a blue cape braces open a huge iron drain gate at the bottom of a glowing mine shaft while a winged ember-monster with bellows for wings fans rising orange lava toward a high ledge of frightened miners."
+}
