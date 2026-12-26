@@ -1,0 +1,25 @@
+{
+  "id": "vossaquill-tideclock-rescue",
+  "tier": "champion",
+  "title": "The Tideclock Cellar",
+  "monster": "Vossaquill the Tideclock Snail",
+  "story": "Beneath the old lighthouse, Vossaquill the Tideclock Snail has plugged the drain of the seed cellar with her shell, and seawater is pouring in at 14 gallons per minute. Three village pumps are fighting back, draining 9.5 gallons every minute between them. Mr 6 counts 36 gallons already sloshing around the precious seed sacks, which float away once the water hits 90 gallons.",
+  "question": "How many minutes does Mr 6 have before the water reaches 90 gallons?",
+  "answer": 12,
+  "unit": "minutes",
+  "distractors": [
+    54,
+    4.5,
+    6.4
+  ],
+  "solution": [
+    "Each minute the water really rises by 14 - 9.5 = 4.5 gallons.",
+    "Mr 6 still has room for 90 - 36 = 54 more gallons.",
+    "54 / 4.5 = 12 minutes before the seeds float away."
+  ],
+  "praise": "Finding the gap between pouring and pumping is exactly the right move — the last step was dividing that leftover room by the real rise each minute.",
+  "hint": "The sea pours in and the pumps push out at the same time — what is the NET gain each minute?",
+  "victory": "Mr 6 wedged a barrel lid under Vossaquill's shell with eleven minutes to spare, and the snail slid off grumbling about rude arithmetic. The seeds stayed dry and the cellar smelled only slightly of pickle.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A huge spiral-shelled snail plugging a stone drain in a flooding candlelit seed cellar while a small knightly numeral 6 reads a tide-dial, cold green water swirling around floating sacks."
+}

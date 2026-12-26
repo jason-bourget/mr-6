@@ -451,6 +451,9 @@
     "problems/saltrevane-lighthouse-rescue.json",
     "problems/pyreclast-shaft-lava-rate.json",
     "problems/orrindle-silk-market-percent.json",
-    "problems/barnthistle-hull-paste-ratio.json"
+    "problems/barnthistle-hull-paste-ratio.json",
+    "problems/vossaquill-tideclock-rescue.json",
+    "problems/thrimbleclaw-quintupling-sparkmoss.json",
+    "problems/calderwisp-ember-fair-percent.json"
   ]
 }

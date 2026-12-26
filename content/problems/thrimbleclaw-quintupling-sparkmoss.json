@@ -1,0 +1,25 @@
+{
+  "id": "thrimbleclaw-quintupling-sparkmoss",
+  "tier": "champion",
+  "title": "The Quintupling Sparkmoss",
+  "monster": "Thrimbleclaw the Sparkmoss Warden",
+  "story": "In the glass caverns, Thrimbleclaw the Sparkmoss Warden grows sparkmoss that blinds travellers: every time a patch is scraped, that patch becomes five patches an hour later. Mr 6 finds 2 patches glowing and knows the warden will not sleep for 4 more hours. Mr 6 decides to scrape them all now and think about the consequences with scratch paper.",
+  "question": "If 2 patches are scraped and the moss quintuples every hour for 4 hours, how many patches of sparkmoss will there be?",
+  "answer": 1250,
+  "unit": "patches",
+  "distractors": [
+    40,
+    250,
+    625
+  ],
+  "solution": [
+    "After 1 hour: 2 x 5 = 10 patches; after 2 hours: 10 x 5 = 50 patches.",
+    "After 3 hours: 50 x 5 = 250 patches; after 4 hours: 250 x 5 = 1250 patches.",
+    "So scraping leaves 1250 patches of sparkmoss."
+  ],
+  "praise": "Multiplying by 5 was exactly right — the moss just needed one more hour of growing before you stopped counting.",
+  "hint": "Multiply by 5 once for each hour — write the four steps down rather than doing it in your head.",
+  "victory": "Mr 6 showed Thrimbleclaw the number 1250 scratched on slate, and the warden gasped — his cavern only fits 900 patches. He swept the moss into a lantern instead, and the glass caves became the brightest road in the realm.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A mossy bark-skinned warden in a cavern of mirrored glass, glowing green moss patches multiplying across the walls, a tiny numeral-6 knight holding up a slate of figures in the eerie light."
+}

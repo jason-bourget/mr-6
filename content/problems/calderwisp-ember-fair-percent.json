@@ -1,0 +1,25 @@
+{
+  "id": "calderwisp-ember-fair-percent",
+  "tier": "champion",
+  "title": "The Ember Fair Surcharge",
+  "monster": "Calderwisp the Ember Factor",
+  "story": "At the Ember Fair above the slow volcano, Calderwisp the Ember Factor sells heat-proof cloaks to the ash-farmers at 80 ember coins each — then slaps on a 'smoke surcharge' of 25% at the counter. Mr 6 discovers the fair's own charter says children's rescuers get 40% off the listed price BEFORE any surcharge. Mr 6 needs 6 cloaks for the stranded orchard family.",
+  "question": "Using the 40% discount first and then the 25% surcharge, how many ember coins do 6 cloaks cost in total?",
+  "answer": 360,
+  "unit": "ember coins",
+  "distractors": [
+    288,
+    600,
+    480
+  ],
+  "solution": [
+    "With 40% off, one cloak costs 80 x 0.6 = 48 ember coins.",
+    "The 25% surcharge makes it 48 x 1.25 = 60 ember coins each.",
+    "6 cloaks cost 6 x 60 = 360 ember coins."
+  ],
+  "praise": "Taking the discount first was the clever, charter-correct move — the surcharge and the six cloaks were the last two steps to stack on.",
+  "hint": "Find the price of ONE cloak after the discount, then add the surcharge to that, and only then multiply by 6.",
+  "victory": "Calderwisp checked Mr 6's arithmetic three times, found it flawless, and handed over the cloaks with a smoky sigh. The orchard family walked home warm, and the Factor quietly took down his surcharge sign.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A flickering coin-wisp merchant in a soot-draped market stall on a volcanic ridge, racks of shimmering heat-proof cloaks, a small numeral-6 knight tapping a charter scroll under orange ember-lit skies."
+}

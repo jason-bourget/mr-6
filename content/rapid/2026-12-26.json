@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-26",
+  "title": "The Six-Blade Storm",
+  "monster": "Hexadread the Six-Headed Hydra",
+  "story": "Hexadread the Six-Headed Hydra hisses from the swamp with all six heads at once, and every head copies the last attack it sees. Mr 6 knows the trick: whatever number the hydra spits out, he must swing it back SIX times as hard, because only a perfect sixfold strike silences all six heads together. Hesitate and the heads re-grow — so answer at lightning speed, knight!",
+  "rule": "Swing back SIX times as hard!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "3",
+      "answer": 18,
+      "distractors": [
+        15,
+        21,
+        24
+      ]
+    },
+    {
+      "q": "5",
+      "answer": 30,
+      "distractors": [
+        25,
+        35,
+        36
+      ]
+    },
+    {
+      "q": "7",
+      "answer": 42,
+      "distractors": [
+        36,
+        48,
+        49
+      ]
+    },
+    {
+      "q": "9",
+      "answer": 54,
+      "distractors": [
+        45,
+        63,
+        48
+      ]
+    },
+    {
+      "q": "10",
+      "answer": 60,
+      "distractors": [
+        16,
+        50,
+        600
+      ]
+    },
+    {
+      "q": "12",
+      "answer": 72,
+      "distractors": [
+        62,
+        66,
+        78
+      ]
+    },
+    {
+      "q": "11",
+      "answer": 66,
+      "distractors": [
+        60,
+        61,
+        76
+      ]
+    },
+    {
+      "q": "15",
+      "answer": 90,
+      "distractors": [
+        80,
+        85,
+        96
+      ]
+    },
+    {
+      "q": "20",
+      "answer": 120,
+      "distractors": [
+        100,
+        126,
+        112
+      ]
+    },
+    {
+      "q": "25",
+      "answer": 150,
+      "distractors": [
+        125,
+        140,
+        155
+      ]
+    }
+  ]
+}
