@@ -1,0 +1,25 @@
+{
+  "id": "fathomquill-lantern-eel-rate",
+  "tier": "champion",
+  "title": "The Lantern Eel of the Sunken Stair",
+  "monster": "Fathomquill the Lantern Eel",
+  "story": "Deep beneath the Drowned Chapel, Fathomquill the Lantern Eel coils around the sunken stair and drinks the glow from every lamp she passes. Six lamp-keepers are trapped on the stair, and the water is creeping up the steps behind them. Mr 6 grips the rail, counts the rising line, and decides to think before he swims.",
+  "question": "The water is already 2.5 feet up the stair and rises 0.75 feet every minute, while Fathomquill's tail-pump drains 0.25 feet every minute. The keepers are safe until the water reaches 7.5 feet. How many minutes does Mr 6 have before the water reaches 7.5 feet?",
+  "answer": 10,
+  "unit": "minutes",
+  "distractors": [
+    15,
+    6.7,
+    5
+  ],
+  "solution": [
+    "Net rise each minute: 0.75 - 0.25 = 0.5 feet.",
+    "Water still to climb: 7.5 - 2.5 = 5 feet.",
+    "5 / 0.5 = 10 minutes before the water reaches the danger line."
+  ],
+  "praise": "Subtracting to find the gap was exactly right - the drain's 0.25 feet just needed to come off the rise first.",
+  "hint": "The water goes up AND gets drained each minute. What is the real change per minute?",
+  "victory": "Mr 6 walked the keepers up the stair with four whole minutes to spare, and Fathomquill, finding nothing left to glow at, curled up and became the stair's night-light.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A glowing eel coiled around a drowned spiral staircase while a brave numeral-six knight with a blue cape leads lamp-keepers upward through rising green water."
+}

@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-27",
+  "title": "The Five-Headed Flame",
+  "monster": "Quintarch the Hydra of Five Heads",
+  "story": "Quintarch the Hydra rears up with five grinning heads, and every head breathes the SAME ember at Mr 6 at once — so one little spark becomes five. Mr 6 learned the trick in squire school: shout back the number multiplied by five, and the five flames collide and fizzle into harmless smoke. Heads regrow in seconds, knight — can you answer faster than they can grow?",
+  "rule": "Blast back FIVE times the number!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "4",
+      "answer": 20,
+      "distractors": [
+        9,
+        16,
+        25
+      ]
+    },
+    {
+      "q": "7",
+      "answer": 35,
+      "distractors": [
+        30,
+        40,
+        42
+      ]
+    },
+    {
+      "q": "10",
+      "answer": 50,
+      "distractors": [
+        15,
+        40,
+        60
+      ]
+    },
+    {
+      "q": "12",
+      "answer": 60,
+      "distractors": [
+        50,
+        70,
+        72
+      ]
+    },
+    {
+      "q": "15",
+      "answer": 75,
+      "distractors": [
+        70,
+        65,
+        80
+      ]
+    },
+    {
+      "q": "20",
+      "answer": 100,
+      "distractors": [
+        90,
+        25,
+        110
+      ]
+    },
+    {
+      "q": "24",
+      "answer": 120,
+      "distractors": [
+        110,
+        100,
+        125
+      ]
+    },
+    {
+      "q": "33",
+      "answer": 165,
+      "distractors": [
+        155,
+        160,
+        150
+      ]
+    },
+    {
+      "q": "48",
+      "answer": 240,
+      "distractors": [
+        230,
+        200,
+        245
+      ]
+    },
+    {
+      "q": "60",
+      "answer": 300,
+      "distractors": [
+        290,
+        350,
+        360
+      ]
+    }
+  ]
+}

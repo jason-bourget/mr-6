@@ -1,0 +1,25 @@
+{
+  "id": "grallowbend-ash-market-percent",
+  "tier": "champion",
+  "title": "The Ash Market Surcharge",
+  "monster": "Grallowbend the Cinder Factor",
+  "story": "At the volcano-rim market, Grallowbend the Cinder Factor sells breathing-masks to villagers fleeing the smoke, and he adds a sneaky soot-surcharge to every price. Mr 6 steps up with the village purse of ember coins and a very sharp pencil.",
+  "question": "A mask is listed at 40 ember coins, but Grallowbend adds a 25% soot-surcharge, then offers Mr 6 a 20% discount off that surcharged price. How many ember coins does one mask finally cost?",
+  "answer": 40,
+  "unit": "ember coins",
+  "distractors": [
+    50,
+    32,
+    36
+  ],
+  "solution": [
+    "Surcharge first: 40 + 25% of 40 = 40 + 10 = 50 ember coins.",
+    "Then the discount: 20% of 50 = 10, so 50 - 10 = 40 ember coins.",
+    "The mask costs 40 ember coins - exactly the listed price."
+  ],
+  "praise": "Working the percents one at a time was the right plan - the second percent just had to be taken off the NEW price, not the old one.",
+  "hint": "Do the surcharge first and write down that new price before you take 20% off.",
+  "victory": "\"Twenty-five up then twenty down is not back where you started,\" grinned Mr 6, \"it just happens to be, today.\" Grallowbend's ledger burst into embarrassed sparks and he handed out masks for free.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A soot-caked merchant goblin at a smoky volcano-rim stall, scowling at a cheerful numeral-six knight who holds up a glowing ledger of numbers."
+}

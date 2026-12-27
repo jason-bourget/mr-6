@@ -1,0 +1,25 @@
+{
+  "id": "vindrelash-quartering-frostbriar",
+  "tier": "champion",
+  "title": "The Briar That Quarters Itself",
+  "monster": "Vindrelash the Quartering Frostbriar",
+  "story": "In the glass gardens of the Winter Keep, Vindrelash the Quartering Frostbriar has grown across the only door, trapping the gardeners inside. Every time a stem is cut, it splits into four new stems - so hacking away is the worst possible plan. Mr 6 sheathes his sword and starts counting.",
+  "question": "The briar starts with 3 stems. Each cut removes one stem but makes that stem become 4 new stems, so the total goes up by 3 per cut. Mr 6's frost-salve can only withstand a briar of 24 stems or fewer. What is the greatest number of cuts he can make and still stay at 24 stems or fewer?",
+  "answer": 7,
+  "unit": "cuts",
+  "distractors": [
+    8,
+    21,
+    6
+  ],
+  "solution": [
+    "Each cut takes away 1 stem but adds 4, so the briar grows by 4 - 1 = 3 stems per cut.",
+    "Room to grow: 24 - 3 = 21 stems, and 21 / 3 = 7 cuts.",
+    "Mr 6 can safely make 7 cuts."
+  ],
+  "praise": "Spotting that the briar grows with every cut was the key insight - the growth per cut is 4 minus the 1 you removed, not the full 4.",
+  "hint": "One stem leaves, four arrive. What is the net change in stems from a single cut?",
+  "victory": "On the seventh cut the briar had exactly 24 shivering stems - and Mr 6 simply stepped through the gap he'd shaped on purpose. Vindrelash was left holding a door-sized hole and a bruised ego.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A frost-covered thorn briar with glittering ice stems splitting into fours across a glass greenhouse door, as a small numeral-six knight calmly counts on his fingers in pale blue light."
+}
