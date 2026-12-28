@@ -1,0 +1,25 @@
+{
+  "id": "skellibrant-saltmine-cage-rate",
+  "tier": "champion",
+  "title": "The Saltmine Cage Descent",
+  "monster": "Skellibrant the Shaft Gnawer",
+  "story": "Deep under the salt flats, Skellibrant the Shaft Gnawer chews the great cage-rope of the miners' lift while eleven salt-diggers wait at the bottom. The cage can haul a fixed number of people each trip, and the rope will not last forever. Mr 6 grabs the winch handle and does the arithmetic before he does the hauling.",
+  "question": "The cage holds 4 diggers per trip, and each round trip takes 7.5 minutes. If 11 diggers are waiting below, how many minutes will it take to bring every digger up?",
+  "answer": 22.5,
+  "unit": "minutes",
+  "distractors": [
+    20.625,
+    30,
+    2.75
+  ],
+  "solution": [
+    "Trips needed: 11 diggers / 4 per trip = 2.75, and you can't do a part of a trip, so round up to 3 trips.",
+    "Time: 3 trips x 7.5 minutes = 22.5 minutes.",
+    "Every digger is up in 22.5 minutes."
+  ],
+  "praise": "Dividing 11 by 4 was exactly the right first move — the missing step was rounding that 2.75 UP, because a partial trip still costs a whole trip.",
+  "hint": "First ask how many cage-loads 11 diggers need — then remember a leftover group still needs a full trip.",
+  "victory": "The last digger stepped out with eight seconds of rope to spare, and Skellibrant, caught mid-chew, got handed a salt-crusted biscuit instead. He now gnaws biscuits and guards the rope he once ate.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A long-toothed pale gnawing beast coiled around a creaking winch rope above a torch-lit salt-mine shaft, while a small numeral-6 knight cranks the handle and counts trips, warm lantern glow against deep blue shadow."
+}

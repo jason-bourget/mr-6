@@ -1,0 +1,25 @@
+{
+  "id": "quillanbra-moonmoth-ledger",
+  "tier": "champion",
+  "title": "The Moonmoth Ledger",
+  "monster": "Quillanbra the Moonmoth Cartographer",
+  "story": "High in a lighthouse library of star-charts, Quillanbra the Moonmoth Cartographer nibbles maps and sells them back to lost sailors at scandalous markups. Mr 6 finds the great Chart of the Nine Reefs pinned behind a web of silver dust, priced in moonstone shards. 'Pay my price and the sailors sail home,' the moth hums, fluttering her ledger.",
+  "question": "The chart's honest price is 240 moonstone shards. Quillanbra marks it UP by 35%, then — pretending to be generous — takes 20% OFF her marked-up price. How many moonstone shards does Mr 6 actually have to pay?",
+  "answer": 259.2,
+  "unit": "moonstone shards",
+  "distractors": [
+    324,
+    288,
+    240
+  ],
+  "solution": [
+    "Marked-up price: 240 + 35% of 240 = 240 + 84 = 324 shards.",
+    "Taking 20% off means paying 80%: 324 x 0.8 = 259.2 shards.",
+    "Mr 6 pays 259.2 moonstone shards — and points out the 'discount' was never a bargain."
+  ],
+  "praise": "Working out the 35% markup first was exactly right — the second step, taking 80% of THAT new price, was the part still waiting.",
+  "hint": "Do the markup first and write down that new price. Then remember: 20% off means you pay 80% of it.",
+  "victory": "Quillanbra's ledger snapped shut with an embarrassed puff of silver dust, and she flapped off muttering about knights who read the fine print. The sailors got their chart — and a moth-shaped apology drawn in the margin.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A huge pale moth with map-patterned wings perched over a glowing ledger in a lamplit lighthouse library, while a small knightly numeral 6 in a blue cape taps a column of figures, moonlight streaming through tall windows."
+}

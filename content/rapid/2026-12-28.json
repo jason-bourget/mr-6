@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-28",
+  "title": "The Hundred-Stone Stand",
+  "monster": "Centum, the Hundred-Stone Golem",
+  "story": "Centum is built from exactly one hundred enchanted stones, and every time Mr 6 lands a hit the golem grumbles, 'Pah! I still have plenty left!' The only way to topple him is to shout the number of stones still standing — one hundred minus the hit — because a golem who hears his own weakness crumbles on the spot. Centum re-stacks himself in seconds, brave knight, so count what's LEFT before he piles the stones back on!",
+  "rule": "Tap what's LEFT of 100!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "10",
+      "answer": 90,
+      "distractors": [
+        80,
+        100,
+        91
+      ]
+    },
+    {
+      "q": "25",
+      "answer": 75,
+      "distractors": [
+        65,
+        85,
+        25
+      ]
+    },
+    {
+      "q": "40",
+      "answer": 60,
+      "distractors": [
+        70,
+        50,
+        64
+      ]
+    },
+    {
+      "q": "35",
+      "answer": 65,
+      "distractors": [
+        75,
+        55,
+        63
+      ]
+    },
+    {
+      "q": "62",
+      "answer": 38,
+      "distractors": [
+        48,
+        28,
+        42
+      ]
+    },
+    {
+      "q": "48",
+      "answer": 52,
+      "distractors": [
+        62,
+        42,
+        58
+      ]
+    },
+    {
+      "q": "73",
+      "answer": 27,
+      "distractors": [
+        37,
+        17,
+        33
+      ]
+    },
+    {
+      "q": "86",
+      "answer": 14,
+      "distractors": [
+        24,
+        4,
+        16
+      ]
+    },
+    {
+      "q": "57",
+      "answer": 43,
+      "distractors": [
+        53,
+        33,
+        47
+      ]
+    },
+    {
+      "q": "99",
+      "answer": 1,
+      "distractors": [
+        11,
+        2,
+        9
+      ]
+    }
+  ]
+}

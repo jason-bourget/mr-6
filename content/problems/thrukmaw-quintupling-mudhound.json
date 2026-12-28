@@ -1,0 +1,25 @@
+{
+  "id": "thrukmaw-quintupling-mudhound",
+  "tier": "champion",
+  "title": "The Quintupling Mudhound",
+  "monster": "Thrukmaw the Quintupling Mudhound",
+  "story": "In the sucking Fenwater Flats, Thrukmaw the Quintupling Mudhound howls and five more mud-hounds peel off his flanks every time a sword touches him. The marsh wardens have been swinging all morning and the pack is a muddy ocean. Mr 6 plants his sword in the mud and decides to count instead of swing.",
+  "question": "There is 1 mudhound now. Each strike makes the struck hound become 5 hounds (so the whole pack is multiplied by 5). If the wardens land 4 more strikes, how many mudhounds will there be in total?",
+  "answer": 625,
+  "unit": "mudhounds",
+  "distractors": [
+    20,
+    125,
+    3125
+  ],
+  "solution": [
+    "Each strike multiplies the pack by 5, starting from 1 hound.",
+    "After 4 strikes: 1 x 5 x 5 x 5 x 5 = 5 x 5 = 25, 25 x 5 = 125, 125 x 5 = 625.",
+    "There would be 625 mudhounds — so Mr 6 orders everyone to stop swinging."
+  ],
+  "praise": "Spotting that the pack grows by fives was the key insight — it just needed multiplying four times over instead of adding.",
+  "hint": "Start at 1 and multiply by 5 once for each strike. Write the running total after every strike.",
+  "victory": "With no strikes to feed on, Thrukmaw's pack slurped back together into one sheepish, dripping hound who flopped over for a belly rub. Mr 6 won the battle by holding perfectly still — the hardest move in the realm.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A shaggy mud-caked hound-beast splitting into five identical muddy copies amid a misty green fen, as a small numeral-6 knight raises a calming hand instead of a sword under grey dawn light."
+}
