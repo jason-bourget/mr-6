@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-29",
+  "title": "The Four-Fanged Fury",
+  "monster": "Quadrus, the Hydra of Four Heads",
+  "story": "Quadrus the Hydra snaps with four heads at once, and every head howls a number to confuse the brave knight. Mr 6 knows the secret: a four-headed beast can only be beaten by a blow struck FOUR times as hard, one for each snapping jaw. Hesitate and the heads grow back twice as toothy — so be quick, Knight of Numbers!",
+  "rule": "Strike back FOUR times as hard!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "7",
+      "answer": 28,
+      "distractors": [
+        14,
+        24,
+        32
+      ]
+    },
+    {
+      "q": "12",
+      "answer": 48,
+      "distractors": [
+        24,
+        44,
+        46
+      ]
+    },
+    {
+      "q": "15",
+      "answer": 60,
+      "distractors": [
+        30,
+        50,
+        65
+      ]
+    },
+    {
+      "q": "20",
+      "answer": 80,
+      "distractors": [
+        40,
+        70,
+        88
+      ]
+    },
+    {
+      "q": "25",
+      "answer": 100,
+      "distractors": [
+        50,
+        90,
+        125
+      ]
+    },
+    {
+      "q": "13",
+      "answer": 52,
+      "distractors": [
+        26,
+        42,
+        56
+      ]
+    },
+    {
+      "q": "18",
+      "answer": 72,
+      "distractors": [
+        36,
+        62,
+        82
+      ]
+    },
+    {
+      "q": "35",
+      "answer": 140,
+      "distractors": [
+        70,
+        120,
+        130
+      ]
+    },
+    {
+      "q": "24",
+      "answer": 96,
+      "distractors": [
+        48,
+        86,
+        106
+      ]
+    },
+    {
+      "q": "45",
+      "answer": 180,
+      "distractors": [
+        90,
+        160,
+        170
+      ]
+    }
+  ]
+}

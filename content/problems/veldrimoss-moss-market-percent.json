@@ -1,0 +1,25 @@
+{
+  "id": "veldrimoss-moss-market-percent",
+  "tier": "champion",
+  "title": "The Moss Market's Creeping Price",
+  "monster": "Veldrimoss the Price Creeper",
+  "story": "In the lantern-lit Moss Market, Veldrimoss the Price Creeper slides a fuzzy green tendril across every price tag, raising all prices by 25 percent. Mr 6 is buying a glowmoss cloak for the shivering lamplighter's daughter, and the honest price is 48 gold crowns.",
+  "question": "If Mr 6 pays the crept-up price with 80 gold crowns, how many crowns does he get back in change?",
+  "answer": 20,
+  "unit": "crowns",
+  "distractors": [
+    32,
+    12,
+    60
+  ],
+  "solution": [
+    "The creep adds 48 × 0.25 = 12 crowns to the price.",
+    "So the crept-up price is 48 + 12 = 60 crowns.",
+    "Change from 80 crowns is 80 - 60 = 20 crowns."
+  ],
+  "praise": "Taking 25% of 48 was the right first move — the last step was adding it on before subtracting from 80.",
+  "hint": "Find 25% of 48 first, add it to the honest price, and only then take that total away from 80.",
+  "victory": "Mr 6 counted his change out loud so the whole market heard the swindle, and Veldrimoss shrivelled to a sheepish patch of ordinary moss that now politely labels the fruit.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A cozy lantern-lit night market of mossy stalls where a creeping green tendril-creature tugs at price tags while a small knightly numeral 6 holds up a glowing cloak and counts coins, warm amber glow.(unused)"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "obrecanth-quintupling-saltling",
+  "tier": "champion",
+  "title": "The Salt Flat That Multiplied",
+  "monster": "Obrecanth the Quintupling Saltling",
+  "story": "On the cracked white salt flats, Mr 6 meets Obrecanth the Quintupling Saltling — a crystal imp that bursts into five copies of itself every single time it is struck. One lonely saltling stands before him, grinning, daring him to swing.",
+  "question": "If Mr 6 struck the single saltling and then struck every saltling that appeared, three strike-rounds in a row, how many saltlings would be standing at the end?",
+  "answer": 125,
+  "unit": "saltlings",
+  "distractors": [
+    15,
+    25,
+    625
+  ],
+  "solution": [
+    "Round 1: the 1 saltling becomes 1 × 5 = 5 saltlings.",
+    "Round 2: each of those 5 becomes 5, so 5 × 5 = 25 saltlings.",
+    "Round 3: 25 × 5 = 125 saltlings would be standing — so Mr 6 wisely sheathes his sword."
+  ],
+  "praise": "Multiplying by 5 was exactly the right engine — the count just needed one more round of it (or one fewer).",
+  "hint": "Each round multiplies the whole crowd by 5. Start at 1 and multiply three times.",
+  "victory": "Mr 6 put his sword away, sat down, and offered the saltling a biscuit instead — and one very surprised crystal imp stayed one, forever grateful not to be a crowd.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A glittering white salt flat under a hot pale sky where a single crystal imp grins at a small knightly numeral 6 who is thoughtfully sheathing his sword, faint shimmering ghost-copies hinting at what would happen."
+}
