@@ -1,0 +1,25 @@
+{
+  "id": "scathrindle-quartering-frost-boulder",
+  "tier": "champion",
+  "title": "Scathrindle Splits Again",
+  "monster": "Scathrindle the Quartering Frost Boulder",
+  "story": "In the blue crevasse below Whistle Pass, Mr 6 meets Scathrindle, a rolling boulder of packed frost that splits into 4 smaller boulders every single time it is struck. Right now there is exactly 1 boulder, and a careless guard has already drawn his hammer. Mr 6 grabs his wrist: \"Think first, swing never.\"",
+  "question": "If one frost boulder becomes 4 boulders with each strike, and each of those also splits into 4 when struck, how many boulders would there be after 4 strikes (every boulder present being struck each round)?",
+  "answer": 256,
+  "unit": "boulders",
+  "distractors": [
+    16,
+    64,
+    16384
+  ],
+  "solution": [
+    "Each round every boulder becomes 4, so the count multiplies by 4 each time: 1 -> 4 -> 16 -> 64 -> 256.",
+    "That is 4 * 4 * 4 * 4 = 256.",
+    "After 4 strikes there would be 256 boulders — so Mr 6 strikes zero times."
+  ],
+  "praise": "Multiplying by 4 was precisely right — the count just needed one more round of quadrupling before stopping.",
+  "hint": "Write the count after each strike: after one strike 4, after two strikes 4 x 4... keep going to four strikes.",
+  "victory": "Mr 6 sheathed his sword and simply waited; without a single blow the lonely boulder melted in the afternoon sun into a puddle that the guards drank as cold tea.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "x: ignore"
+}

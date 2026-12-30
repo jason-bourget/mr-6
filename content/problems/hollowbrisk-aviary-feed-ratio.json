@@ -1,0 +1,25 @@
+{
+  "id": "hollowbrisk-aviary-feed-ratio",
+  "tier": "champion",
+  "title": "The Feather Ledger of Hollowbrisk",
+  "monster": "Hollowbrisk the Roost Miser",
+  "story": "High in the windmill aviary, Hollowbrisk the Roost Miser hoards the feed buckets and refuses to release the messenger doves until the mix is proven correct. The recipe demands sunflower grain and cracked barley in a strict 5 to 3 ratio, and the miser has measured out 40 pounds of sunflower grain. Mr 6 hops onto the scale beam, cape fluttering, and begins to reason.",
+  "question": "If the feed must be mixed in a 5 to 3 ratio of sunflower grain to cracked barley, and there are 40 pounds of sunflower grain, how many pounds of cracked barley are needed?",
+  "answer": 24,
+  "unit": "pounds",
+  "distractors": [
+    8,
+    64,
+    40
+  ],
+  "solution": [
+    "40 pounds of sunflower grain is 5 equal parts, so one part is 40 / 5 = 8 pounds.",
+    "Barley is 3 parts, so 3 * 8 = 24 pounds.",
+    "Hollowbrisk must hand over 24 pounds of cracked barley."
+  ],
+  "praise": "Finding the size of one part was exactly the right move — the last step was multiplying it by barley's 3 parts.",
+  "hint": "If 40 pounds covers 5 equal parts of the ratio, how much is one single part worth?",
+  "victory": "Hollowbrisk weighed the mix three times, found it perfect, and sulkily opened the roost — a hundred doves burst out like confetti around Mr 6's helmet.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A hunched feathered miser clutching brass scales inside a dusty windmill aviary at golden hour, doves swirling, while a small knightly numeral 6 points confidently at a feed bucket."
+}

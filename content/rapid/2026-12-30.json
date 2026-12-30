@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-30",
+  "title": "The Echo That Grew",
+  "monster": "Grimwail the Echo Wraith",
+  "story": "Grimwail the Echo Wraith howls numbers down a canyon of cracked bells, and every echo he throws comes back 25 louder — unless a knight answers it first. Mr 6 raises his shield and shouts the true echo back, adding exactly 25 before the wraith can finish his wail, which snaps the sound apart and leaves Grimwail gulping silence. Answer slower than the echo and the canyon shakes — can you add 25 faster than a ghost can scream?",
+  "rule": "Echo it back PLUS 25!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "10",
+      "answer": 35,
+      "distractors": [
+        30,
+        45,
+        25
+      ]
+    },
+    {
+      "q": "16",
+      "answer": 41,
+      "distractors": [
+        31,
+        51,
+        36
+      ]
+    },
+    {
+      "q": "25",
+      "answer": 50,
+      "distractors": [
+        40,
+        55,
+        45
+      ]
+    },
+    {
+      "q": "38",
+      "answer": 63,
+      "distractors": [
+        53,
+        73,
+        58
+      ]
+    },
+    {
+      "q": "47",
+      "answer": 72,
+      "distractors": [
+        62,
+        82,
+        67
+      ]
+    },
+    {
+      "q": "55",
+      "answer": 80,
+      "distractors": [
+        70,
+        90,
+        75
+      ]
+    },
+    {
+      "q": "68",
+      "answer": 93,
+      "distractors": [
+        83,
+        103,
+        88
+      ]
+    },
+    {
+      "q": "76",
+      "answer": 101,
+      "distractors": [
+        91,
+        111,
+        96
+      ]
+    },
+    {
+      "q": "89",
+      "answer": 114,
+      "distractors": [
+        104,
+        124,
+        109
+      ]
+    },
+    {
+      "q": "125",
+      "answer": 150,
+      "distractors": [
+        140,
+        160,
+        145
+      ]
+    }
+  ]
+}
