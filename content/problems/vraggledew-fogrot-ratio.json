@@ -1,0 +1,25 @@
+{
+  "id": "vraggledew-fogrot-ratio",
+  "tier": "champion",
+  "title": "The Fogrot Tonic for the Cloud Goats",
+  "monster": "Vraggledew the Fogrot Toad",
+  "story": "Vraggledew the Fogrot Toad has breathed grey sickness over a meadow of cloud goats, and only mist-tonic can lift it. The herder's recipe mixes moonwater, ember salt, and hush-milk in the ratio 3 : 2 : 5, and Mr 6 needs 45 flasks of finished tonic to dose the whole herd. He rummages through the shed and finds 4 flasks of ember salt already on the shelf.",
+  "question": "How many MORE flasks of ember salt must Mr 6 gather to mix 45 flasks of tonic?",
+  "answer": 5,
+  "unit": "flasks",
+  "distractors": [
+    9,
+    13.5,
+    18
+  ],
+  "solution": [
+    "The ratio 3 : 2 : 5 makes 3 + 2 + 5 = 10 parts, so one part is 45 ÷ 10 = 4.5 flasks.",
+    "Ember salt is 2 parts: 4.5 × 2 = 9 flasks needed in all.",
+    "He already has 4, so he must gather 9 − 4 = 5 more flasks."
+  ],
+  "praise": "Splitting the recipe into equal ratio parts was smart thinking — the last move was subtracting the 4 flasks already sitting on the shelf.",
+  "hint": "Add the ratio numbers to see how many equal parts make the 45 flasks, then find how big ONE part is.",
+  "victory": "Mr 6 stirs the tonic to a silvery swirl, and the cloud goats sneeze out little puffs of grey fog that chase Vraggledew back into the marsh. The herder says Mr 6 may keep the spare half-flask as a souvenir.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A numeral-six knight stirring a glowing silver cauldron in a misty hillside meadow surrounded by fluffy cloud goats, while a warty grey fogrot toad glares from the reeds under pale dawn light."
+}

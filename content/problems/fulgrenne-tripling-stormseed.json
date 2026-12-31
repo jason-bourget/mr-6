@@ -1,0 +1,25 @@
+{
+  "id": "fulgrenne-tripling-stormseed",
+  "tier": "champion",
+  "title": "The Stormseeds in the Glass Dome",
+  "monster": "Fulgrenne the Tripling Stormseed",
+  "story": "High in the star-watchers' glass dome, two crackling stormseeds drift in from a split cloud — and Mr 6 knows this trick. Every five minutes, each stormseed quietly splits into three. The star-watchers want him to swat them now, but Mr 6 says, \"First, let's count what we're up against.\"",
+  "question": "If the swarm starts at 2 stormseeds and every stormseed becomes 3 stormseeds every 5 minutes, how many stormseeds will there be after 20 minutes?",
+  "answer": 162,
+  "unit": "stormseeds",
+  "distractors": [
+    54,
+    486,
+    24
+  ],
+  "solution": [
+    "In 20 minutes there are 20 ÷ 5 = 4 tripling steps.",
+    "Track them: 2 → 6 → 18 → 54 → 162.",
+    "After 20 minutes there would be 162 stormseeds."
+  ],
+  "praise": "Tripling step by step was the perfect plan — the only thing to watch is how many tripling steps fit inside 20 minutes.",
+  "hint": "First work out how many five-minute tripling steps happen in 20 minutes, then multiply by 3 that many times.",
+  "victory": "Mr 6 shows the number 162 on the chalk slate, and the star-watchers slam the dome vents shut before step one can even happen. Fulgrenne fizzles into a single polite spark and drifts off to find a less mathematical sky.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A numeral-six knight scribbling 162 on a chalk slate inside a domed glass observatory while two crackling violet stormseeds hover and begin to split, lightning flickering beyond the panes."
+}

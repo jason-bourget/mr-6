@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-31",
+  "title": "The Splitting Slime Showdown",
+  "monster": "Glorpus the Splitting Slime",
+  "story": "Glorpus the Splitting Slime bounces into the Hall of Numerals shouting its size at every hop, and each hop it swells bigger and gooier. Mr 6 has learned the slime's one weakness: a blade stroke that cuts it EXACTLY in half makes it shrink instead of split — but a sloppy cut just makes two slimes. Halve every number it shouts, and halve it fast, before the hall is one big puddle!",
+  "rule": "Cut it clean in HALF!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "16",
+      "answer": 8,
+      "distractors": [
+        4,
+        6,
+        32
+      ]
+    },
+    {
+      "q": "24",
+      "answer": 12,
+      "distractors": [
+        14,
+        11,
+        48
+      ]
+    },
+    {
+      "q": "38",
+      "answer": 19,
+      "distractors": [
+        18,
+        14,
+        17
+      ]
+    },
+    {
+      "q": "50",
+      "answer": 25,
+      "distractors": [
+        20,
+        35,
+        15
+      ]
+    },
+    {
+      "q": "72",
+      "answer": 36,
+      "distractors": [
+        26,
+        37,
+        35
+      ]
+    },
+    {
+      "q": "90",
+      "answer": 45,
+      "distractors": [
+        40,
+        35,
+        54
+      ]
+    },
+    {
+      "q": "114",
+      "answer": 57,
+      "distractors": [
+        52,
+        47,
+        58
+      ]
+    },
+    {
+      "q": "136",
+      "answer": 68,
+      "distractors": [
+        63,
+        58,
+        78
+      ]
+    },
+    {
+      "q": "250",
+      "answer": 125,
+      "distractors": [
+        120,
+        115,
+        135
+      ]
+    },
+    {
+      "q": "368",
+      "answer": 184,
+      "distractors": [
+        174,
+        183,
+        194
+      ]
+    }
+  ]
+}

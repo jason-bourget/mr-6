@@ -1,0 +1,25 @@
+{
+  "id": "drimmelthwaite-ice-market-percent",
+  "tier": "champion",
+  "title": "The Frost Tax on the Frozen Lake",
+  "monster": "Drimmelthwaite the Ice Scale Hawker",
+  "story": "On the frozen lake, three fisherfolk are stuck fast in their ice-locked boat, and the only thaw-lamp for a league belongs to Drimmelthwaite, a bristly hawker with scales like frosted coins. He posts the lamp at 48 silver minnows and slaps on a 25% frost tax with a smug little flourish. Mr 6 taps his sword on the Rescue Decree carved into the ice: during a rescue, the posted price is cut in half BEFORE any tax is added.",
+  "question": "After the half-price rescue cut and then the 25% frost tax, how many silver minnows must Mr 6 pay for the thaw-lamp?",
+  "answer": 30,
+  "unit": "silver minnows",
+  "distractors": [
+    24,
+    60,
+    36
+  ],
+  "solution": [
+    "The Rescue Decree halves the posted price first: 48 ÷ 2 = 24 silver minnows.",
+    "The frost tax adds 25% of 24, which is 24 × 0.25 = 6 silver minnows.",
+    "So the lamp costs 24 + 6 = 30 silver minnows."
+  ],
+  "praise": "Halving the posted price was exactly the right opening move — the frost tax still had to be added on top of the smaller price.",
+  "hint": "Do the two changes in the order the Decree says: cut the 48 in half first, then figure out what 25% of THAT number is.",
+  "victory": "Mr 6 counts out 30 silver minnows exactly, and Drimmelthwaite's scales droop like a melting icicle. The thaw-lamp glows, the boat pops free, and the fisherfolk name their next catch 'Sixpence' out of sheer gratitude.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A brave numeral-six knight with a blue cape holding up a carved ice decree before a scaly, coin-plated hawker at a lantern-lit stall on a frozen midnight lake, with a trapped boat glittering in the background."
+}
