@@ -1,0 +1,8 @@
+{
+  "date": "2027-01-01",
+  "problems": [
+    "problems/corvellane-glacier-tithe-percent.json",
+    "problems/fraskalder-icedam-ledge-rescue.json",
+    "problems/dreggamoth-barge-market-surcharge.json"
+  ]
+}

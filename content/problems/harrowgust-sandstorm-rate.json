@@ -1,0 +1,25 @@
+{
+  "id": "harrowgust-sandstorm-rate",
+  "tier": "champion",
+  "title": "The Sandstorm Relay",
+  "monster": "Harrowgust the Dune Howler",
+  "story": "Harrowgust the Dune Howler is pushing a wall of grit toward the caravan camp, 9 leagues away, and it rolls forward at 3 leagues per hour. Mr 6 hops onto a swift dune-strider that runs at 7.5 leagues per hour, but the camp must be warned and packed before the sand arrives.",
+  "question": "How many minutes of spare time will the camp have between Mr 6's arrival and the sandstorm's arrival?",
+  "answer": 108,
+  "unit": "minutes",
+  "distractors": [
+    180,
+    72,
+    120
+  ],
+  "solution": [
+    "The storm needs 9 / 3 = 3 hours, which is 3 x 60 = 180 minutes.",
+    "Mr 6 needs 9 / 7.5 = 1.2 hours, which is 1.2 x 60 = 72 minutes.",
+    "The spare time is 180 - 72 = 108 minutes."
+  ],
+  "praise": "Turning both trips into times was the clever move - the last step was subtracting one time from the other.",
+  "hint": "Work out how long the storm takes and how long Mr 6 takes separately, in the same units, before comparing.",
+  "victory": "The tents are folded with 108 minutes to spare, and Harrowgust arrives to find nothing but a rude note and a tidy stack of empty sand.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "desert chase scene.,imagePrompt placeholder"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "bellowrath-quartering-emberling",
+  "tier": "champion",
+  "title": "The Quartering Emberling",
+  "monster": "Bellowrath the Quartering Emberling",
+  "story": "Deep in the Cinder Kiln, Bellowrath glows like a coal and laughs at swords: every single strike splits him into 4 smaller emberlings, each just as lively. Mr 6 sees one boastful knight already swinging away and knows that hitting is exactly the wrong plan.",
+  "question": "If Bellowrath starts as 1 emberling and the knight lands 4 strikes in a row, each strike turning every emberling present into 4, how many emberlings are crackling around the kiln after the fourth strike?",
+  "answer": 256,
+  "unit": "emberlings",
+  "distractors": [
+    16,
+    64,
+    1024
+  ],
+  "solution": [
+    "Each strike multiplies the whole swarm by 4, starting from 1.",
+    "After strike 1: 4. After strike 2: 4 x 4 = 16. After strike 3: 16 x 4 = 64.",
+    "After strike 4: 64 x 4 = 256 emberlings."
+  ],
+  "praise": "Multiplying by 4 was precisely right - the swarm just needed one more round of quadrupling before you stopped.",
+  "hint": "Track the swarm one strike at a time: 1, then 4, then what comes next?",
+  "victory": "Mr 6 sheathes his sword, opens the kiln's damper, and 256 emberlings drift gratefully up the chimney as harmless sparks - no swinging required.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A numeral-six knight calmly lowering his sword inside a glowing brick kiln while hundreds of tiny grinning ember creatures swirl upward like orange fireflies, warm dramatic firelight."
+}

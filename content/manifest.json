@@ -467,6 +467,9 @@
     "problems/scathrindle-quartering-frost-boulder.json",
     "problems/drimmelthwaite-ice-market-percent.json",
     "problems/fulgrenne-tripling-stormseed.json",
-    "problems/vraggledew-fogrot-ratio.json"
+    "problems/vraggledew-fogrot-ratio.json",
+    "problems/quellivane-starwell-percent.json",
+    "problems/harrowgust-sandstorm-rate.json",
+    "problems/bellowrath-quartering-emberling.json"
   ]
 }

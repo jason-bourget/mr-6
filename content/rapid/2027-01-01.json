@@ -1,0 +1,100 @@
+{
+  "date": "2027-01-01",
+  "title": "The Triple-Mirror Duel",
+  "monster": "Trygon the Thrice-Reflecting Mirror Beast",
+  "story": "Trygon is a crystal beast made of three crooked mirrors, and every beam Mr 6 fires comes back split into three angry copies. Sir Mr 6 learned the trick: to shatter a mirror you must answer it with exactly TRIPLE its own number, or the reflection just laughs and grows. Trygon's glass is already humming — can you triple faster than it can shine?",
+  "rule": "Fire back TRIPLE the number!",
+  "image": "images/placeholder.svg",
+  "problems": [
+    {
+      "q": "4",
+      "answer": 12,
+      "distractors": [
+        7,
+        8,
+        16
+      ]
+    },
+    {
+      "q": "8",
+      "answer": 24,
+      "distractors": [
+        16,
+        11,
+        21
+      ]
+    },
+    {
+      "q": "12",
+      "answer": 36,
+      "distractors": [
+        24,
+        33,
+        30
+      ]
+    },
+    {
+      "q": "15",
+      "answer": 45,
+      "distractors": [
+        30,
+        35,
+        54
+      ]
+    },
+    {
+      "q": "21",
+      "answer": 63,
+      "distractors": [
+        42,
+        61,
+        66
+      ]
+    },
+    {
+      "q": "24",
+      "answer": 72,
+      "distractors": [
+        48,
+        62,
+        76
+      ]
+    },
+    {
+      "q": "35",
+      "answer": 105,
+      "distractors": [
+        95,
+        96,
+        115
+      ]
+    },
+    {
+      "q": "48",
+      "answer": 144,
+      "distractors": [
+        124,
+        134,
+        148
+      ]
+    },
+    {
+      "q": "70",
+      "answer": 210,
+      "distractors": [
+        21,
+        200,
+        240
+      ]
+    },
+    {
+      "q": "99",
+      "answer": 297,
+      "distractors": [
+        279,
+        287,
+        300
+      ]
+    }
+  ]
+}

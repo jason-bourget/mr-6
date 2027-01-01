@@ -1,0 +1,25 @@
+{
+  "id": "quellivane-starwell-percent",
+  "tier": "champion",
+  "title": "The Starwell Toll",
+  "monster": "Quellivane the Wishing-Well Wraith",
+  "story": "At the bottom of the Starwell, Quellivane hoards every moonstone shard the villagers ever dropped in for a wish. Mr 6 climbs down on a rope of knotted cape-silk and finds the wraith counting a pile of 480 shards. 'Take what you can carry,' she sneers, 'but my toll is 35% of whatever you lift, and then my gate eats 20 more shards.'",
+  "question": "If Mr 6 lifts all 480 shards, how many shards will he actually carry home to the village after the 35% toll and the 20-shard gate fee?",
+  "answer": 292,
+  "unit": "shards",
+  "distractors": [
+    312,
+    168,
+    188
+  ],
+  "solution": [
+    "The toll takes 35% of 480: 480 x 0.35 = 168 shards.",
+    "After the toll Mr 6 still holds 480 - 168 = 312 shards.",
+    "The gate eats 20 more: 312 - 20 = 292 shards carried home."
+  ],
+  "praise": "Finding 35% of 480 was exactly the right opening move - the gate's extra 20-shard bite was the last step waiting for you.",
+  "hint": "First work out what 35% of 480 is, then remember there is still one more fee after that.",
+  "victory": "Mr 6 climbs out glittering, and Quellivane is so impressed by his tidy arithmetic that she refunds the gate fee and asks for a tutor.",
+  "image": "images/placeholder.svg",
+  "imagePrompt": "A brave numeral-six knight with a blue cape standing at the bottom of a deep stone well, moonstone shards glowing silver around a pale translucent wraith, cool blue light falling from the circle of sky above."
+}
